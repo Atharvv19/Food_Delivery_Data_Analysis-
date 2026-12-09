@@ -39,6 +39,16 @@ The project includes an interactive Power BI dashboard to explore:
 ## 🎯 Project Objective
 To demonstrate practical data analytics skills and convert raw food delivery data into actionable business insights.
 
+---
+
+## 📸 Dashboard Preview
+
+### 1. Business Overview
+![Business Overview](dashboard-overview.png)
+
+### 2. Customer & Category Insights
+![Customer & Category Insights](dashboard-customer-insights.png)
+
 ## 👨‍💻 Author
 *Atharv Angalwar*
 
