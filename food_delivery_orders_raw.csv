@@ -1,0 +1,1804 @@
+Order_ID,Order_Date,Customer_ID,City,Restaurant,Food_Category,Items_Count,Food_Subtotal_INR,Discount_Pct,Delivery_Fee_INR,Order_Value_INR,Delivery_Time_Min,Order_Status,Customer_Rating,Payment_Method
+FD000001,2025-11-14,CU00202,Mumbai,Cafe Central,Cafe,3,652.83,0.1,50,637.55,27,Delivered,2.0,UPI
+FD000002,2025-12-27,CU00417,Aurangabad,Urban Tandoor,South Indian,5,1682.14,0.2,40,1385.71,48,Cancelled,,UPI
+FD000003,2025-10-29,CU00027,Pune,Spice Route,North Indian,5,1583.05,0.0,20,1603.05,33,Delivered,5.0,UPI
+FD000004,2025-03-10,CU00155,Pune,Biryani House,Biryani,2,758.33,0.15,50,694.58,37,Delivered,4.0,UPI
+FD000005,2025-07-12,CU00056,Nagpur,Green Bowl,Healthy,1,483.82,0.1,60,495.44,26,Delivered,2.0,UPI
+FD000006,2025-01-17,CU00288,Aurangabad,Wok Express,Chinese,2,797.78,0.0,60,857.78,36,Delivered,5.0,UPI
+FD000007,2025-12-16,CU00450,Nagpur,Spice Route,North Indian,4,1390.98,0.1,60,1311.88,35,Delivered,4.0,UPI
+FD000008,2025-07-08,CU00384,Aurangabad,Green Bowl,Healthy,4,1167.15,0.1,50,1100.44,33,Delivered,5.0,Credit Card
+FD000009,2025-12-12,CU00479,Pune,Biryani House,Biryani,5,2511.26,0.1,40,2300.14,17,Delivered,4.0,Debit Card
+FD000010,2025-02-13,CU00268,Aurangabad,Green Bowl,Healthy,4,1688.6,0.15,60,1495.31,42,Delivered,5.0,UPI
+FD000011,2025-01-05,CU00055,Nagpur,Cafe Central,Cafe,4,1224.1,0.0,30,1254.1,24,Cancelled,,Debit Card
+FD000012,2025-05-18,CU00321,Pune,Coastal Curry,Seafood,1,795.26,0.1,20,735.74,31,Delivered,4.0,UPI
+FD000013,2025-04-24,CU00573,Nashik,Coastal Curry,Seafood,2,1087.79,0.15,20,944.62,38,Cancelled,,UPI
+FD000014,2025-10-31,CU00339,Pune,Sweet Treats,Desserts,4,833.87,0.0,40,873.87,29,Delivered,4.0,Debit Card
+FD000015,2025-04-10,CU00480,Pune,Coastal Curry,Seafood,2,1411.51,0.0,50,1461.51,26,Delivered,5.0,UPI
+FD000016,2025-06-02,CU00085,Nagpur,Urban Tandoor,South Indian,4,952.68,0.1,60,917.42,41,Delivered,5.0,UPI
+FD000017,2025-12-17,CU00170,Nagpur,Cafe Central,Cafe,1,230.03,0.15,50,245.53,20,Delivered,3.0,UPI
+FD000018,2025-04-01,CU00172,Nashik,Biryani House,Biryani,5,2551.62,0.0,30,2581.62,35,Delivered,5.0,Credit Card
+FD000019,2025-08-27,CU00153,Mumbai,Spice Route,North Indian,4,1899.23,0.15,20,1634.35,32,Cancelled,,UPI
+FD000020,2025-07-11,CU00373,Nashik,Pizza Point,Pizza,3,2065.57,0.1,20,1879.01,36,Delivered,4.0,UPI
+FD000021,2025-04-26,CU00596,Pune,Urban Tandoor,South Indian,1,239.69,0.1,60,275.72,28,Delivered,5.0,UPI
+FD000022,2025-03-09,CU00390,Mumbai,Sweet Treats,Desserts,2,546.11,0.15,40,504.19,28,Delivered,5.0,UPI
+FD000023,2025-07-22,CU00030,Aurangabad,Coastal Curry,Seafood,1,599.48,0.2,40,519.58,43,Delivered,4.0,UPI
+FD000024,2025-05-07,CU00608,Aurangabad,Sweet Treats,Desserts,2,486.76,0.0,60,546.76,47,Delivered,1.0,UPI
+FD000025,2025-07-17,CU00073,Mumbai,Pizza Point,Pizza,2,1249.04,0.15,20,1081.68,26,Cancelled,,Credit Card
+FD000026,2025-12-16,CU00023,Mumbai,Biryani House,Biryani,2,696.22,0.1,20,646.6,40,Delivered,2.0,Credit Card
+FD000027,2025-02-04,CU00048,Nagpur,Biryani House,Biryani,2,841.12,0.2,30,702.89,39,Delivered,2.0,UPI
+FD000028,2025-03-24,CU00599,Pune,Coastal Curry,Seafood,1,826.65,0.0,50,876.65,46,Delivered,4.0,Debit Card
+FD000029,2025-06-17,CU00429,Mumbai,Urban Tandoor,South Indian,5,1520.44,0.15,50,1342.37,52,Delivered,5.0,UPI
+FD000030,2025-10-24,CU00091,Pune,Burger Hub,Burgers,2,584.13,0.0,60,644.13,36,Delivered,2.0,UPI
+FD000031,2025-04-10,CU00576,Pune,Biryani House,Biryani,3,1015.57,0.0,60,1075.57,35,Delivered,4.0,UPI
+FD000032,2025-12-03,CU00476,Mumbai,Cafe Central,Cafe,2,363.83,0.2,60,351.06,29,Delivered,5.0,Credit Card
+FD000033,2025-01-05,CU00590,Nagpur,Biryani House,Biryani,3,1472.16,0.0,20,1492.16,42,Delivered,4.0,UPI
+FD000034,2025-12-29,CU00281,Aurangabad,Wok Express,Chinese,4,1174.87,0.1,40,1097.38,39,Cancelled,,UPI
+FD000035,2025-03-06,CU00272,Nagpur,Wok Express,Chinese,5,1414.72,0.1,50,1323.25,33,Delivered,2.0,UPI
+FD000036,2025-01-01,CU00645,Nashik,Green Bowl,Healthy,5,1688.06,0.0,60,1748.06,27,Delivered,4.0,Debit Card
+FD000037,2025-07-30,CU00093,Mumbai,Urban Tandoor,South Indian,4,785.62,0.0,40,825.62,30,Delivered,4.0,Debit Card
+FD000038,2025-01-02,CU00132,Nashik,Pizza Point,Pizza,5,2482.05,0.0,60,2542.05,15,Delivered,5.0,UPI
+FD000039,2025-08-05,CU00247,Pune,Urban Tandoor,South Indian,3,600.03,0.05,40,610.03,12,Delivered,4.0,Debit Card
+FD000040,2025-02-19,CU00033,Pune,Pizza Point,Pizza,2,1054.82,0.1,20,969.33,30,Delivered,5.0,UPI
+FD000041,2025-09-23,CU00407,Mumbai,Cafe Central,Cafe,3,848.65,0.0,60,908.65,27,Delivered,5.0,UPI
+FD000042,2025-08-07,CU00366,Aurangabad,Burger Hub,Burgers,3,1172.77,0.05,50,1164.13,38,Delivered,1.0,Credit Card
+FD000043,2025-08-21,CU00294,Mumbai,Spice Route,North Indian,3,1377.02,0.05,50,1358.17,36,Delivered,5.0,UPI
+FD000044,2025-07-12,CU00487,Nagpur,Wok Express,Chinese,1,306.89,0.15,30,290.85,28,Delivered,4.0,Cash
+FD000045,2025-08-28,CU00336,Nagpur,Pizza Point,Pizza,2,1404.77,0.15,40,1234.05,32,Delivered,4.0,UPI
+FD000046,2025-11-04,CU00533,Nagpur,Biryani House,Biryani,5,2120.01,0.15,30,1832.01,29,Delivered,4.0,Credit Card
+FD000047,2025-10-24,CU00630,Pune,Cafe Central,Cafe,4,757.94,0.05,50,770.05,45,Delivered,5.0,Credit Card
+FD000048,2025-01-24,CU00591,Nagpur,Spice Route,North Indian,4,1877.33,0.15,30,1625.73,38,Delivered,5.0,Cash
+FD000049,2025-11-05,CU00372,Aurangabad,Wok Express,Chinese,4,1858.43,0.0,50,1908.43,35,Delivered,5.0,UPI
+FD000050,2025-06-16,CU00456,Pune,Wok Express,Chinese,5,2264.01,0.15,30,1954.41,44,Delivered,3.0,UPI
+FD000051,2025-04-21,CU00254,Pune,Sweet Treats,Desserts,2,409.65,0.05,20,409.17,49,Delivered,5.0,Credit Card
+FD000052,2025-10-16,CU00646,Nagpur,Green Bowl,Healthy,5,1567.22,0.05,50,1538.86,44,Delivered,3.0,UPI
+FD000053,2025-07-16,CU00170,Pune,Urban Tandoor,South Indian,5,1638.3,0.0,30,1668.3,37,Delivered,4.0,Credit Card
+FD000054,2025-08-24,CU00025,Mumbai,Urban Tandoor,South Indian,3,802.31,0.0,30,832.31,37,Delivered,5.0,UPI
+FD000055,2025-07-30,CU00255,Pune,Wok Express,Chinese,1,445.61,0.1,50,451.05,30,Delivered,4.0,Debit Card
+FD000056,2025-05-05,CU00231,Nagpur,Burger Hub,Burgers,3,1154.74,0.1,40,1079.26,35,Delivered,4.0,UPI
+FD000057,2025-05-14,CU00339,Nashik,Green Bowl,Healthy,3,1299.46,0.05,60,1294.49,35,Returned,,Debit Card
+FD000058,2025-03-15,CU00071,Aurangabad,Wok Express,Chinese,3,1354.36,0.1,50,1268.93,30,Delivered,2.0,UPI
+FD000059,2025-10-25,CU00555,Nagpur,Biryani House,Biryani,4,2000.76,0.2,40,1640.61,35,Delivered,4.0,UPI
+FD000060,2025-05-31,CU00466,Nagpur,Pizza Point,Pizza,5,3566.78,0.1,30,3240.1,36,Delivered,2.0,Cash
+FD000061,2025-04-24,CU00609,Nashik,Sweet Treats,Desserts,3,588.62,0.0,40,628.62,43,Delivered,3.0,UPI
+FD000062,2025-02-26,CU00309,Pune,Pizza Point,Pizza,4,2642.91,0.1,20,2398.62,34,Delivered,5.0,Credit Card
+FD000063,2025-11-04,CU00155,Nagpur,Sweet Treats,Desserts,4,677.49,0.0,60,737.49,44,Delivered,3.0,Cash
+FD000064,2025-03-02,CU00349,Nagpur,Cafe Central,Cafe,1,299.3,0.1,50,319.37,45,Delivered,5.0,Credit Card
+FD000065,2025-05-10,CU00010,Aurangabad,Sweet Treats,Desserts,4,978.28,0.0,20,998.28,19,Delivered,4.0,Credit Card
+FD000066,2025-10-27,CU00187,Nashik,Coastal Curry,Seafood,4,2847.98,0.05,30,2735.58,37,Delivered,5.0,UPI
+FD000067,2025-05-17,CU00147,Mumbai,Burger Hub,Burgers,3,799.37,0.05,30,789.4,29,Delivered,3.0,UPI
+FD000068,2025-01-22,CU00571,Nagpur,Biryani House,Biryani,1,379.72,0.05,20,380.73,30,Delivered,4.0,UPI
+FD000069,2025-07-23,CU00146,Aurangabad,Pizza Point,Pizza,1,462.76,0.1,60,476.48,12,Delivered,4.0,Cash
+FD000070,2025-11-05,CU00307,Pune,Green Bowl,Healthy,2,958.57,0.0,30,988.57,48,Delivered,4.0,Cash
+FD000071,2025-09-12,CU00522,Pune,Wok Express,Chinese,2,793.29,0.1,60,773.97,37,Delivered,4.0,Credit Card
+FD000072,2025-02-20,CU00006,Nashik,Sweet Treats,Desserts,5,867.63,0.0,30,897.63,35,Delivered,4.0,UPI
+FD000073,2025-10-15,CU00126,Nashik,Coastal Curry,Seafood,3,1882.09,0.1,40,1733.88,39,Delivered,5.0,Cash
+FD000074,2025-03-03,CU00116,Nagpur,Burger Hub,Burgers,4,1040.72,0.1,60,996.65,41,Delivered,2.0,UPI
+FD000075,2025-12-17,CU00009,Mumbai,Burger Hub,Burgers,5,1884.36,0.2,40,1547.48,34,Delivered,5.0,UPI
+FD000076,2025-02-04,CU00392,Pune,Wok Express,Chinese,5,2044.28,0.0,20,2064.28,23,Delivered,5.0,UPI
+FD000077,2025-03-01,CU00181,Aurangabad,Wok Express,Chinese,5,1374.05,0.0,40,1414.05,31,Delivered,5.0,UPI
+FD000078,2025-04-30,CU00415,Pune,Sweet Treats,Desserts,1,212.4,0.1,40,231.16,12,Delivered,3.0,Credit Card
+FD000079,2025-03-04,CU00495,Pune,Spice Route,North Indian,2,661.96,0.0,20,681.96,14,Delivered,2.0,Cash
+FD000080,2025-07-20,CU00502,Mumbai,Green Bowl,Healthy,5,2122.44,0.0,60,2182.44,30,Delivered,2.0,Credit Card
+FD000081,2025-01-27,CU00218,Aurangabad,Wok Express,Chinese,4,1386.44,0.15,20,1198.48,42,Delivered,3.0,UPI
+FD000082,2025-06-10,CU00137,Mumbai,Biryani House,Biryani,3,1058.74,0.0,50,1108.74,23,Delivered,5.0,UPI
+FD000083,2025-05-03,CU00632,Mumbai,Wok Express,Chinese,4,1192.51,0.1,40,1113.26,28,Returned,,Credit Card
+FD000084,2025-11-18,CU00075,Nagpur,Green Bowl,Healthy,2,901.73,0.0,30,931.73,36,Delivered,3.0,UPI
+FD000085,2025-10-17,CU00457,Pune,Spice Route,North Indian,5,2727.81,0.1,20,2475.03,44,Delivered,5.0,Debit Card
+FD000086,2025-08-21,CU00287,Nashik,Pizza Point,Pizza,5,2407.72,0.0,60,2467.72,42,Delivered,3.0,UPI
+FD000087,2025-11-28,CU00622,Nagpur,Urban Tandoor,South Indian,3,960.52,0.15,60,876.44,40,Delivered,4.0,Credit Card
+FD000088,2025-05-10,CU00051,Aurangabad,Coastal Curry,Seafood,1,672.48,0.1,50,655.23,34,Delivered,3.0,Credit Card
+FD000089,2025-07-15,CU00278,Aurangabad,Wok Express,Chinese,5,2004.25,0.05,50,1954.04,29,Delivered,4.0,Debit Card
+FD000090,2025-06-11,CU00421,Mumbai,Pizza Point,Pizza,1,658.64,0.1,20,612.78,41,Cancelled,,Credit Card
+FD000091,2025-02-27,CU00234,Pune,Burger Hub,Burgers,2,545.62,0.2,60,496.49,60,Delivered,4.0,UPI
+FD000092,2025-03-22,CU00548,Aurangabad,Wok Express,Chinese,2,578.4,0.0,60,638.4,28,Returned,,UPI
+FD000093,2025-09-10,CU00589,Nashik,Wok Express,Chinese,1,323.35,0.05,30,337.18,41,Delivered,4.0,UPI
+FD000094,2025-09-13,CU00276,Nashik,Burger Hub,Burgers,5,1968.92,0.0,60,2028.92,38,Delivered,5.0,Credit Card
+FD000095,2025-01-27,CU00258,Nagpur,Biryani House,Biryani,4,1367.78,0.0,60,1427.78,12,Delivered,4.0,Credit Card
+FD000096,2025-07-12,CU00035,Mumbai,Urban Tandoor,South Indian,4,1234.11,0.1,60,1170.7,29,Delivered,4.0,Credit Card
+FD000097,2025-08-16,CU00479,Nashik,Urban Tandoor,South Indian,3,854.7,0.0,20,874.7,23,Delivered,4.0,Credit Card
+FD000098,2025-08-18,CU00605,Nagpur,Coastal Curry,Seafood,5,3518.17,0.0,50,3568.17,40,Delivered,4.0,Debit Card
+FD000099,2025-04-13,CU00119,Pune,Sweet Treats,Desserts,2,350.67,0.15,60,358.07,21,Returned,,UPI
+FD000100,2025-01-12,CU00613,Pune,Burger Hub,Burgers,4,1503.18,0.0,20,1523.18,40,Cancelled,,Cash
+FD000101,2025-03-13,CU00217,Nashik,Wok Express,Chinese,3,1158.25,0.05,30,1130.34,30,Delivered,4.0,Credit Card
+FD000102,2025-11-16,CU00223,Nagpur,Biryani House,Biryani,5,2315.23,0.15,40,2007.94,32,Delivered,3.0,UPI
+FD000103,2025-06-16,CU00111,Mumbai,Spice Route,North Indian,4,1575.3,0.15,60,1399.01,50,Delivered,4.0,Credit Card
+FD000104,2025-11-22,CU00484,Mumbai,Green Bowl,Healthy,5,2098.89,0.0,20,2118.89,56,Delivered,4.0,UPI
+FD000105,2025-02-15,CU00561,Mumbai,Green Bowl,Healthy,2,576.25,0.1,40,558.63,25,Cancelled,,UPI
+FD000106,2025-09-21,CU00130,Nagpur,Wok Express,Chinese,3,1094.2,0.1,30,1014.78,21,Delivered,5.0,UPI
+FD000107,2025-07-08,CU00205,Aurangabad,Coastal Curry,Seafood,3,1802.92,0.15,60,1592.48,34,Delivered,2.0,UPI
+FD000108,2025-01-31,CU00511,Nagpur,Wok Express,Chinese,5,2285.0,0.1,50,2106.5,48,Cancelled,,Debit Card
+FD000109,2025-08-05,CU00162,Nashik,Cafe Central,Cafe,5,1422.14,0.05,30,1381.03,27,Delivered,4.0,UPI
+FD000110,2025-05-07,CU00062,Nagpur,Wok Express,Chinese,5,2329.7,0.15,50,2030.24,40,Returned,,Credit Card
+FD000111,2025-06-17,CU00642,Nashik,Spice Route,North Indian,1,412.23,0.05,50,441.62,30,Delivered,3.0,Credit Card
+FD000112,2025-04-11,CU00461,Pune,Biryani House,Biryani,1,362.74,0.0,30,392.74,20,Delivered,5.0,UPI
+FD000113,2025-02-15,CU00623,Pune,Coastal Curry,Seafood,2,1414.4,0.05,60,1403.68,38,Delivered,5.0,Debit Card
+FD000114,2025-06-04,CU00177,Aurangabad,Burger Hub,Burgers,4,1452.13,0.0,20,1472.13,18,Delivered,4.0,UPI
+FD000115,2025-11-28,CU00338,Pune,Sweet Treats,Desserts,1,198.92,0.05,30,218.97,24,Cancelled,,Credit Card
+FD000116,2025-02-07,CU00329,Mumbai,Wok Express,Chinese,3,1141.4,0.1,60,1087.26,37,Delivered,5.0,UPI
+FD000117,2025-10-13,CU00611,Mumbai,Coastal Curry,Seafood,1,521.26,0.0,60,581.26,26,Cancelled,,Debit Card
+FD000118,2025-03-25,CU00411,Nagpur,Spice Route,North Indian,1,531.21,0.2,30,454.97,37,Delivered,4.0,UPI
+FD000119,2025-04-26,CU00331,Mumbai,Spice Route,North Indian,5,1666.32,0.0,50,1716.32,34,Delivered,3.0,UPI
+FD000120,2025-06-13,CU00548,Aurangabad,Coastal Curry,Seafood,3,2472.9,0.0,20,2492.9,38,Delivered,4.0,Debit Card
+FD000121,2025-01-25,CU00561,Pune,Cafe Central,Cafe,4,1003.77,0.0,40,1043.77,35,Delivered,5.0,Debit Card
+FD000122,2025-11-13,CU00302,Nashik,Burger Hub,Burgers,1,374.26,0.2,30,329.4,57,Delivered,3.0,UPI
+FD000123,2025-06-07,CU00514,Nagpur,Coastal Curry,Seafood,2,1402.68,0.1,40,1302.41,46,Delivered,4.0,Cash
+FD000124,2025-11-02,CU00328,Mumbai,Green Bowl,Healthy,3,942.32,0.0,20,962.32,37,Delivered,4.0,UPI
+FD000125,2025-04-14,CU00108,Pune,Coastal Curry,Seafood,5,3670.5,0.05,30,3516.97,40,Delivered,5.0,Credit Card
+FD000126,2025-08-27,CU00120,Nagpur,Wok Express,Chinese,1,392.73,0.1,50,403.46,36,Delivered,4.0,UPI
+FD000127,2025-02-14,CU00644,Mumbai,Green Bowl,Healthy,3,1004.1,0.15,30,883.48,31,Delivered,3.0,UPI
+FD000128,2025-01-09,CU00235,Nagpur,Spice Route,North Indian,5,2461.97,0.0,60,2521.97,37,Delivered,4.0,Cash
+FD000129,2025-03-26,CU00399,Aurangabad,Urban Tandoor,South Indian,1,333.9,0.05,20,337.2,38,Delivered,4.0,Credit Card
+FD000130,2025-07-01,CU00323,Mumbai,Sweet Treats,Desserts,1,217.96,0.05,40,247.06,29,Cancelled,,Debit Card
+FD000131,2025-06-15,CU00540,Pune,Wok Express,Chinese,4,1718.06,0.0,30,1748.06,28,Delivered,5.0,UPI
+FD000132,2025-12-06,CU00277,Mumbai,Sweet Treats,Desserts,2,375.36,0.05,60,416.59,39,Delivered,4.0,UPI
+FD000133,2025-04-26,CU00444,Nagpur,Green Bowl,Healthy,3,1075.55,0.15,20,934.22,28,Delivered,5.0,UPI
+FD000134,2025-03-31,CU00363,Mumbai,Spice Route,North Indian,5,2629.38,0.1,50,2416.44,26,Delivered,4.0,Debit Card
+FD000135,2025-09-19,CU00642,Nashik,Pizza Point,Pizza,5,2568.52,0.05,20,2460.1,25,Delivered,3.0,Debit Card
+FD000136,2025-01-13,CU00640,Nashik,Green Bowl,Healthy,3,1230.03,0.0,20,1250.03,37,Delivered,5.0,UPI
+FD000137,2025-11-11,CU00276,Nagpur,Coastal Curry,Seafood,3,1571.0,0.0,40,1611.0,30,Delivered,4.0,Credit Card
+FD000138,2025-05-01,CU00066,Nagpur,Coastal Curry,Seafood,2,1619.47,0.1,30,1487.52,29,Delivered,3.0,UPI
+FD000139,2025-04-25,CU00290,Mumbai,Coastal Curry,Seafood,3,2089.58,0.05,20,2005.1,45,Delivered,4.0,UPI
+FD000140,2025-06-11,CU00308,Pune,Green Bowl,Healthy,1,321.23,0.15,60,333.04,12,Delivered,4.0,UPI
+FD000141,2025-03-23,CU00487,Aurangabad,Green Bowl,Healthy,5,2082.44,0.1,30,1904.19,16,Delivered,5.0,Debit Card
+FD000142,2025-12-16,CU00003,Mumbai,Burger Hub,Burgers,4,1690.86,0.0,40,1730.86,39,Cancelled,,Credit Card
+FD000143,2025-02-25,CU00238,Mumbai,Biryani House,Biryani,3,1055.67,0.15,30,927.32,32,Delivered,5.0,UPI
+FD000144,2025-12-27,CU00078,Nashik,Wok Express,Chinese,4,1274.53,0.0,20,1294.53,36,Delivered,4.0,Cash
+FD000145,2025-06-27,CU00282,Aurangabad,Urban Tandoor,South Indian,1,208.46,0.05,50,248.04,42,Cancelled,,Credit Card
+FD000146,2025-01-31,CU00172,Mumbai,Coastal Curry,Seafood,1,591.62,0.0,20,611.62,24,Returned,,UPI
+FD000147,2025-04-15,CU00219,Mumbai,Burger Hub,Burgers,5,1903.44,0.05,50,1858.27,35,Returned,,Credit Card
+FD000148,2025-08-16,CU00613,Nagpur,Sweet Treats,Desserts,5,1293.34,0.0,50,1343.34,36,Delivered,5.0,UPI
+FD000149,2025-11-28,CU00040,Aurangabad,Sweet Treats,Desserts,2,378.61,0.2,60,362.89,24,Delivered,5.0,UPI
+FD000150,2025-05-26,CU00556,Aurangabad,Cafe Central,Cafe,1,304.09,0.0,60,364.09,25,Cancelled,,Debit Card
+FD000151,2025-04-17,CU00526,Nagpur,Sweet Treats,Desserts,5,1111.56,0.05,60,1115.98,34,Delivered,5.0,UPI
+FD000152,2025-09-14,CU00001,Pune,Biryani House,Biryani,3,1526.33,0.05,50,1500.01,42,Delivered,5.0,Credit Card
+FD000153,2025-05-05,CU00435,Aurangabad,Pizza Point,Pizza,1,701.24,0.0,30,731.24,44,Delivered,4.0,UPI
+FD000154,2025-11-25,CU00469,Mumbai,Urban Tandoor,South Indian,1,247.43,0.05,60,295.06,37,Delivered,5.0,UPI
+FD000155,2025-01-23,CU00566,Pune,Urban Tandoor,South Indian,3,840.22,0.2,40,712.18,37,Delivered,3.0,Credit Card
+FD000156,2025-10-03,CU00067,Pune,Sweet Treats,Desserts,4,721.28,0.1,40,689.15,32,Cancelled,,Credit Card
+FD000157,2025-07-14,CU00037,Mumbai,Pizza Point,Pizza,2,1397.26,0.05,50,1377.39,22,Delivered,5.0,Debit Card
+FD000158,2025-06-15,CU00345,Mumbai,Spice Route,North Indian,5,2591.91,0.0,20,2611.91,26,Delivered,4.0,Debit Card
+FD000159,2025-03-18,CU00078,Nagpur,Spice Route,North Indian,5,1848.21,0.0,20,1868.21,19,Delivered,4.0,Cash
+FD000160,2025-01-14,CU00244,Pune,Pizza Point,Pizza,2,1352.11,0.0,40,1392.11,44,Delivered,5.0,UPI
+FD000161,2025-09-30,CU00016,Nashik,Sweet Treats,Desserts,1,203.06,0.0,40,243.06,35,Delivered,4.0,Debit Card
+FD000162,2025-12-04,CU00532,Nashik,Pizza Point,Pizza,4,2527.68,0.05,40,2441.3,21,Delivered,4.0,UPI
+FD000163,2025-07-27,CU00217,Mumbai,Urban Tandoor,South Indian,2,577.92,0.1,40,560.13,42,Delivered,5.0,Credit Card
+FD000164,2025-12-08,CU00326,Nashik,Biryani House,Biryani,4,1411.87,0.15,40,1240.09,34,Delivered,5.0,Debit Card
+FD000165,2025-05-24,CU00156,Mumbai,Spice Route,North Indian,2,906.44,0.05,30,891.12,36,Delivered,4.0,
+FD000166,2025-08-23,CU00485,Nashik,Wok Express,Chinese,5,2154.45,0.05,60,2106.73,47,Delivered,5.0,Credit Card
+FD000167,2025-01-09,CU00311,Pune,Spice Route,North Indian,4,2137.53,0.0,60,2197.53,45,Delivered,5.0,UPI
+FD000168,2025-11-20,CU00469,Nagpur,Spice Route,North Indian,3,1507.65,0.15,30,1311.5,25,Delivered,5.0,
+FD000169,2025-09-08,CU00558,Nagpur,Green Bowl,Healthy,1,481.4,0.0,60,541.4,40,Delivered,5.0,Credit Card
+FD000170,2025-05-01,CU00589,Mumbai,Spice Route,North Indian,3,1096.6,0.0,30,1126.6,45,Delivered,4.0,UPI
+FD000171,2025-03-12,CU00485,Nagpur,Cafe Central,Cafe,4,927.27,0.0,50,977.27,49,Delivered,5.0,UPI
+FD000172,2025-05-08,CU00439,Nashik,Biryani House,Biryani,1,470.28,0.1,30,453.26,28,Delivered,3.0,UPI
+FD000173,2025-05-30,CU00123,Nagpur,Sweet Treats,Desserts,5,1328.06,0.05,60,1321.66,38,Delivered,4.0,Credit Card
+FD000174,2025-12-19,CU00424,Nashik,Wok Express,Chinese,1,352.26,0.0,60,412.26,20,Delivered,5.0,UPI
+FD000175,2025-08-23,CU00314,Pune,Burger Hub,Burgers,3,976.42,0.1,30,908.77,40,Delivered,4.0,UPI
+FD000176,2025-05-03,CU00239,Nagpur,Biryani House,Biryani,1,329.53,0.0,40,369.53,27,Delivered,3.0,Debit Card
+FD000177,2025-04-29,CU00290,Pune,Wok Express,Chinese,1,409.33,0.15,50,397.93,24,Delivered,5.0,UPI
+FD000178,2025-06-15,CU00339,Nagpur,Burger Hub,Burgers,1,276.62,0.0,40,316.62,40,Delivered,5.0,Debit Card
+FD000179,2025-10-29,CU00035,Nagpur,Burger Hub,Burgers,2,713.72,0.05,40,718.04,22,Delivered,3.0,Debit Card
+FD000180,2025-04-29,CU00085,Nagpur,Cafe Central,Cafe,3,821.99,0.15,30,728.69,54,Delivered,4.0,Debit Card
+FD000181,2025-08-24,CU00184,Aurangabad,Green Bowl,Healthy,1,395.41,0.0,40,435.41,39,Delivered,5.0,UPI
+FD000182,2025-03-20,CU00511,Pune,Sweet Treats,Desserts,5,1076.4,0.15,40,954.94,44,Delivered,5.0,UPI
+FD000183,2025-01-14,CU00469,Mumbai,Urban Tandoor,South Indian,5,1141.72,0.15,20,990.46,24,Delivered,4.0,UPI
+FD000184,2025-06-09,CU00027,Nagpur,Urban Tandoor,South Indian,5,1564.4,0.0,30,1594.4,33,Delivered,4.0,Credit Card
+FD000185,2025-03-02,CU00567,Nagpur,Pizza Point,Pizza,1,634.52,0.05,40,642.8,66,Cancelled,,Credit Card
+FD000186,2025-10-02,CU00080,Mumbai,Sweet Treats,Desserts,2,436.23,0.0,20,456.23,27,Delivered,4.0,UPI
+FD000187,2025-08-15,CU00535,Pune,Pizza Point,Pizza,1,557.52,0.0,30,587.52,40,Delivered,4.0,Credit Card
+FD000188,2025-09-27,CU00274,Pune,Coastal Curry,Seafood,3,2180.28,0.05,60,2131.27,47,Delivered,5.0,Debit Card
+FD000189,2025-07-27,CU00476,Nagpur,Burger Hub,Burgers,3,870.92,0.05,50,877.37,47,Delivered,5.0,Debit Card
+FD000190,2025-01-18,CU00283,Nashik,Biryani House,Biryani,5,1612.21,0.0,50,1662.21,46,Delivered,5.0,UPI
+FD000191,2025-11-12,CU00515,Aurangabad,Spice Route,North Indian,5,1729.93,0.15,50,1520.44,36,Delivered,5.0,UPI
+FD000192,2025-04-30,CU00636,Pune,Biryani House,Biryani,1,483.02,0.1,40,474.72,32,Delivered,4.0,Credit Card
+FD000193,2025-10-16,CU00017,Pune,Spice Route,North Indian,5,2539.96,0.0,30,2569.96,24,Delivered,4.0,UPI
+FD000194,2025-10-22,CU00422,Pune,Burger Hub,Burgers,3,987.72,0.1,30,918.95,49,Delivered,5.0,Credit Card
+FD000195,2025-06-23,CU00576,Nagpur,Coastal Curry,Seafood,2,1039.4,0.0,50,1089.4,47,Delivered,1.0,Credit Card
+FD000196,2025-10-31,CU00287,Pune,Sweet Treats,Desserts,3,791.38,0.0,40,831.38,29,Delivered,4.0,UPI
+FD000197,2025-05-09,CU00135,Nashik,Sweet Treats,Desserts,5,1240.7,0.1,50,1166.63,27,Cancelled,,Credit Card
+FD000198,2025-04-30,CU00618,Nagpur,Pizza Point,Pizza,5,3076.26,0.1,60,2828.63,34,Cancelled,,UPI
+FD000199,2025-03-10,CU00108,Nashik,Coastal Curry,Seafood,3,2237.24,0.0,50,2287.24,37,Delivered,4.0,Cash
+FD000200,2025-10-20,CU00624,Nagpur,Burger Hub,Burgers,4,1486.43,0.1,20,1357.78,30,Delivered,5.0,Cash
+FD000201,2025-05-04,CU00150,Mumbai,Coastal Curry,Seafood,3,1577.6,0.15,50,1390.96,44,Delivered,4.0,UPI
+FD000202,2025-09-21,CU00369,Nashik,Cafe Central,Cafe,4,899.53,0.1,50,859.57,28,Delivered,5.0,Credit Card
+FD000203,2025-05-11,CU00153,Pune,Wok Express,Chinese,3,1044.62,0.2,40,875.7,38,Delivered,5.0,Credit Card
+FD000204,2025-05-08,CU00187,Aurangabad,Urban Tandoor,South Indian,5,1623.04,0.0,50,1673.04,27,Cancelled,,UPI
+FD000205,2025-03-03,CU00025,Nashik,Coastal Curry,Seafood,1,573.19,0.1,40,555.87,30,Delivered,3.0,Cash
+FD000206,2025-07-14,CU00270,Mumbai,Biryani House,Biryani,2,877.46,0.05,50,883.59,29,Delivered,5.0,UPI
+FD000207,2025-06-13,CU00135,Pune,Urban Tandoor,South Indian,5,979.96,0.05,60,990.97,46,Returned,,Debit Card
+FD000208,2025-03-04,CU00600,Nagpur,Wok Express,Chinese,1,334.91,0.1,30,331.42,19,Delivered,5.0,Credit Card
+FD000209,2025-08-25,CU00587,Mumbai,Urban Tandoor,South Indian,4,1012.94,0.2,30,840.35,42,Delivered,4.0,Debit Card
+FD000210,2025-01-11,CU00428,Nagpur,Coastal Curry,Seafood,5,3376.04,0.0,20,3396.04,40,Cancelled,,Credit Card
+FD000211,2025-06-14,CU00514,Aurangabad,Green Bowl,Healthy,5,2452.95,0.0,40,2492.95,36,Delivered,4.0,Debit Card
+FD000212,2025-03-22,CU00181,Aurangabad,Spice Route,North Indian,4,1274.05,0.15,50,1132.94,36,Delivered,5.0,UPI
+FD000213,2025-02-11,CU00491,Mumbai,Pizza Point,Pizza,4,2413.28,0.0,40,2453.28,40,Delivered,2.0,UPI
+FD000214,2025-07-29,CU00323,Mumbai,Biryani House,Biryani,4,2017.0,0.0,50,2067.0,47,Delivered,4.0,Credit Card
+FD000215,2025-01-03,CU00071,Nashik,Burger Hub,Burgers,5,1906.49,0.0,60,1966.49,51,Cancelled,,UPI
+FD000216,2025-10-11,CU00455,Pune,Cafe Central,Cafe,2,458.26,0.0,60,518.26,12,Delivered,5.0,UPI
+FD000217,2025-04-17,CU00185,Nagpur,Green Bowl,Healthy,1,438.79,0.0,40,478.79,24,Cancelled,,UPI
+FD000218,2025-11-30,CU00271,Pune,Biryani House,Biryani,5,2283.85,0.0,60,2343.85,42,Cancelled,,UPI
+FD000219,2025-02-19,CU00039,Mumbai,Sweet Treats,Desserts,2,412.6,0.0,50,462.6,40,Delivered,4.0,UPI
+FD000220,2025-11-22,CU00386,Mumbai,Green Bowl,Healthy,5,1708.24,0.0,50,1758.24,37,Delivered,4.0,UPI
+FD000221,2025-09-22,CU00150,Mumbai,Spice Route,North Indian,4,1842.98,0.1,60,1718.68,36,Delivered,5.0,Cash
+FD000222,2025-01-18,CU00647,Nagpur,Biryani House,Biryani,4,1837.17,0.05,40,1785.31,39,Delivered,3.0,Cash
+FD000223,2025-04-26,CU00075,Aurangabad,Biryani House,Biryani,5,1892.59,0.0,40,1932.59,26,Delivered,4.0,UPI
+FD000224,2025-11-10,CU00088,Nagpur,Green Bowl,Healthy,3,1409.7,0.15,50,1248.25,42,Delivered,4.0,Cash
+FD000225,2025-03-30,CU00413,Nagpur,Burger Hub,Burgers,3,1056.41,0.2,60,905.13,38,Delivered,2.0,UPI
+FD000226,2025-02-08,CU00441,Nagpur,Biryani House,Biryani,2,785.78,0.15,40,707.91,40,Delivered,4.0,Credit Card
+FD000227,2025-09-14,CU00464,Mumbai,Cafe Central,Cafe,3,794.05,0.0,60,854.05,27,Delivered,5.0,Debit Card
+FD000228,2025-01-31,CU00567,Aurangabad,Urban Tandoor,South Indian,5,1319.38,0.0,40,1359.38,46,Delivered,3.0,Debit Card
+FD000229,2025-07-25,CU00084,Mumbai,Wok Express,Chinese,1,321.39,0.1,20,309.25,48,Delivered,4.0,Credit Card
+FD000230,2025-04-24,CU00349,Mumbai,Pizza Point,Pizza,1,680.98,0.1,40,652.88,28,Delivered,5.0,Cash
+FD000231,2025-05-04,CU00295,Nashik,Green Bowl,Healthy,2,651.02,0.1,60,645.92,47,Delivered,3.0,Cash
+FD000232,2025-04-17,CU00320,Aurangabad,Spice Route,North Indian,3,1392.03,0.0,50,1442.03,35,Delivered,5.0,UPI
+FD000233,2025-03-22,CU00019,Mumbai,Wok Express,Chinese,4,1832.45,0.15,20,1577.58,41,Delivered,4.0,UPI
+FD000234,2025-11-05,CU00211,Nashik,Spice Route,North Indian,3,976.53,0.1,30,908.88,36,Delivered,2.0,UPI
+FD000235,2025-03-10,CU00499,Aurangabad,Sweet Treats,Desserts,2,393.72,0.1,40,394.35,38,Delivered,2.0,Debit Card
+FD000236,2025-05-20,CU00342,Nagpur,Burger Hub,Burgers,1,419.11,0.05,20,418.16,29,Delivered,5.0,UPI
+FD000237,2025-01-10,CU00305,Mumbai,Wok Express,Chinese,5,1483.04,0.0,60,1543.04,33,Delivered,2.0,Debit Card
+FD000238,2025-04-17,CU00489,Mumbai,Pizza Point,Pizza,1,564.84,0.1,40,548.35,31,Delivered,3.0,Credit Card
+FD000239,2025-07-04,CU00649,Mumbai,Sweet Treats,Desserts,3,845.55,0.0,60,905.55,42,Returned,,UPI
+FD000240,2025-07-16,CU00498,Pune,Burger Hub,Burgers,4,1100.83,0.0,30,1130.83,31,Cancelled,,UPI
+FD000241,2025-11-01,CU00386,Pune,Sweet Treats,Desserts,4,693.69,0.0,20,713.69,22,Returned,,UPI
+FD000242,2025-12-11,CU00414,Aurangabad,Biryani House,Biryani,4,1446.03,0.0,40,1486.03,26,Delivered,5.0,Debit Card
+FD000243,2025-08-14,CU00572,Aurangabad,Sweet Treats,Desserts,3,548.19,0.15,60,525.96,40,Delivered,5.0,UPI
+FD000244,2025-04-13,CU00408,Nagpur,Cafe Central,Cafe,3,541.16,0.15,30,489.99,39,Delivered,5.0,UPI
+FD000245,2025-05-15,CU00475,Nashik,Coastal Curry,Seafood,3,1985.95,0.0,30,2015.95,21,Delivered,5.0,Debit Card
+FD000246,2025-10-29,CU00523,Mumbai,Green Bowl,Healthy,4,1539.58,0.0,50,1589.58,33,Delivered,5.0,UPI
+FD000247,2025-07-20,CU00509,Mumbai,Coastal Curry,Seafood,2,1677.64,0.0,60,1737.64,12,Delivered,5.0,Cash
+FD000248,2025-09-23,CU00058,Pune,Green Bowl,Healthy,1,477.1,0.0,60,537.1,41,Delivered,3.0,UPI
+FD000249,2025-12-10,CU00021,Pune,Cafe Central,Cafe,3,540.96,0.0,30,570.96,54,Delivered,5.0,Credit Card
+FD000250,2025-06-21,CU00359,Nashik,Green Bowl,Healthy,1,377.91,0.0,20,397.91,46,Delivered,4.0,UPI
+FD000251,2025-09-21,CU00084,Pune,Spice Route,North Indian,3,1080.26,0.0,30,1110.26,43,Delivered,4.0,Credit Card
+FD000252,2025-09-29,CU00638,Mumbai,Urban Tandoor,South Indian,1,248.55,0.0,30,278.55,34,Delivered,5.0,UPI
+FD000253,2025-10-30,CU00358,Mumbai,Wok Express,Chinese,5,1696.44,0.15,30,1471.98,18,Delivered,5.0,UPI
+FD000254,2025-07-01,CU00220,Aurangabad,Biryani House,Biryani,1,416.61,0.0,20,436.61,45,Delivered,4.0,UPI
+FD000255,2025-07-07,CU00327,Mumbai,Pizza Point,Pizza,5,2230.44,0.0,30,2260.44,39,Delivered,2.0,Debit Card
+FD000256,2025-09-14,CU00506,Nagpur,Cafe Central,Cafe,3,913.8,0.05,60,928.11,30,Delivered,3.0,Cash
+FD000257,2025-06-15,CU00204,Nagpur,Pizza Point,Pizza,1,576.38,0.1,20,538.75,12,Returned,,UPI
+FD000258,2025-05-09,CU00286,Mumbai,Wok Express,Chinese,2,613.67,0.05,40,622.99,21,Delivered,4.0,Debit Card
+FD000259,2025-03-29,CU00592,Nagpur,Green Bowl,Healthy,4,1493.92,0.05,60,1479.22,29,Delivered,3.0,Debit Card
+FD000260,2025-06-23,CU00190,Pune,Burger Hub,Burgers,5,1998.79,0.0,20,2018.79,35,Delivered,5.0,Credit Card
+FD000261,2025-07-07,CU00373,Pune,Urban Tandoor,South Indian,3,765.42,0.0,40,805.42,29,Delivered,3.0,UPI
+FD000262,2025-03-18,CU00251,Nagpur,Sweet Treats,Desserts,1,228.85,0.1,60,265.96,28,Delivered,5.0,Credit Card
+FD000263,2025-05-28,CU00079,Nagpur,Sweet Treats,Desserts,5,1340.45,0.1,40,1246.41,31,Delivered,5.0,Credit Card
+FD000264,2025-04-26,CU00532,Nagpur,Biryani House,Biryani,1,334.66,0.0,40,374.66,42,Delivered,3.0,Debit Card
+FD000265,2025-09-21,CU00216,Nagpur,Burger Hub,Burgers,5,2102.88,0.2,30,1712.3,37,Delivered,4.0,UPI
+FD000266,2025-12-29,CU00403,Aurangabad,Coastal Curry,Seafood,5,4153.87,0.2,60,3383.09,27,Delivered,5.0,UPI
+FD000267,2025-02-16,CU00109,Pune,Wok Express,Chinese,2,641.86,0.0,40,681.86,30,Cancelled,,Credit Card
+FD000268,2025-08-06,CU00487,Aurangabad,Cafe Central,Cafe,1,220.49,0.05,20,229.46,33,Delivered,5.0,Credit Card
+FD000269,2025-03-10,CU00564,Nagpur,Spice Route,North Indian,5,2295.73,0.2,50,1886.59,41,Delivered,5.0,Cash
+FD000270,2025-08-17,CU00231,Mumbai,Pizza Point,Pizza,1,685.76,0.05,40,691.47,29,Delivered,5.0,Credit Card
+FD000271,2025-02-28,CU00011,Mumbai,Wok Express,Chinese,4,1259.97,0.1,20,1153.97,63,Returned,,UPI
+FD000272,2025-04-30,CU00196,Mumbai,Biryani House,Biryani,1,392.06,0.0,30,422.06,28,Delivered,4.0,UPI
+FD000273,2025-12-20,CU00569,Nashik,Coastal Curry,Seafood,4,3349.46,0.0,40,3389.46,22,Delivered,4.0,UPI
+FD000274,2025-08-13,CU00122,Pune,Coastal Curry,Seafood,5,4169.59,0.1,40,3792.63,31,Delivered,3.0,UPI
+FD000275,2025-04-17,CU00121,Mumbai,Sweet Treats,Desserts,5,1252.58,0.0,60,1312.58,34,Delivered,4.0,Debit Card
+FD000276,2025-04-04,CU00634,,Cafe Central,Cafe,2,477.98,0.05,60,514.08,44,Delivered,2.0,UPI
+FD000277,2025-06-16,CU00147,Nashik,Sweet Treats,Desserts,3,605.09,0.0,50,655.09,38,Delivered,4.0,Cash
+FD000278,2025-05-17,CU00240,Mumbai,Green Bowl,Healthy,1,484.19,0.0,50,534.19,36,Delivered,4.0,Debit Card
+FD000279,2025-12-08,CU00223,Nagpur,Biryani House,Biryani,1,411.3,0.1,60,430.17,24,Delivered,4.0,UPI
+FD000280,2025-12-24,CU00517,Pune,Biryani House,Biryani,4,1976.99,0.05,30,1908.14,26,Delivered,5.0,UPI
+FD000281,2025-03-11,CU00359,Nagpur,Biryani House,Biryani,5,2396.73,0.0,30,2426.73,39,Cancelled,,UPI
+FD000282,2025-10-07,CU00253,Nashik,Biryani House,Biryani,4,1593.4,0.15,40,1394.39,47,Delivered,3.0,UPI
+FD000283,2025-10-22,CU00564,Pune,Burger Hub,Burgers,1,269.38,0.0,30,299.38,16,Delivered,4.0,UPI
+FD000284,2025-06-07,CU00356,Mumbai,Wok Express,Chinese,2,708.88,0.1,20,657.99,29,Delivered,5.0,Credit Card
+FD000285,2025-04-12,CU00475,Mumbai,Urban Tandoor,South Indian,1,306.97,0.05,40,331.62,37,Delivered,5.0,UPI
+FD000286,2025-07-24,CU00561,Pune,Urban Tandoor,South Indian,1,335.39,0.15,40,325.08,35,Cancelled,,Credit Card
+FD000287,2025-01-18,CU00397,Aurangabad,Spice Route,North Indian,5,2097.8,0.15,60,1843.13,27,Delivered,2.0,UPI
+FD000288,2025-04-24,CU00135,Nashik,Green Bowl,Healthy,2,930.69,0.0,40,970.69,35,Delivered,3.0,Credit Card
+FD000289,2025-08-26,CU00436,Mumbai,Green Bowl,Healthy,5,1698.49,0.2,30,1388.79,18,Delivered,5.0,UPI
+FD000290,2025-09-14,CU00354,Nagpur,Sweet Treats,Desserts,4,1098.76,0.0,60,1158.76,28,Returned,,Debit Card
+FD000291,2025-01-02,CU00045,Pune,Pizza Point,Pizza,5,2503.16,0.0,30,2533.16,58,Delivered,5.0,Credit Card
+FD000292,2025-04-17,CU00159,Pune,Pizza Point,Pizza,4,2127.4,0.0,50,2177.4,14,Delivered,4.0,Debit Card
+FD000293,2025-02-05,CU00543,Mumbai,Spice Route,North Indian,2,967.82,0.05,30,949.43,27,Delivered,4.0,UPI
+FD000294,2025-11-04,CU00638,Nagpur,Urban Tandoor,South Indian,4,1270.74,0.1,50,1193.67,40,Delivered,5.0,UPI
+FD000295,2025-06-02,CU00517,Nagpur,Biryani House,Biryani,1,344.83,0.05,40,367.58,45,Delivered,4.0,Credit Card
+FD000296,2025-12-12,CU00598,Nashik,Green Bowl,Healthy,2,793.43,0.05,40,793.76,56,Delivered,5.0,UPI
+FD000297,2025-06-24,CU00218,Pune,Biryani House,Biryani,5,2086.41,0.0,20,2106.41,49,Delivered,5.0,Credit Card
+FD000298,2025-09-02,CU00300,Pune,Urban Tandoor,South Indian,2,641.51,0.15,40,585.29,46,Delivered,4.0,UPI
+FD000299,2025-05-07,CU00211,Nagpur,Coastal Curry,Seafood,1,692.17,0.05,60,717.56,24,Delivered,5.0,UPI
+FD000300,2025-03-15,CU00179,Nagpur,Pizza Point,Pizza,4,2012.39,0.0,30,2042.39,54,Delivered,4.0,UPI
+FD000301,2025-12-27,CU00008,Pune,Spice Route,North Indian,1,343.62,0.1,20,329.26,42,Delivered,4.0,UPI
+FD000302,2025-06-09,CU00399,Pune,Sweet Treats,Desserts,5,1111.96,0.05,20,1076.37,25,Cancelled,,UPI
+FD000303,2025-02-12,CU00388,Aurangabad,Green Bowl,Healthy,3,891.74,0.0,50,941.74,28,Delivered,4.0,UPI
+FD000304,2025-04-16,CU00562,Mumbai,Green Bowl,Healthy,5,2332.62,0.0,30,2362.62,49,Delivered,3.0,Credit Card
+FD000305,2025-01-22,CU00415,Nagpur,Spice Route,North Indian,1,426.55,0.05,20,425.22,33,Delivered,5.0,UPI
+FD000306,2025-05-15,CU00420,Mumbai,Burger Hub,Burgers,3,1034.71,0.1,30,961.24,38,Delivered,4.0,UPI
+FD000307,2025-03-18,CU00314,Nagpur,Pizza Point,Pizza,1,490.6,0.15,50,467.01,19,Delivered,5.0,UPI
+FD000308,2025-03-01,CU00545,Nashik,Pizza Point,Pizza,5,3318.64,0.0,40,3358.64,27,Delivered,4.0,UPI
+FD000309,2025-07-27,CU00205,Pune,Biryani House,Biryani,4,1878.22,0.0,20,1898.22,42,Cancelled,,UPI
+FD000310,2025-08-09,CU00543,Mumbai,Biryani House,Biryani,5,1678.12,0.1,50,1560.31,32,Delivered,4.0,Credit Card
+FD000311,2025-12-15,CU00389,Aurangabad,Urban Tandoor,South Indian,5,1643.3,0.05,30,1591.14,16,Delivered,4.0,Debit Card
+FD000312,2025-04-29,CU00101,Aurangabad,Urban Tandoor,South Indian,5,1249.0,0.0,60,1309.0,22,Delivered,4.0,Credit Card
+FD000313,2025-03-01,CU00507,Mumbai,Pizza Point,Pizza,1,458.82,0.15,60,450.0,31,Delivered,5.0,UPI
+FD000314,2025-03-02,CU00312,Nagpur,Coastal Curry,Seafood,1,523.35,0.0,40,563.35,25,Delivered,3.0,Credit Card
+FD000315,2025-04-05,CU00122,Nagpur,Pizza Point,Pizza,4,2507.4,0.0,60,2567.4,28,Delivered,4.0,UPI
+FD000316,2025-12-09,CU00162,Pune,Wok Express,Chinese,2,638.04,0.1,60,634.24,34,Delivered,4.0,UPI
+FD000317,2025-07-10,CU00353,Nagpur,Urban Tandoor,South Indian,1,295.49,0.0,50,345.49,35,Delivered,5.0,Credit Card
+FD000318,2025-01-11,CU00037,Pune,Urban Tandoor,South Indian,4,1206.61,0.15,40,1065.62,48,Delivered,3.0,Credit Card
+FD000319,2025-05-26,CU00385,Aurangabad,Biryani House,Biryani,2,603.98,0.0,50,653.98,47,Delivered,5.0,UPI
+FD000320,2025-12-31,CU00063,Pune,Coastal Curry,Seafood,4,3163.81,0.0,50,3213.81,45,Delivered,5.0,Debit Card
+FD000321,2025-06-13,CU00472,Pune,Cafe Central,Cafe,5,1429.17,0.0,40,1469.17,26,Delivered,5.0,UPI
+FD000322,2025-02-07,CU00627,Nashik,Burger Hub,Burgers,3,967.44,0.1,20,890.7,38,Delivered,4.0,UPI
+FD000323,2025-02-18,CU00498,,Pizza Point,Pizza,5,3174.75,0.2,60,2599.8,29,Cancelled,,UPI
+FD000324,2025-06-11,CU00552,Pune,Wok Express,Chinese,1,369.64,0.2,30,325.71,52,Delivered,4.0,UPI
+FD000325,2025-04-29,CU00504,Mumbai,Urban Tandoor,South Indian,1,274.49,0.1,20,267.04,26,Delivered,4.0,UPI
+FD000326,2025-06-27,CU00586,Mumbai,Pizza Point,Pizza,5,2317.24,0.05,40,2241.38,32,Delivered,5.0,UPI
+FD000327,2025-08-21,CU00116,Nashik,Wok Express,Chinese,5,1845.01,0.0,60,1905.01,41,Delivered,3.0,UPI
+FD000328,2025-09-28,CU00106,Nagpur,Coastal Curry,Seafood,2,1102.56,0.0,20,1122.56,33,Delivered,5.0,UPI
+FD000329,2025-08-24,CU00155,Nashik,Pizza Point,Pizza,4,2640.67,0.05,50,2558.64,22,Delivered,5.0,Credit Card
+FD000330,2025-11-30,CU00175,Nagpur,Green Bowl,Healthy,1,315.1,0.05,50,349.34,28,Delivered,4.0,Credit Card
+FD000331,2025-03-28,CU00010,Mumbai,Spice Route,North Indian,3,1312.38,0.0,60,1372.38,53,Delivered,4.0,Credit Card
+FD000332,2025-05-21,CU00175,Aurangabad,Spice Route,North Indian,1,501.7,0.0,40,541.7,39,Delivered,3.0,UPI
+FD000333,2025-03-04,CU00461,Nagpur,Burger Hub,Burgers,3,1244.41,0.2,20,1015.53,39,Delivered,4.0,Credit Card
+FD000334,2025-09-15,CU00282,Nashik,Sweet Treats,Desserts,4,962.95,0.0,20,982.95,44,Delivered,5.0,UPI
+FD000335,2025-03-29,CU00621,Pune,Burger Hub,Burgers,4,1299.77,0.0,50,1349.77,41,Delivered,5.0,Credit Card
+FD000336,2025-01-10,CU00540,Nagpur,Spice Route,North Indian,2,853.25,0.0,50,903.25,15,Delivered,3.0,UPI
+FD000337,2025-10-25,CU00439,Mumbai,Burger Hub,Burgers,2,826.54,0.1,40,783.89,38,Delivered,4.0,UPI
+FD000338,2025-01-09,CU00358,Nagpur,Urban Tandoor,South Indian,4,1258.26,0.0,60,1318.26,19,Delivered,1.0,Cash
+FD000339,2025-03-28,CU00133,Pune,Biryani House,Biryani,2,824.46,0.05,20,803.23,48,Delivered,5.0,UPI
+FD000340,2025-05-03,CU00384,Mumbai,Wok Express,Chinese,1,452.64,0.2,20,382.12,42,Delivered,4.0,Debit Card
+FD000341,2025-06-27,CU00273,Nashik,Green Bowl,Healthy,3,1033.39,0.1,50,980.05,29,Delivered,5.0,UPI
+FD000342,2025-05-21,CU00552,Nashik,Pizza Point,Pizza,2,874.39,0.1,30,816.95,33,Returned,,UPI
+FD000343,2025-01-08,CU00480,Aurangabad,Urban Tandoor,South Indian,4,1340.52,0.2,40,1112.42,19,Delivered,5.0,UPI
+FD000344,2025-05-21,CU00248,Mumbai,Green Bowl,Healthy,2,928.26,0.0,50,978.26,18,Delivered,5.0,Credit Card
+FD000345,2025-11-17,CU00628,Aurangabad,Wok Express,Chinese,1,383.16,0.0,40,423.16,33,Delivered,5.0,Credit Card
+FD000346,2025-06-03,CU00566,Aurangabad,Burger Hub,Burgers,2,509.04,0.1,60,518.13,47,Delivered,5.0,Cash
+FD000347,2025-04-21,CU00596,Mumbai,Biryani House,Biryani,4,1794.0,0.15,40,1564.9,19,Delivered,4.0,Debit Card
+FD000348,2025-08-15,CU00644,Nagpur,Sweet Treats,Desserts,3,732.85,0.1,20,679.56,37,Delivered,3.0,UPI
+FD000349,2025-10-19,CU00133,Pune,Spice Route,North Indian,3,1048.08,0.0,50,1098.08,34,Delivered,4.0,UPI
+FD000350,2025-03-21,CU00319,Nashik,Sweet Treats,Desserts,3,575.82,0.05,60,607.02,37,Delivered,3.0,Cash
+FD000351,2025-09-20,CU00421,Mumbai,Burger Hub,Burgers,1,298.4,0.1,50,318.56,42,Delivered,5.0,Cash
+FD000352,2025-05-19,CU00427,Nagpur,Spice Route,North Indian,4,2111.5,0.15,60,1854.77,43,Delivered,5.0,Debit Card
+FD000353,2025-02-23,CU00611,Aurangabad,Cafe Central,Cafe,3,568.77,0.0,20,588.77,38,Returned,,Debit Card
+FD000354,2025-05-02,CU00516,Mumbai,Cafe Central,Cafe,2,381.28,0.2,30,335.02,34,Delivered,2.0,UPI
+FD000355,2025-07-07,CU00127,Nagpur,Pizza Point,Pizza,5,2470.12,0.0,20,2490.12,41,Delivered,4.0,Debit Card
+FD000356,2025-12-29,CU00133,Nashik,Urban Tandoor,South Indian,2,521.25,0.0,50,571.25,33,Delivered,4.0,Credit Card
+FD000357,2025-11-02,CU00152,Mumbai,Green Bowl,Healthy,2,732.36,0.05,40,735.74,43,Delivered,3.0,UPI
+FD000358,2025-03-03,CU00239,Pune,Cafe Central,Cafe,5,1141.99,0.0,50,1191.99,38,Delivered,4.0,UPI
+FD000359,2025-06-16,CU00058,Mumbai,Sweet Treats,Desserts,4,964.97,0.05,60,976.72,20,Returned,,UPI
+FD000360,2025-01-20,CU00032,Mumbai,Pizza Point,Pizza,4,2068.27,0.05,20,1984.86,31,Delivered,5.0,Debit Card
+FD000361,2025-06-28,CU00429,Aurangabad,Wok Express,Chinese,1,382.11,0.0,50,432.11,49,Delivered,4.0,UPI
+FD000362,2025-03-10,CU00617,Mumbai,Coastal Curry,Seafood,1,670.91,0.15,50,620.27,35,Delivered,4.0,Credit Card
+FD000363,2025-02-07,CU00636,Pune,Urban Tandoor,South Indian,1,250.65,0.05,60,298.11,36,Delivered,1.0,Credit Card
+FD000364,2025-09-22,CU00299,Pune,Coastal Curry,Seafood,3,1659.27,0.1,60,1553.34,26,Delivered,5.0,Cash
+FD000365,2025-12-05,CU00137,Nagpur,Pizza Point,Pizza,3,1360.54,0.0,30,1390.54,34,Delivered,5.0,Debit Card
+FD000366,2025-03-03,CU00316,Pune,Cafe Central,Cafe,2,437.12,0.1,40,433.41,39,Delivered,4.0,UPI
+FD000367,2025-11-02,CU00484,Nashik,Urban Tandoor,South Indian,3,966.99,0.0,20,986.99,33,Delivered,5.0,UPI
+FD000368,2025-08-04,CU00048,Pune,Sweet Treats,Desserts,4,1135.59,0.1,50,1072.03,44,Delivered,5.0,Credit Card
+FD000369,2025-06-22,CU00046,Nashik,Coastal Curry,Seafood,1,525.24,0.1,30,502.72,27,Delivered,5.0,Credit Card
+FD000370,2025-09-05,CU00575,Pune,Pizza Point,Pizza,1,690.88,0.05,30,686.33,40,Delivered,4.0,UPI
+FD000371,2025-03-27,CU00522,Mumbai,Cafe Central,Cafe,2,439.59,0.15,40,413.65,39,Delivered,2.0,UPI
+FD000372,2025-04-12,CU00236,Nagpur,Biryani House,Biryani,5,1749.27,0.1,50,1624.34,33,Delivered,4.0,UPI
+FD000373,2025-09-09,CU00560,Nagpur,Wok Express,Chinese,1,288.59,0.0,40,328.59,29,Delivered,5.0,UPI
+FD000374,2025-10-29,CU00144,Pune,Coastal Curry,Seafood,2,1113.74,0.1,20,1022.36,32,Delivered,4.0,UPI
+FD000375,2025-03-17,CU00195,Aurangabad,Biryani House,Biryani,2,650.04,0.0,20,670.04,38,Delivered,5.0,UPI
+FD000376,2025-12-13,CU00274,Nashik,Spice Route,North Indian,2,767.76,0.0,20,787.76,40,Delivered,5.0,UPI
+FD000377,2025-10-13,CU00544,Nagpur,Pizza Point,Pizza,3,2122.7,0.05,60,2076.56,59,Delivered,4.0,UPI
+FD000378,2025-04-04,CU00280,Pune,Biryani House,Biryani,3,1499.61,0.1,30,1379.65,34,Delivered,5.0,Debit Card
+FD000379,2025-09-12,CU00085,Nagpur,Wok Express,Chinese,4,1713.22,0.1,60,1601.9,46,Delivered,5.0,Cash
+FD000380,2025-05-06,CU00400,Mumbai,Green Bowl,Healthy,4,1773.0,0.05,40,1724.35,35,Delivered,5.0,Credit Card
+FD000381,2025-05-25,CU00024,Aurangabad,Burger Hub,Burgers,3,1000.0,0.2,30,830.0,52,Delivered,1.0,UPI
+FD000382,2025-07-19,CU00323,Mumbai,Urban Tandoor,South Indian,3,707.92,0.1,50,687.13,39,Delivered,5.0,Cash
+FD000383,2025-01-30,CU00629,Nashik,Sweet Treats,Desserts,1,215.93,0.05,40,245.14,30,Delivered,4.0,UPI
+FD000384,2025-05-02,CU00182,Pune,Burger Hub,Burgers,2,717.59,0.15,20,629.95,38,Delivered,4.0,UPI
+FD000385,2025-01-15,CU00006,Nashik,Spice Route,North Indian,2,870.22,0.1,50,833.2,51,Delivered,5.0,UPI
+FD000386,2025-11-16,CU00084,Mumbai,Wok Express,Chinese,4,1507.84,0.1,40,1397.06,31,Delivered,5.0,UPI
+FD000387,2025-01-04,CU00639,Nashik,Coastal Curry,Seafood,4,2410.25,0.1,60,2229.22,36,Delivered,5.0,Credit Card
+FD000388,2025-12-27,CU00089,Pune,Burger Hub,Burgers,4,1102.17,0.15,50,986.84,50,Delivered,2.0,Debit Card
+FD000389,2025-10-28,CU00184,Mumbai,Burger Hub,Burgers,5,1798.54,0.15,50,1578.76,34,Delivered,5.0,UPI
+FD000390,2025-06-22,CU00387,Nagpur,Biryani House,Biryani,3,1368.44,0.2,40,1134.75,21,Delivered,4.0,Credit Card
+FD000391,2025-06-08,CU00464,Pune,Spice Route,North Indian,5,2720.76,0.1,30,2478.68,28,Delivered,4.0,Debit Card
+FD000392,2025-09-09,CU00471,Pune,Wok Express,Chinese,4,1755.38,0.15,50,1542.08,30,Delivered,3.0,UPI
+FD000393,2025-05-31,CU00463,Pune,Wok Express,Chinese,1,395.3,0.0,40,435.3,32,Delivered,4.0,UPI
+FD000394,2025-01-20,CU00071,Nagpur,Sweet Treats,Desserts,4,925.11,0.15,50,836.35,42,Delivered,5.0,Credit Card
+FD000395,2025-04-27,CU00564,Mumbai,Burger Hub,Burgers,3,833.27,0.15,30,738.28,30,Delivered,5.0,Debit Card
+FD000396,2025-09-08,CU00365,Mumbai,Urban Tandoor,South Indian,4,1127.42,0.05,20,1091.05,34,Delivered,5.0,Credit Card
+FD000397,2025-12-14,CU00411,Nagpur,Cafe Central,Cafe,2,368.28,0.0,30,398.28,24,Delivered,4.0,Debit Card
+FD000398,2025-03-08,CU00503,Nashik,Pizza Point,Pizza,2,1031.81,0.0,60,1091.81,32,Delivered,5.0,Credit Card
+FD000399,2025-12-10,CU00008,Mumbai,Sweet Treats,Desserts,1,176.93,0.05,60,228.08,42,Delivered,4.0,UPI
+FD000400,2025-05-31,CU00029,Aurangabad,Green Bowl,Healthy,5,2457.75,0.0,60,2517.75,53,Delivered,2.0,UPI
+FD000401,2025-01-19,CU00097,Aurangabad,Cafe Central,Cafe,3,842.56,0.1,40,798.31,12,Delivered,4.0,Cash
+FD000402,2025-12-31,CU00516,Aurangabad,Coastal Curry,Seafood,4,2311.82,0.0,30,2341.82,21,Delivered,4.0,Credit Card
+FD000403,2025-11-03,CU00575,Aurangabad,Coastal Curry,Seafood,4,3131.1,0.0,50,3181.1,41,Returned,,Credit Card
+FD000404,2025-03-13,CU00131,Aurangabad,Biryani House,Biryani,1,387.27,0.05,40,407.9,29,Cancelled,,UPI
+FD000405,2025-03-06,CU00103,Aurangabad,Spice Route,North Indian,4,1573.68,0.0,40,1613.68,20,Delivered,4.0,Cash
+FD000406,2025-10-25,CU00517,Aurangabad,Pizza Point,Pizza,4,2428.95,0.0,40,2468.95,26,Delivered,5.0,Credit Card
+FD000407,2025-07-18,CU00555,Pune,Cafe Central,Cafe,5,1059.91,0.05,40,1046.91,44,Delivered,3.0,Debit Card
+FD000408,2025-01-25,CU00394,Nagpur,Coastal Curry,Seafood,4,2035.9,0.0,50,2085.9,39,Cancelled,,Debit Card
+FD000409,2025-11-01,CU00596,Aurangabad,Wok Express,Chinese,2,744.08,0.0,30,774.08,36,Delivered,4.0,UPI
+FD000410,2025-11-03,CU00410,Pune,Coastal Curry,Seafood,4,3196.54,0.0,40,3236.54,37,Delivered,5.0,Cash
+FD000411,2025-05-29,CU00301,Aurangabad,Biryani House,Biryani,1,354.33,0.1,20,338.9,55,Delivered,5.0,UPI
+FD000412,2025-02-03,CU00075,Aurangabad,Coastal Curry,Seafood,1,652.61,0.1,30,617.35,35,Delivered,5.0,UPI
+FD000413,2025-04-27,CU00260,Mumbai,Burger Hub,Burgers,1,259.34,0.0,30,289.34,35,Delivered,4.0,Credit Card
+FD000414,2025-01-04,CU00566,Pune,Spice Route,North Indian,1,542.02,0.1,60,547.82,36,Delivered,5.0,UPI
+FD000415,2025-01-13,CU00500,Mumbai,Wok Express,Chinese,5,1473.4,0.1,30,1356.06,48,Delivered,2.0,UPI
+FD000416,2025-02-04,CU00258,Nashik,Pizza Point,Pizza,4,2555.43,0.05,30,2457.66,28,Delivered,4.0,UPI
+FD000417,2025-01-26,CU00606,Nagpur,Cafe Central,Cafe,1,227.62,0.05,60,276.24,44,Delivered,4.0,UPI
+FD000418,2025-09-20,CU00250,Aurangabad,Cafe Central,Cafe,3,573.07,0.1,30,545.76,42,Delivered,4.0,Credit Card
+FD000419,2025-08-18,CU00028,Nashik,Pizza Point,Pizza,5,3429.16,0.0,50,3479.16,33,Delivered,5.0,Credit Card
+FD000420,2025-05-10,CU00557,Aurangabad,Cafe Central,Cafe,3,582.16,0.0,40,622.16,39,Delivered,3.0,UPI
+FD000421,2025-09-22,CU00553,Pune,Green Bowl,Healthy,3,896.41,0.05,40,891.59,29,Delivered,4.0,Credit Card
+FD000422,2025-02-26,CU00178,Aurangabad,Pizza Point,Pizza,5,2633.09,0.1,50,2419.78,45,Delivered,4.0,Credit Card
+FD000423,2025-10-30,CU00346,Nagpur,Pizza Point,Pizza,1,460.18,0.0,40,500.18,34,Delivered,4.0,Credit Card
+FD000424,2025-10-01,CU00556,Nashik,Burger Hub,Burgers,3,1125.42,0.0,50,1175.42,28,Delivered,4.0,UPI
+FD000425,2025-08-25,CU00078,Aurangabad,Pizza Point,Pizza,5,3444.83,0.05,60,3332.59,46,Delivered,3.0,Debit Card
+FD000426,2025-08-29,CU00141,Mumbai,Pizza Point,Pizza,1,465.69,0.05,50,492.4,36,Delivered,5.0,UPI
+FD000427,2025-12-28,CU00021,Nagpur,Biryani House,Biryani,5,2350.79,0.2,20,1900.63,32,Delivered,5.0,Debit Card
+FD000428,2025-02-03,CU00602,Aurangabad,Wok Express,Chinese,2,739.83,0.05,30,732.84,24,Delivered,3.0,Debit Card
+FD000429,2025-10-10,CU00081,Mumbai,Biryani House,Biryani,3,972.25,0.1,40,915.02,31,Delivered,3.0,Credit Card
+FD000430,2025-07-30,CU00198,Pune,Spice Route,North Indian,5,2078.98,0.0,30,2108.98,42,Delivered,5.0,UPI
+FD000431,2025-06-30,CU00549,Aurangabad,Spice Route,North Indian,1,445.81,0.0,40,485.81,31,Delivered,5.0,UPI
+FD000432,2025-06-21,CU00559,Nashik,Pizza Point,Pizza,1,497.32,0.2,20,417.85,27,Delivered,3.0,Credit Card
+FD000433,2025-11-08,CU00393,Aurangabad,Green Bowl,Healthy,1,310.05,0.1,20,299.04,39,Delivered,4.0,Credit Card
+FD000434,2025-11-18,CU00021,Mumbai,Pizza Point,Pizza,5,2929.0,0.15,40,2529.65,33,Delivered,3.0,Debit Card
+FD000435,2025-03-18,CU00613,Nagpur,Green Bowl,Healthy,4,1846.04,0.0,30,1876.04,57,Delivered,4.0,Credit Card
+FD000436,2025-11-15,CU00328,Mumbai,Sweet Treats,Desserts,2,416.77,0.1,20,395.1,19,Delivered,5.0,Cash
+FD000437,2025-11-08,CU00012,Mumbai,Wok Express,Chinese,2,565.06,0.05,30,566.81,39,Returned,,UPI
+FD000438,2025-06-05,CU00495,Mumbai,Burger Hub,Burgers,4,1435.49,0.0,60,1495.49,51,Delivered,5.0,Credit Card
+FD000439,2025-04-07,CU00277,Nagpur,Coastal Curry,Seafood,1,823.68,0.05,30,812.49,32,Delivered,5.0,Credit Card
+FD000440,2025-07-22,CU00195,Pune,Urban Tandoor,South Indian,3,1003.77,0.1,60,963.4,20,Delivered,4.0,UPI
+FD000441,2025-11-08,CU00024,Pune,Urban Tandoor,South Indian,5,1578.44,0.05,40,1539.52,32,Returned,,Credit Card
+FD000442,2025-05-27,CU00045,Nagpur,Wok Express,Chinese,3,870.28,0.05,60,886.76,24,Delivered,3.0,UPI
+FD000443,2025-10-09,CU00610,Pune,Biryani House,Biryani,4,1638.65,0.15,20,1412.86,29,Delivered,4.0,UPI
+FD000444,2025-03-19,CU00246,Pune,Wok Express,Chinese,1,371.19,0.0,50,421.19,37,Cancelled,,Credit Card
+FD000445,2025-11-20,CU00271,Mumbai,Urban Tandoor,South Indian,1,215.91,0.05,60,265.11,26,Delivered,5.0,UPI
+FD000446,2025-09-18,CU00355,Mumbai,Biryani House,Biryani,4,1267.09,0.0,40,1307.09,48,Delivered,3.0,UPI
+FD000447,2025-06-15,CU00279,Pune,Sweet Treats,Desserts,2,482.67,0.1,20,454.41,45,Delivered,5.0,Credit Card
+FD000448,2025-09-05,CU00033,Nagpur,Burger Hub,Burgers,4,1038.0,0.0,40,1078.0,44,Delivered,1.0,Debit Card
+FD000449,2025-03-28,CU00515,Nagpur,Cafe Central,Cafe,1,297.45,0.15,50,302.84,31,Delivered,4.0,UPI
+FD000450,2025-02-02,CU00116,Pune,Wok Express,Chinese,2,727.0,0.05,30,720.65,27,Delivered,5.0,Credit Card
+FD000451,2025-01-02,CU00383,Nagpur,Wok Express,Chinese,1,292.2,0.1,60,322.98,27,Delivered,5.0,UPI
+FD000452,2025-10-25,CU00381,Pune,Green Bowl,Healthy,2,723.93,0.15,30,645.34,31,Delivered,5.0,UPI
+FD000453,2025-09-15,CU00106,Pune,Burger Hub,Burgers,5,1839.85,0.1,40,1695.87,40,Delivered,4.0,Credit Card
+FD000454,2025-11-30,CU00380,Nagpur,Burger Hub,Burgers,4,1157.83,0.0,30,1187.83,41,Delivered,4.0,UPI
+FD000455,2025-12-24,CU00126,Pune,Urban Tandoor,South Indian,2,453.77,0.15,30,415.7,51,Delivered,4.0,UPI
+FD000456,2025-05-31,CU00463,Nashik,Sweet Treats,Desserts,2,415.51,0.0,40,455.51,18,Delivered,5.0,Credit Card
+FD000457,2025-03-11,CU00472,Pune,Urban Tandoor,South Indian,2,441.9,0.05,20,439.81,51,Delivered,5.0,UPI
+FD000458,2025-04-26,CU00196,Pune,Burger Hub,Burgers,4,1007.93,0.0,60,1067.93,48,Delivered,5.0,UPI
+FD000459,2025-03-19,CU00440,Nashik,Green Bowl,Healthy,5,2452.41,0.0,50,2502.41,30,Delivered,3.0,UPI
+FD000460,2025-03-19,CU00354,Nashik,Cafe Central,Cafe,3,805.09,0.0,60,865.09,36,Delivered,4.0,UPI
+FD000461,2025-12-26,CU00187,Nashik,Biryani House,Biryani,1,486.1,0.1,30,467.49,43,Delivered,4.0,Credit Card
+FD000462,2025-10-15,CU00462,Mumbai,Spice Route,North Indian,3,1398.69,0.2,50,1168.95,39,Delivered,3.0,Debit Card
+FD000463,2025-05-21,CU00040,Nagpur,Spice Route,North Indian,4,1477.01,0.1,50,1379.31,41,Delivered,2.0,Cash
+FD000464,2025-03-13,CU00411,Aurangabad,Pizza Point,Pizza,1,608.92,0.0,50,658.92,52,Delivered,4.0,Credit Card
+FD000465,2025-10-13,CU00199,Mumbai,Cafe Central,Cafe,3,736.61,0.1,20,682.94,34,Cancelled,,UPI
+FD000466,2025-11-08,CU00482,Aurangabad,Cafe Central,Cafe,3,634.11,0.05,60,662.4,35,Delivered,3.0,UPI
+FD000467,2025-11-10,CU00173,Nagpur,Burger Hub,Burgers,4,1292.84,0.0,60,1352.84,12,Delivered,5.0,UPI
+FD000468,2025-05-03,CU00046,Nagpur,Burger Hub,Burgers,2,634.37,0.1,30,600.93,33,Delivered,4.0,UPI
+FD000469,2025-04-16,CU00642,Aurangabad,Biryani House,Biryani,3,1550.15,0.15,40,1357.63,25,Delivered,4.0,UPI
+FD000470,2025-03-14,CU00421,Pune,Wok Express,Chinese,1,440.25,0.0,40,480.25,12,Delivered,4.0,UPI
+FD000471,2025-03-30,CU00443,Aurangabad,Burger Hub,Burgers,3,870.24,0.1,40,823.22,52,Delivered,4.0,Debit Card
+FD000472,2025-12-30,CU00123,Nashik,Green Bowl,Healthy,3,875.85,0.05,60,892.06,42,Delivered,4.0,UPI
+FD000473,2025-04-20,CU00330,Nagpur,Wok Express,Chinese,2,779.65,0.0,50,829.65,21,Delivered,4.0,UPI
+FD000474,2025-11-09,CU00257,Mumbai,Pizza Point,Pizza,1,418.1,0.2,60,394.48,29,Delivered,4.0,Debit Card
+FD000475,2025-03-22,CU00117,Pune,Coastal Curry,Seafood,5,4098.42,0.0,60,4158.42,42,Delivered,5.0,Credit Card
+FD000476,2025-05-09,CU00301,Nashik,Biryani House,Biryani,2,1036.56,0.05,30,1014.73,17,Delivered,5.0,Debit Card
+FD000477,2025-05-30,CU00274,Mumbai,Coastal Curry,Seafood,3,1959.35,0.1,40,1803.41,24,Delivered,4.0,UPI
+FD000478,2025-03-25,CU00082,Nashik,Green Bowl,Healthy,1,312.23,0.15,60,325.39,35,Delivered,5.0,Cash
+FD000479,2025-06-13,CU00548,Pune,Green Bowl,Healthy,3,1265.73,0.0,60,1325.73,31,Returned,,Cash
+FD000480,2025-09-06,CU00095,Nagpur,Wok Express,Chinese,4,1773.85,0.1,30,1626.47,39,Delivered,5.0,UPI
+FD000481,2025-07-27,CU00353,Pune,Biryani House,Biryani,5,2158.3,0.0,60,2218.3,29,Delivered,4.0,Debit Card
+FD000482,2025-08-10,CU00063,Nashik,Coastal Curry,Seafood,1,775.55,0.2,40,660.44,61,Delivered,5.0,Cash
+FD000483,2025-09-16,CU00632,Aurangabad,Spice Route,North Indian,5,2451.48,0.05,30,2358.9,26,Delivered,4.0,Cash
+FD000484,2025-10-30,CU00170,Pune,Sweet Treats,Desserts,5,897.34,0.0,60,957.34,22,Delivered,4.0,UPI
+FD000485,2025-12-18,CU00547,Pune,Cafe Central,Cafe,4,1035.96,0.2,20,848.77,41,Delivered,4.0,Debit Card
+FD000486,2025-08-12,CU00466,Aurangabad,Sweet Treats,Desserts,3,618.06,0.1,60,616.25,50,Delivered,4.0,UPI
+FD000487,2025-01-11,CU00081,Pune,Pizza Point,Pizza,3,2099.71,0.1,50,1939.74,22,Delivered,3.0,Credit Card
+FD000488,2025-05-29,CU00201,Mumbai,Wok Express,Chinese,3,1260.95,0.1,60,1194.85,29,Delivered,4.0,Credit Card
+FD000489,2025-05-03,CU00549,Aurangabad,Burger Hub,Burgers,5,1328.54,0.1,40,1235.68,39,Delivered,5.0,Credit Card
+FD000490,2025-06-05,CU00354,Mumbai,Urban Tandoor,South Indian,4,966.14,0.0,50,1016.14,48,Delivered,5.0,Debit Card
+FD000491,2025-04-13,CU00244,Nagpur,Green Bowl,Healthy,4,1503.55,0.15,20,1298.02,37,Delivered,1.0,Credit Card
+FD000492,2025-04-22,CU00580,Mumbai,Spice Route,North Indian,1,539.17,0.0,20,559.17,42,Returned,,Credit Card
+FD000493,2025-09-03,CU00427,Nagpur,Urban Tandoor,South Indian,2,602.84,0.0,30,632.84,18,Cancelled,,Debit Card
+FD000494,2025-03-22,CU00126,Pune,Wok Express,Chinese,2,869.48,0.0,40,909.48,20,Cancelled,,Cash
+FD000495,2025-07-27,CU00260,Aurangabad,Green Bowl,Healthy,3,968.91,0.2,60,835.12,27,Delivered,4.0,Credit Card
+FD000496,2025-05-08,CU00202,Nashik,Spice Route,North Indian,2,893.69,0.0,60,953.69,33,Delivered,4.0,Credit Card
+FD000497,2025-09-22,CU00578,Nagpur,Cafe Central,Cafe,4,1104.32,0.0,50,1154.32,30,Delivered,4.0,Cash
+FD000498,2025-09-09,CU00380,Mumbai,Urban Tandoor,South Indian,3,712.55,0.05,30,706.93,38,Delivered,3.0,UPI
+FD000499,2025-12-24,CU00593,Mumbai,Pizza Point,Pizza,3,2096.13,0.05,60,2051.32,30,Delivered,3.0,Debit Card
+FD000500,2025-12-30,CU00009,Nashik,Pizza Point,Pizza,5,2418.5,0.1,20,2196.65,25,Delivered,5.0,Credit Card
+FD000501,2025-11-18,CU00119,Mumbai,Burger Hub,Burgers,4,1610.53,0.1,20,1469.48,41,Delivered,2.0,Cash
+FD000502,2025-11-16,CU00410,Nashik,Sweet Treats,Desserts,5,1301.65,0.1,50,1221.49,50,Delivered,3.0,UPI
+FD000503,2025-04-29,CU00393,Nashik,Spice Route,North Indian,3,1597.68,0.15,20,1378.03,38,Delivered,4.0,
+FD000504,2025-03-17,CU00089,Nagpur,Urban Tandoor,South Indian,2,622.94,0.0,30,652.94,29,Delivered,3.0,Debit Card
+FD000505,2025-01-21,CU00072,Mumbai,Green Bowl,Healthy,3,1271.16,0.15,50,1130.49,28,Delivered,4.0,Credit Card
+FD000506,2025-10-15,CU00616,Nagpur,Urban Tandoor,South Indian,3,853.71,0.05,20,831.02,34,Delivered,5.0,Credit Card
+FD000507,2025-12-30,CU00248,Pune,Spice Route,North Indian,2,716.34,0.1,60,704.7,39,Delivered,4.0,Cash
+FD000508,2025-02-16,CU00611,Pune,Sweet Treats,Desserts,4,703.94,0.0,20,723.94,24,Delivered,3.0,UPI
+FD000509,2025-01-07,CU00469,Mumbai,Pizza Point,Pizza,4,2153.85,0.05,20,2066.16,31,Delivered,4.0,UPI
+FD000510,2025-11-19,CU00239,Pune,Biryani House,Biryani,3,1169.29,0.15,60,1053.9,36,Delivered,5.0,Credit Card
+FD000511,2025-12-31,CU00317,Nagpur,Cafe Central,Cafe,5,1111.39,0.05,30,1085.82,36,Delivered,4.0,UPI
+FD000512,2025-04-09,CU00283,Nashik,Coastal Curry,Seafood,4,2546.93,0.05,30,2449.58,30,Delivered,3.0,Debit Card
+FD000513,2025-01-22,CU00565,Nagpur,Spice Route,North Indian,1,397.62,0.2,50,368.1,38,Delivered,4.0,UPI
+FD000514,2025-06-26,CU00431,Mumbai,Green Bowl,Healthy,1,322.12,0.15,30,303.8,33,Delivered,5.0,UPI
+FD000515,2025-06-20,CU00518,Mumbai,Spice Route,North Indian,3,1423.76,0.0,30,1453.76,23,Returned,,UPI
+FD000516,2025-02-24,CU00358,Nagpur,Sweet Treats,Desserts,4,786.45,0.0,40,826.45,40,Cancelled,,Debit Card
+FD000517,2025-08-14,CU00466,Pune,Wok Express,Chinese,5,1796.48,0.0,50,1846.48,42,Delivered,4.0,Credit Card
+FD000518,2025-07-03,CU00623,Pune,Sweet Treats,Desserts,1,263.54,0.0,50,313.54,43,Delivered,4.0,UPI
+FD000519,2025-04-19,CU00369,Aurangabad,Wok Express,Chinese,5,1457.71,0.0,40,1497.71,44,Delivered,1.0,Credit Card
+FD000520,2025-12-16,CU00574,Nagpur,Burger Hub,Burgers,3,1215.85,0.1,60,1154.26,39,Delivered,4.0,UPI
+FD000521,2025-10-16,CU00313,Nagpur,Spice Route,North Indian,2,1073.33,0.1,40,1006.0,30,Delivered,5.0,Credit Card
+FD000522,2025-11-13,CU00555,Mumbai,Sweet Treats,Desserts,2,470.66,0.0,30,500.66,34,Delivered,5.0,Cash
+FD000523,2025-06-24,CU00640,Mumbai,Cafe Central,Cafe,5,1260.84,0.0,60,1320.84,36,Delivered,4.0,Debit Card
+FD000524,2025-05-22,CU00311,Aurangabad,Burger Hub,Burgers,2,607.77,0.0,50,657.77,33,Delivered,5.0,UPI
+FD000525,2025-04-29,CU00454,Mumbai,Pizza Point,Pizza,3,1252.78,0.05,20,1210.14,42,Delivered,4.0,Credit Card
+FD000526,2025-02-04,CU00347,Aurangabad,Wok Express,Chinese,4,1582.05,0.0,30,1612.05,23,Delivered,5.0,UPI
+FD000527,2025-11-22,CU00585,Mumbai,Wok Express,Chinese,2,543.0,0.0,30,573.0,42,Delivered,4.0,UPI
+FD000528,2025-08-12,CU00112,Aurangabad,Coastal Curry,Seafood,5,4184.53,0.2,60,3407.62,35,Delivered,4.0,UPI
+FD000529,2025-06-22,CU00488,Nashik,Pizza Point,Pizza,5,2231.66,0.0,40,2271.66,32,Delivered,5.0,UPI
+FD000530,2025-09-22,CU00547,Aurangabad,Biryani House,Biryani,5,2355.19,0.0,40,2395.19,29,Delivered,3.0,UPI
+FD000531,2025-03-19,CU00217,Nagpur,Cafe Central,Cafe,4,727.84,0.1,60,715.06,20,Delivered,4.0,UPI
+FD000532,2025-11-27,CU00273,Aurangabad,Pizza Point,Pizza,2,1386.7,0.0,30,1416.7,29,Delivered,3.0,Debit Card
+FD000533,2025-11-25,CU00610,Mumbai,Coastal Curry,Seafood,3,1477.31,0.0,20,1497.31,35,Delivered,5.0,Credit Card
+FD000534,2025-10-04,CU00464,Nagpur,Burger Hub,Burgers,2,646.56,0.0,60,706.56,43,Delivered,4.0,Credit Card
+FD000535,2025-02-23,CU00459,Nagpur,Pizza Point,Pizza,1,442.51,0.1,50,448.26,29,Delivered,5.0,Credit Card
+FD000536,2025-11-21,CU00186,Nagpur,Spice Route,North Indian,4,1696.92,0.0,50,1746.92,53,Delivered,5.0,UPI
+FD000537,2025-04-23,CU00060,Mumbai,Cafe Central,Cafe,4,1141.42,0.05,60,1144.35,30,Delivered,2.0,Cash
+FD000538,2025-09-28,CU00560,Nagpur,Cafe Central,Cafe,4,876.92,0.05,50,883.08,27,Delivered,3.0,UPI
+FD000539,2025-05-10,CU00073,Pune,Spice Route,North Indian,1,376.65,0.05,20,377.82,25,Delivered,5.0,Debit Card
+FD000540,2025-05-15,CU00353,Nagpur,Burger Hub,Burgers,4,1353.48,0.0,40,1393.48,22,Delivered,3.0,Cash
+FD000541,2025-07-16,CU00617,Nagpur,Spice Route,North Indian,3,1489.48,0.05,20,1435.0,35,Delivered,4.0,UPI
+FD000542,2025-12-23,CU00335,Nagpur,Spice Route,North Indian,3,1413.34,0.1,60,1332.01,32,Delivered,5.0,Cash
+FD000543,2025-06-29,CU00404,Nagpur,Spice Route,North Indian,2,979.0,0.2,60,843.2,42,Delivered,5.0,UPI
+FD000544,2025-04-12,CU00322,Aurangabad,Sweet Treats,Desserts,3,775.09,0.0,60,835.09,36,Delivered,1.0,UPI
+FD000545,2025-12-24,CU00136,Mumbai,Burger Hub,Burgers,3,1195.48,0.1,60,1135.93,36,Delivered,5.0,Debit Card
+FD000546,2025-06-20,CU00014,Mumbai,Sweet Treats,Desserts,5,1148.68,0.1,50,1083.81,33,Delivered,5.0,Debit Card
+FD000547,2025-08-15,CU00258,Aurangabad,Coastal Curry,Seafood,4,2750.15,0.15,50,2387.62,31,Delivered,4.0,Credit Card
+FD000548,2025-08-16,CU00415,Mumbai,Coastal Curry,Seafood,1,733.64,0.1,60,720.28,51,Delivered,4.0,Credit Card
+FD000549,2025-10-30,CU00451,Aurangabad,Urban Tandoor,South Indian,1,278.86,0.05,50,314.92,39,Delivered,4.0,Cash
+FD000550,2025-08-09,CU00235,Mumbai,Wok Express,Chinese,5,1686.46,0.0,60,1746.46,31,Delivered,4.0,UPI
+FD000551,2025-02-11,CU00238,Pune,Burger Hub,Burgers,4,1231.95,0.05,50,1220.35,37,Delivered,5.0,UPI
+FD000552,2025-09-07,CU00387,Mumbai,Burger Hub,Burgers,2,496.22,0.15,20,441.79,25,Delivered,3.0,UPI
+FD000553,2025-05-15,CU00520,Pune,Urban Tandoor,South Indian,2,657.24,0.0,50,707.24,44,Delivered,3.0,Debit Card
+FD000554,2025-07-29,CU00498,Nagpur,Spice Route,North Indian,4,1730.94,0.15,50,1521.3,17,Delivered,4.0,Cash
+FD000555,2025-03-11,CU00369,Nagpur,Biryani House,Biryani,4,1268.51,0.05,60,1265.09,41,Delivered,5.0,Debit Card
+FD000556,2025-02-16,CU00246,Aurangabad,Urban Tandoor,South Indian,5,1618.51,0.0,60,1678.51,32,Delivered,5.0,UPI
+FD000557,2025-05-31,CU00343,Pune,Sweet Treats,Desserts,3,737.01,0.2,60,649.61,49,Delivered,4.0,Cash
+FD000558,2025-10-24,CU00076,Nashik,Green Bowl,Healthy,5,2439.86,0.15,20,2093.88,38,Delivered,3.0,Cash
+FD000559,2025-11-23,CU00521,Pune,Sweet Treats,Desserts,3,550.95,0.0,40,590.95,42,Delivered,3.0,Cash
+FD000560,2025-09-13,CU00361,Nagpur,Wok Express,Chinese,1,347.96,0.05,20,350.56,22,Cancelled,,UPI
+FD000561,2025-03-24,CU00043,Mumbai,Wok Express,Chinese,3,951.14,0.0,40,991.14,28,Delivered,4.0,UPI
+FD000562,2025-02-22,CU00292,Nagpur,Coastal Curry,Seafood,5,3081.99,0.15,20,2639.69,39,Delivered,5.0,UPI
+FD000563,2025-03-22,CU00317,Nashik,Cafe Central,Cafe,3,624.35,0.0,30,654.35,31,Delivered,5.0,Credit Card
+FD000564,2025-08-27,CU00153,Pune,Urban Tandoor,South Indian,3,654.41,0.15,40,596.25,34,Delivered,5.0,UPI
+FD000565,2025-10-02,CU00496,Nashik,Wok Express,Chinese,3,1180.76,0.1,60,1122.68,58,Delivered,5.0,UPI
+FD000566,2025-03-25,CU00450,Nagpur,Urban Tandoor,South Indian,1,208.09,0.05,20,217.69,23,Delivered,3.0,UPI
+FD000567,2025-02-15,CU00049,Nagpur,Coastal Curry,Seafood,4,2437.61,0.1,60,2253.85,25,Delivered,3.0,Credit Card
+FD000568,2025-07-08,CU00567,Nagpur,Biryani House,Biryani,1,397.18,0.0,20,417.18,28,Delivered,5.0,UPI
+FD000569,2025-08-10,CU00160,Aurangabad,Urban Tandoor,South Indian,4,1337.9,0.15,20,1157.22,30,Delivered,5.0,UPI
+FD000570,2025-06-17,CU00484,Pune,Cafe Central,Cafe,3,769.41,0.0,30,799.41,36,Delivered,5.0,UPI
+FD000571,2025-11-03,CU00466,Mumbai,Sweet Treats,Desserts,2,399.8,0.05,30,409.81,29,Delivered,5.0,UPI
+FD000572,2025-03-08,CU00515,Pune,Cafe Central,Cafe,1,218.04,0.1,50,246.24,34,Delivered,3.0,UPI
+FD000573,2025-10-13,CU00639,Nagpur,Cafe Central,Cafe,1,288.8,0.05,60,334.36,27,Delivered,2.0,UPI
+FD000574,2025-05-29,CU00351,Nagpur,Coastal Curry,Seafood,1,765.32,0.1,30,718.79,32,Delivered,4.0,Debit Card
+FD000575,2025-05-06,CU00269,Mumbai,Pizza Point,Pizza,2,1161.87,0.2,60,989.5,44,Delivered,2.0,Cash
+FD000576,2025-04-20,CU00545,Mumbai,Sweet Treats,Desserts,5,1221.6,0.05,60,1220.52,30,Delivered,4.0,Credit Card
+FD000577,2025-06-07,CU00541,Aurangabad,Green Bowl,Healthy,1,394.13,0.0,50,444.13,25,Delivered,5.0,Credit Card
+FD000578,2025-09-28,CU00618,Nashik,Burger Hub,Burgers,1,427.92,0.0,20,447.92,43,Delivered,3.0,Debit Card
+FD000579,2025-12-01,CU00370,Nashik,Coastal Curry,Seafood,2,1681.48,0.1,60,1573.33,31,Delivered,4.0,Credit Card
+FD000580,2025-01-20,CU00326,Nagpur,Coastal Curry,Seafood,5,4016.29,0.1,50,3664.66,37,Returned,,Credit Card
+FD000581,2025-09-01,CU00602,Pune,Green Bowl,Healthy,5,2076.66,0.0,20,2096.66,33,Delivered,5.0,UPI
+FD000582,2025-04-27,CU00441,Nagpur,Wok Express,Chinese,3,872.78,0.05,40,869.14,36,Delivered,5.0,Cash
+FD000583,2025-07-11,CU00354,Nashik,Wok Express,Chinese,3,1173.88,0.0,30,1203.88,31,Delivered,5.0,Cash
+FD000584,2025-01-11,CU00086,Pune,Green Bowl,Healthy,1,431.5,0.0,20,451.5,34,Delivered,5.0,Credit Card
+FD000585,2025-02-07,CU00447,Pune,Green Bowl,Healthy,3,1105.73,0.05,60,1110.45,37,Delivered,5.0,UPI
+FD000586,2025-08-21,CU00429,Nagpur,Sweet Treats,Desserts,5,1237.29,0.15,30,1081.7,27,Cancelled,,Credit Card
+FD000587,2025-02-02,CU00167,Nagpur,Pizza Point,Pizza,5,2132.16,0.0,30,2162.16,59,Delivered,5.0,Debit Card
+FD000588,2025-12-02,CU00468,Aurangabad,Wok Express,Chinese,1,345.1,0.0,50,395.1,26,Delivered,5.0,UPI
+FD000589,2025-09-02,CU00643,Mumbai,Urban Tandoor,South Indian,3,599.48,0.0,30,629.48,41,Delivered,5.0,Cash
+FD000590,2025-07-15,CU00513,Pune,Coastal Curry,Seafood,1,679.38,0.05,40,685.41,37,Cancelled,,UPI
+FD000591,2025-11-20,CU00587,Nashik,Cafe Central,Cafe,2,412.26,0.15,20,370.42,32,Delivered,5.0,Credit Card
+FD000592,2025-12-05,CU00649,Mumbai,Wok Express,Chinese,5,1473.23,0.05,30,1429.57,32,Delivered,3.0,UPI
+FD000593,2025-09-10,CU00150,Nashik,Spice Route,North Indian,1,500.05,0.0,50,550.05,43,Delivered,4.0,Debit Card
+FD000594,2025-08-10,CU00588,Nashik,Urban Tandoor,South Indian,3,934.62,0.1,40,881.16,50,Delivered,4.0,UPI
+FD000595,2025-04-25,CU00630,Nagpur,Pizza Point,Pizza,2,1316.54,0.0,20,1336.54,21,Delivered,4.0,UPI
+FD000596,2025-10-29,CU00084,Mumbai,Urban Tandoor,South Indian,4,1128.36,0.0,20,1148.36,58,Delivered,2.0,Credit Card
+FD000597,2025-02-08,CU00336,Nagpur,Pizza Point,Pizza,4,2028.3,0.0,40,2068.3,40,Delivered,4.0,UPI
+FD000598,2025-07-04,CU00335,Pune,Burger Hub,Burgers,4,1009.84,0.0,20,1029.84,26,Delivered,4.0,UPI
+FD000599,2025-08-13,CU00229,Pune,Burger Hub,Burgers,2,580.41,0.0,40,620.41,48,Delivered,5.0,UPI
+FD000600,2025-11-12,CU00388,Nashik,Coastal Curry,Seafood,4,3307.6,0.15,30,2841.46,43,Delivered,3.0,UPI
+FD000601,2025-06-05,CU00042,Nagpur,Sweet Treats,Desserts,3,656.12,0.05,60,683.32,30,Delivered,5.0,Debit Card
+FD000602,2025-02-06,CU00038,Mumbai,Coastal Curry,Seafood,2,1462.82,0.1,30,1346.54,58,Delivered,4.0,Cash
+FD000603,2025-02-20,CU00274,Mumbai,Wok Express,Chinese,5,1946.94,0.05,20,1869.59,34,Delivered,5.0,UPI
+FD000604,2025-06-27,CU00575,Nashik,Green Bowl,Healthy,2,916.44,0.05,30,900.62,43,Delivered,3.0,Credit Card
+FD000605,2025-07-03,CU00314,Nashik,Cafe Central,Cafe,3,787.2,0.1,50,758.48,31,Delivered,3.0,Credit Card
+FD000606,2025-04-16,CU00642,Nagpur,Spice Route,North Indian,3,1426.0,0.05,50,1404.7,26,Delivered,4.0,Credit Card
+FD000607,2025-01-28,CU00382,Nashik,Coastal Curry,Seafood,4,2652.41,0.0,20,2672.41,45,Delivered,3.0,Credit Card
+FD000608,2025-04-05,CU00186,Nagpur,Burger Hub,Burgers,3,758.41,0.1,20,702.57,41,Delivered,5.0,Cash
+FD000609,2025-09-15,CU00198,Mumbai,Wok Express,Chinese,2,779.38,0.0,60,839.38,62,Delivered,4.0,Debit Card
+FD000610,2025-07-31,CU00105,Nagpur,Urban Tandoor,South Indian,4,1135.18,0.0,50,1185.18,51,Delivered,4.0,Debit Card
+FD000611,2025-03-11,CU00601,Nagpur,Pizza Point,Pizza,4,2714.86,0.15,40,2347.63,40,Delivered,5.0,Debit Card
+FD000612,2025-02-13,CU00616,Aurangabad,Green Bowl,Healthy,4,1705.09,0.05,20,1639.84,45,Delivered,4.0,Cash
+FD000613,2025-12-11,CU00419,Aurangabad,Spice Route,North Indian,4,1758.8,0.15,20,1514.98,49,Delivered,4.0,Debit Card
+FD000614,2025-11-28,CU00271,Pune,Burger Hub,Burgers,3,1056.05,0.0,60,1116.05,40,Delivered,5.0,Cash
+FD000615,2025-07-20,CU00303,Nagpur,Burger Hub,Burgers,4,1363.9,0.1,30,1257.51,40,Delivered,4.0,Debit Card
+FD000616,2025-04-29,CU00193,Nagpur,Green Bowl,Healthy,5,2229.95,0.05,20,2138.45,25,Delivered,5.0,UPI
+FD000617,2025-09-04,CU00563,Pune,Sweet Treats,Desserts,5,1249.86,0.2,30,1029.89,31,Delivered,5.0,Credit Card
+FD000618,2025-01-28,CU00074,Pune,Wok Express,Chinese,2,774.14,0.2,40,659.31,30,Delivered,4.0,UPI
+FD000619,2025-04-22,CU00064,Nagpur,Spice Route,North Indian,3,1221.36,0.0,60,1281.36,42,Delivered,2.0,UPI
+FD000620,2025-03-27,CU00587,Pune,Spice Route,North Indian,1,491.06,0.0,50,541.06,25,Delivered,3.0,UPI
+FD000621,2025-05-11,CU00169,Nagpur,Green Bowl,Healthy,4,1584.71,0.1,50,1476.24,27,Delivered,4.0,Cash
+FD000622,2025-05-13,CU00067,Nagpur,Urban Tandoor,South Indian,5,1153.68,0.0,20,1173.68,44,Delivered,5.0,Credit Card
+FD000623,2025-12-30,CU00036,Aurangabad,Cafe Central,Cafe,2,449.05,0.05,20,446.6,51,Delivered,5.0,Cash
+FD000624,2025-05-28,CU00433,Mumbai,Cafe Central,Cafe,4,761.14,0.1,30,715.03,28,Delivered,4.0,Credit Card
+FD000625,2025-07-29,CU00393,Nashik,Sweet Treats,Desserts,1,179.78,0.05,40,210.8,34,Delivered,5.0,Debit Card
+FD000626,2025-01-05,CU00122,Mumbai,Burger Hub,Burgers,4,1636.4,0.05,40,1594.58,40,Delivered,4.0,Credit Card
+FD000627,2025-01-18,CU00573,Pune,Wok Express,Chinese,1,424.07,0.0,50,474.07,36,Delivered,3.0,UPI
+FD000628,2025-03-10,CU00189,Mumbai,Cafe Central,Cafe,1,210.09,0.0,60,270.09,44,Delivered,4.0,UPI
+FD000629,2025-05-29,CU00270,Aurangabad,Biryani House,Biryani,2,611.55,0.15,20,539.82,44,Delivered,4.0,Debit Card
+FD000630,2025-07-15,CU00477,Aurangabad,Cafe Central,Cafe,4,750.38,0.2,40,640.3,22,Delivered,4.0,Credit Card
+FD000631,2025-11-25,CU00197,Pune,Urban Tandoor,South Indian,5,1113.89,0.05,60,1118.2,22,Delivered,1.0,Credit Card
+FD000632,2025-04-08,CU00517,Aurangabad,Urban Tandoor,South Indian,3,939.47,0.1,30,875.52,40,Delivered,5.0,UPI
+FD000633,2025-08-15,CU00087,Nashik,Spice Route,North Indian,3,1030.01,0.05,40,1018.51,53,Delivered,3.0,UPI
+FD000634,2025-05-11,CU00170,Nagpur,Green Bowl,Healthy,3,961.09,0.05,50,963.03,38,Delivered,4.0,Credit Card
+FD000635,2025-07-02,CU00500,Mumbai,Coastal Curry,Seafood,5,3735.35,0.05,60,3608.58,20,Delivered,5.0,Cash
+FD000636,2025-09-04,CU00165,Pune,Burger Hub,Burgers,3,1199.46,0.0,20,1219.46,26,Delivered,5.0,Debit Card
+FD000637,2025-11-13,CU00374,Nagpur,Burger Hub,Burgers,1,402.57,0.0,40,442.57,36,Delivered,2.0,Debit Card
+FD000638,2025-09-30,CU00194,Mumbai,Spice Route,North Indian,2,1076.4,0.05,50,1072.58,38,Delivered,3.0,Credit Card
+FD000639,2025-03-29,CU00383,Mumbai,Urban Tandoor,South Indian,4,1141.71,0.0,40,1181.71,37,Delivered,5.0,UPI
+FD000640,2025-07-16,CU00344,Nagpur,Spice Route,North Indian,2,961.46,0.0,20,981.46,46,Delivered,5.0,UPI
+FD000641,2025-05-11,CU00141,Pune,Green Bowl,Healthy,3,1434.02,0.0,60,1494.02,36,Cancelled,,Credit Card
+FD000642,2025-06-03,CU00372,Pune,Cafe Central,Cafe,3,912.09,0.1,40,860.88,23,Delivered,4.0,UPI
+FD000643,2025-10-13,CU00399,Nagpur,Coastal Curry,Seafood,4,1958.12,0.1,40,1802.31,41,Delivered,4.0,Credit Card
+FD000644,2025-06-05,CU00472,Nashik,Cafe Central,Cafe,2,554.92,0.05,30,557.18,13,Delivered,4.0,UPI
+FD000645,2025-06-14,CU00618,Nagpur,Pizza Point,Pizza,4,2452.91,0.2,40,2002.33,22,Delivered,5.0,Credit Card
+FD000646,2025-04-19,CU00068,Mumbai,Green Bowl,Healthy,5,2315.63,0.0,30,2345.63,18,Delivered,5.0,UPI
+FD000647,2025-06-01,CU00308,Nashik,Sweet Treats,Desserts,2,382.92,0.1,30,374.63,19,Returned,,UPI
+FD000648,2025-12-28,CU00408,Aurangabad,Coastal Curry,Seafood,4,3013.87,0.0,40,3053.87,61,Cancelled,,UPI
+FD000649,2025-05-07,CU00116,Nagpur,Biryani House,Biryani,2,993.72,0.1,20,914.34,36,Delivered,3.0,Debit Card
+FD000650,2025-02-16,CU00129,Nagpur,Burger Hub,Burgers,1,258.61,0.1,40,272.74,17,Returned,,UPI
+FD000651,2025-01-01,CU00308,Pune,Urban Tandoor,South Indian,2,461.17,0.0,50,511.17,45,Delivered,3.0,UPI
+FD000652,2025-10-20,CU00159,Pune,Coastal Curry,Seafood,1,656.88,0.15,60,618.35,32,Delivered,2.0,UPI
+FD000653,2025-02-17,CU00638,Pune,Green Bowl,Healthy,3,1403.87,0.15,60,1253.29,35,Delivered,5.0,UPI
+FD000654,2025-04-19,CU00018,Mumbai,Green Bowl,Healthy,5,2366.75,0.15,50,2061.74,47,Delivered,5.0,Credit Card
+FD000655,2025-01-26,CU00256,Mumbai,Coastal Curry,Seafood,3,1838.76,0.05,50,1796.82,25,Delivered,4.0,
+FD000656,2025-11-11,CU00024,Nagpur,Wok Express,Chinese,1,459.14,0.0,40,499.14,33,Delivered,4.0,Credit Card
+FD000657,2025-01-31,CU00153,Nagpur,Urban Tandoor,South Indian,4,1279.89,0.05,20,1235.89,25,Returned,,Credit Card
+FD000658,2025-12-08,CU00269,Pune,Cafe Central,Cafe,5,1103.1,0.1,20,1012.79,33,Cancelled,,UPI
+FD000659,2025-08-19,CU00219,Nashik,Green Bowl,Healthy,1,479.5,0.0,40,519.5,38,Delivered,5.0,Credit Card
+FD000660,2025-08-16,CU00265,Nagpur,Cafe Central,Cafe,3,593.06,0.0,20,613.06,33,Delivered,4.0,Credit Card
+FD000661,2025-05-28,CU00035,Nagpur,Wok Express,Chinese,5,1630.18,0.0,50,1680.18,33,Delivered,1.0,Credit Card
+FD000662,2025-11-02,CU00136,Mumbai,Green Bowl,Healthy,5,2057.07,0.0,20,2077.07,32,Delivered,4.0,UPI
+FD000663,2025-02-23,CU00471,Nagpur,Cafe Central,Cafe,4,785.21,0.0,60,845.21,27,Delivered,5.0,UPI
+FD000664,2025-11-11,CU00638,Mumbai,Cafe Central,Cafe,3,720.38,0.0,60,780.38,29,Delivered,2.0,Credit Card
+FD000665,2025-12-27,CU00603,Nagpur,Green Bowl,Healthy,5,2242.22,0.0,20,2262.22,32,Delivered,1.0,Debit Card
+FD000666,2025-04-28,CU00589,Mumbai,Green Bowl,Healthy,1,309.03,0.0,30,339.03,29,Delivered,4.0,Credit Card
+FD000667,2025-08-19,CU00429,Pune,Burger Hub,Burgers,4,1511.06,0.0,40,1551.06,31,Delivered,4.0,UPI
+FD000668,2025-02-03,CU00426,Nagpur,Biryani House,Biryani,3,1482.84,0.2,40,1226.27,30,Delivered,2.0,Debit Card
+FD000669,2025-03-08,CU00556,Mumbai,Burger Hub,Burgers,2,822.32,0.15,50,748.97,43,Delivered,4.0,UPI
+FD000670,2025-12-17,CU00124,Nagpur,Coastal Curry,Seafood,4,3067.62,0.1,40,2800.86,40,Delivered,5.0,UPI
+FD000671,2025-07-09,CU00045,Nashik,Cafe Central,Cafe,3,809.18,0.0,40,849.18,27,Delivered,4.0,UPI
+FD000672,2025-09-27,CU00239,Aurangabad,Wok Express,Chinese,1,425.64,0.1,30,413.08,43,Cancelled,,UPI
+FD000673,2025-07-16,CU00120,Nagpur,Cafe Central,Cafe,1,196.11,0.1,30,206.5,44,Delivered,5.0,Debit Card
+FD000674,2025-11-15,CU00379,Mumbai,Cafe Central,Cafe,2,508.25,0.1,40,497.42,35,Delivered,1.0,UPI
+FD000675,2025-04-22,CU00359,Nashik,Sweet Treats,Desserts,2,562.01,0.1,50,555.81,41,Delivered,4.0,UPI
+FD000676,2025-01-04,CU00021,Pune,Wok Express,Chinese,2,918.87,0.05,60,932.92,22,Delivered,5.0,UPI
+FD000677,2025-09-17,CU00363,Mumbai,Cafe Central,Cafe,5,1293.85,0.1,40,1204.46,19,Delivered,5.0,Credit Card
+FD000678,2025-10-10,CU00187,Nagpur,Sweet Treats,Desserts,5,1196.44,0.05,50,1186.61,33,Delivered,3.0,UPI
+FD000679,2025-10-29,CU00089,Pune,Sweet Treats,Desserts,4,948.19,0.05,60,960.78,43,Delivered,3.0,UPI
+FD000680,2025-10-10,CU00154,Pune,Sweet Treats,Desserts,2,436.85,0.1,50,443.16,48,Delivered,5.0,Credit Card
+FD000681,2025-01-24,CU00173,Mumbai,Green Bowl,Healthy,3,1036.8,0.0,40,1076.8,38,Delivered,3.0,Cash
+FD000682,2025-09-28,CU00030,Mumbai,Sweet Treats,Desserts,1,194.51,0.15,60,225.34,27,Delivered,5.0,UPI
+FD000683,2025-09-04,CU00267,Mumbai,Wok Express,Chinese,3,1087.92,0.1,40,1019.12,21,Delivered,3.0,UPI
+FD000684,2025-12-30,CU00292,Aurangabad,Sweet Treats,Desserts,5,955.06,0.05,40,947.3,40,Returned,,Credit Card
+FD000685,2025-05-20,CU00166,Aurangabad,Cafe Central,Cafe,1,210.92,0.0,30,240.92,33,Delivered,5.0,Credit Card
+FD000686,2025-12-05,CU00571,Nagpur,Urban Tandoor,South Indian,5,1037.62,0.0,30,1067.62,39,Delivered,3.0,UPI
+FD000687,2025-07-05,CU00214,Mumbai,Urban Tandoor,South Indian,4,1035.93,0.2,50,878.75,35,Delivered,5.0,Debit Card
+FD000688,2025-11-21,CU00251,Pune,Biryani House,Biryani,4,1723.4,0.05,20,1657.23,29,Delivered,2.0,UPI
+FD000689,2025-06-18,CU00108,Pune,Pizza Point,Pizza,1,569.61,0.0,40,609.61,15,Delivered,5.0,Debit Card
+FD000690,2025-05-13,CU00512,Nashik,Coastal Curry,Seafood,1,539.42,0.1,30,515.48,17,Returned,,UPI
+FD000691,2025-09-22,CU00341,Mumbai,Coastal Curry,Seafood,4,3143.32,0.05,50,3036.15,31,Delivered,3.0,UPI
+FD000692,2025-03-05,CU00451,Pune,Burger Hub,Burgers,3,1110.97,0.0,40,1150.97,24,Cancelled,,Cash
+FD000693,2025-07-24,CU00038,Nagpur,Coastal Curry,Seafood,1,710.14,0.0,60,770.14,32,Delivered,2.0,UPI
+FD000694,2025-06-12,CU00367,Nashik,Burger Hub,Burgers,5,1418.14,0.15,60,1265.42,37,Delivered,3.0,Cash
+FD000695,2025-10-01,CU00168,Aurangabad,Burger Hub,Burgers,2,762.17,0.1,30,715.96,40,Delivered,5.0,UPI
+FD000696,2025-01-06,CU00278,Mumbai,Pizza Point,Pizza,4,2503.52,0.15,20,2147.99,18,Delivered,4.0,Cash
+FD000697,2025-11-03,CU00480,Nashik,Burger Hub,Burgers,2,652.51,0.05,40,659.88,31,Delivered,2.0,UPI
+FD000698,2025-08-11,CU00203,Nagpur,Urban Tandoor,South Indian,5,1467.2,0.1,20,1340.48,35,Delivered,4.0,UPI
+FD000699,2025-09-24,CU00054,Pune,Biryani House,Biryani,1,354.9,0.05,50,387.15,52,Delivered,4.0,UPI
+FD000700,2025-05-01,CU00517,Mumbai,Coastal Curry,Seafood,2,1381.74,0.1,40,1283.57,31,Delivered,4.0,Credit Card
+FD000701,2025-03-25,CU00353,Nashik,Coastal Curry,Seafood,5,3173.78,0.05,20,3035.09,12,Delivered,3.0,Credit Card
+FD000702,2025-01-02,CU00186,Nagpur,Urban Tandoor,South Indian,5,1321.45,0.15,30,1153.23,19,Delivered,4.0,Debit Card
+FD000703,2025-12-04,CU00540,Nagpur,Coastal Curry,Seafood,3,1985.52,0.1,40,1826.96,48,Delivered,4.0,Cash
+FD000704,2025-12-10,CU00021,Aurangabad,Coastal Curry,Seafood,1,631.42,0.0,30,661.42,20,Delivered,4.0,UPI
+FD000705,2025-02-06,CU00152,Nagpur,Urban Tandoor,South Indian,3,687.31,0.0,60,747.31,37,Delivered,4.0,UPI
+FD000706,2025-06-03,CU00406,Nashik,Spice Route,North Indian,3,1251.47,0.0,40,1291.47,29,Delivered,4.0,Credit Card
+FD000707,2025-11-27,CU00564,Pune,Biryani House,Biryani,3,1387.45,0.05,30,1348.07,25,Delivered,5.0,Credit Card
+FD000708,2025-11-11,CU00644,Aurangabad,Wok Express,Chinese,5,1957.01,0.1,50,1811.31,25,Delivered,3.0,UPI
+FD000709,2025-07-23,CU00002,Nagpur,Wok Express,Chinese,3,1159.47,0.0,40,1199.47,43,Delivered,3.0,Credit Card
+FD000710,2025-07-20,CU00472,Nashik,Spice Route,North Indian,5,2087.51,0.15,30,1804.38,22,Delivered,5.0,Cash
+FD000711,2025-02-03,CU00360,Aurangabad,Pizza Point,Pizza,3,2050.14,0.0,30,2080.14,54,Delivered,5.0,UPI
+FD000712,2025-05-20,CU00292,Mumbai,Biryani House,Biryani,3,1045.13,0.1,50,990.61,19,Delivered,2.0,Debit Card
+FD000713,2025-03-04,CU00380,Pune,Biryani House,Biryani,1,461.34,0.0,30,491.34,39,Delivered,4.0,UPI
+FD000714,2025-03-21,CU00559,Aurangabad,Pizza Point,Pizza,3,1623.5,0.0,40,1663.5,39,Delivered,4.0,Cash
+FD000715,2025-03-22,CU00004,Nashik,Green Bowl,Healthy,1,286.41,0.0,20,306.41,28,Delivered,5.0,Credit Card
+FD000716,2025-09-20,CU00561,Mumbai,Wok Express,Chinese,3,1044.79,0.0,20,1064.79,20,Delivered,2.0,UPI
+FD000717,2025-03-01,CU00376,Pune,Green Bowl,Healthy,1,415.98,0.15,60,413.58,46,Returned,,Credit Card
+FD000718,2025-03-13,CU00330,Nashik,Pizza Point,Pizza,4,2832.12,0.1,60,2608.9,34,Delivered,4.0,Cash
+FD000719,2025-04-11,CU00402,Aurangabad,Green Bowl,Healthy,4,1860.58,0.2,40,1528.47,23,Delivered,4.0,UPI
+FD000720,2025-12-08,CU00237,Mumbai,Burger Hub,Burgers,1,393.8,0.1,30,384.42,43,Delivered,4.0,Credit Card
+FD000721,2025-07-01,CU00008,Pune,Burger Hub,Burgers,2,845.94,0.0,50,895.94,25,Delivered,3.0,Credit Card
+FD000722,2025-11-01,CU00127,Aurangabad,Biryani House,Biryani,3,1289.45,0.05,50,1274.97,36,Delivered,3.0,UPI
+FD000723,2025-07-24,CU00563,Nagpur,Pizza Point,Pizza,2,834.41,0.05,30,822.69,22,Cancelled,,Debit Card
+FD000724,2025-07-19,CU00474,Pune,Urban Tandoor,South Indian,4,915.85,0.2,50,782.68,50,Delivered,4.0,Credit Card
+FD000725,2025-03-27,CU00009,Aurangabad,Green Bowl,Healthy,2,912.7,0.1,40,861.43,26,Delivered,4.0,Debit Card
+FD000726,2025-09-24,CU00106,Mumbai,Coastal Curry,Seafood,4,2469.86,0.1,30,2252.88,54,Delivered,3.0,UPI
+FD000727,2025-12-12,CU00549,Nagpur,Cafe Central,Cafe,3,859.93,0.0,20,879.93,32,Delivered,5.0,UPI
+FD000728,2025-03-26,CU00169,Mumbai,Coastal Curry,Seafood,2,1229.24,0.1,50,1156.32,28,Delivered,3.0,UPI
+FD000729,2025-02-12,CU00559,Aurangabad,Green Bowl,Healthy,3,995.54,0.0,20,1015.54,18,Delivered,5.0,Credit Card
+FD000730,2025-06-29,CU00401,Aurangabad,Sweet Treats,Desserts,3,625.19,0.05,20,613.93,38,Delivered,4.0,UPI
+FD000731,2025-12-04,CU00454,Pune,Burger Hub,Burgers,1,281.48,0.0,30,311.48,37,Delivered,5.0,UPI
+FD000732,2025-09-29,CU00403,Pune,Green Bowl,Healthy,3,947.31,0.05,30,929.94,41,Delivered,4.0,UPI
+FD000733,2025-12-11,CU00307,Pune,Burger Hub,Burgers,5,1646.42,0.05,40,1604.1,36,Delivered,5.0,UPI
+FD000734,2025-04-07,CU00645,Nagpur,Cafe Central,Cafe,4,1235.81,0.0,60,1295.81,33,Delivered,4.0,UPI
+FD000735,2025-07-25,CU00639,Nagpur,Wok Express,Chinese,2,909.95,0.0,30,939.95,14,Delivered,4.0,Credit Card
+FD000736,2025-05-25,CU00065,Pune,Spice Route,North Indian,2,981.91,0.05,20,952.81,31,Delivered,4.0,UPI
+FD000737,2025-08-30,CU00278,Nashik,Green Bowl,Healthy,4,1767.79,0.1,60,1651.01,41,Delivered,3.0,UPI
+FD000738,2025-12-12,CU00410,Mumbai,Sweet Treats,Desserts,5,1215.37,0.1,50,1143.83,50,Delivered,1.0,Debit Card
+FD000739,2025-10-03,CU00094,Nagpur,Wok Express,Chinese,4,1654.93,0.1,20,1509.43,42,Delivered,5.0,UPI
+FD000740,2025-06-09,CU00412,Nashik,Pizza Point,Pizza,3,1552.75,0.1,60,1457.47,39,Delivered,5.0,Credit Card
+FD000741,2025-02-12,CU00005,Pune,Cafe Central,Cafe,3,886.41,0.15,50,803.45,32,Delivered,4.0,UPI
+FD000742,2025-02-13,CU00320,Nagpur,Green Bowl,Healthy,3,1346.19,0.0,40,1386.19,30,Delivered,5.0,Cash
+FD000743,2025-05-28,CU00252,Mumbai,Green Bowl,Healthy,5,2245.31,0.1,20,2040.78,12,Delivered,4.0,Credit Card
+FD000744,2025-05-05,CU00385,Nagpur,Spice Route,North Indian,1,415.96,0.05,20,415.16,42,Delivered,5.0,Credit Card
+FD000745,2025-11-23,CU00192,Nagpur,Sweet Treats,Desserts,3,643.23,0.1,40,618.91,40,Delivered,5.0,UPI
+FD000746,2025-03-21,CU00430,Nashik,Cafe Central,Cafe,5,1474.28,0.05,60,1460.57,37,Delivered,4.0,UPI
+FD000747,2025-01-30,CU00365,Pune,Green Bowl,Healthy,3,1440.23,0.0,60,1500.23,31,Delivered,5.0,Cash
+FD000748,2025-01-01,CU00620,Mumbai,Wok Express,Chinese,3,1334.24,0.05,50,1317.53,42,Delivered,5.0,Credit Card
+FD000749,2025-11-15,CU00491,Pune,Pizza Point,Pizza,3,1731.69,0.0,50,1781.69,37,Delivered,4.0,Credit Card
+FD000750,2025-12-17,CU00262,Aurangabad,Sweet Treats,Desserts,1,183.66,0.0,40,223.66,28,Delivered,5.0,UPI
+FD000751,2025-03-24,CU00401,Nagpur,Sweet Treats,Desserts,3,706.47,0.0,60,766.47,30,Delivered,3.0,Credit Card
+FD000752,2025-05-31,CU00207,Aurangabad,Urban Tandoor,South Indian,1,227.9,0.0,20,247.9,33,Delivered,5.0,Credit Card
+FD000753,2025-04-10,CU00319,Mumbai,Pizza Point,Pizza,3,2031.05,0.2,30,1654.84,33,Cancelled,,Debit Card
+FD000754,2025-06-15,CU00165,Aurangabad,Cafe Central,Cafe,4,1217.39,0.0,50,1267.39,15,Delivered,3.0,UPI
+FD000755,2025-01-10,CU00406,Nagpur,Pizza Point,Pizza,2,1177.88,0.05,50,1168.98,36,Delivered,3.0,Cash
+FD000756,2025-01-14,CU00047,,Green Bowl,Healthy,3,1265.94,0.0,50,1315.94,29,Delivered,2.0,UPI
+FD000757,2025-05-15,CU00381,Nagpur,Cafe Central,Cafe,4,798.71,0.05,20,778.78,43,Delivered,4.0,UPI
+FD000758,2025-05-12,CU00509,Aurangabad,Pizza Point,Pizza,5,2424.71,0.05,30,2333.48,56,Delivered,5.0,UPI
+FD000759,2025-01-08,CU00295,Pune,Cafe Central,Cafe,5,1489.4,0.05,20,1434.93,12,Delivered,3.0,Cash
+FD000760,2025-02-03,CU00213,Pune,Biryani House,Biryani,2,954.66,0.0,20,974.66,44,Delivered,1.0,Debit Card
+FD000761,2025-10-09,CU00362,Mumbai,Urban Tandoor,South Indian,4,1228.06,0.0,30,1258.06,29,Delivered,3.0,UPI
+FD000762,2025-01-23,CU00349,Aurangabad,Spice Route,North Indian,5,1652.83,0.1,50,1537.54,26,Delivered,5.0,Credit Card
+FD000763,2025-02-15,CU00050,Mumbai,Urban Tandoor,South Indian,2,438.46,0.0,50,488.46,26,Cancelled,,UPI
+FD000764,2025-07-23,CU00431,Nagpur,Burger Hub,Burgers,2,741.46,0.1,60,727.31,36,Delivered,5.0,Cash
+FD000765,2025-10-26,CU00189,Pune,Sweet Treats,Desserts,1,249.79,0.0,20,269.79,38,Delivered,4.0,UPI
+FD000766,2025-11-25,CU00214,Mumbai,Wok Express,Chinese,5,1727.98,0.05,40,1681.58,59,Delivered,4.0,UPI
+FD000767,2025-06-05,CU00461,Mumbai,Urban Tandoor,South Indian,5,1203.98,0.0,30,1233.98,28,Delivered,4.0,UPI
+FD000768,2025-04-03,CU00371,Nagpur,Spice Route,North Indian,1,451.03,0.2,20,380.82,25,Delivered,4.0,Debit Card
+FD000769,2025-09-23,CU00398,Pune,Urban Tandoor,South Indian,3,626.35,0.1,20,583.72,15,Delivered,4.0,UPI
+FD000770,2025-07-13,CU00308,Pune,Wok Express,Chinese,4,1360.42,0.0,50,1410.42,25,Delivered,5.0,Credit Card
+FD000771,2025-03-03,CU00585,Nagpur,Wok Express,Chinese,5,1858.06,0.1,30,1702.26,35,Delivered,5.0,Cash
+FD000772,2025-06-04,CU00141,Mumbai,Green Bowl,Healthy,3,1003.03,0.0,40,1043.03,12,Delivered,4.0,UPI
+FD000773,2025-06-28,CU00525,Nashik,Biryani House,Biryani,5,1554.32,0.05,40,1516.61,23,Delivered,4.0,Credit Card
+FD000774,2025-08-19,CU00162,Nagpur,Pizza Point,Pizza,2,1150.8,0.0,40,1190.8,32,Cancelled,,UPI
+FD000775,2025-04-10,CU00529,Nashik,Pizza Point,Pizza,4,1917.38,0.05,30,1851.51,23,Delivered,4.0,Cash
+FD000776,2025-12-02,CU00543,Pune,Sweet Treats,Desserts,5,1080.19,0.0,40,1120.19,44,Delivered,3.0,UPI
+FD000777,2025-10-09,CU00007,Pune,Burger Hub,Burgers,4,1100.97,0.0,40,1140.97,33,Delivered,4.0,Debit Card
+FD000778,2025-02-26,CU00357,Mumbai,Burger Hub,Burgers,3,1074.28,0.1,20,986.85,34,Delivered,4.0,UPI
+FD000779,2025-04-09,CU00325,Nagpur,Burger Hub,Burgers,2,592.77,0.05,60,623.13,28,Delivered,1.0,Cash
+FD000780,2025-08-08,CU00263,Pune,Urban Tandoor,South Indian,5,1124.51,0.05,30,1098.29,25,Delivered,3.0,UPI
+FD000781,2025-10-25,CU00149,Nashik,Burger Hub,Burgers,2,851.57,0.15,20,743.83,48,Delivered,4.0,UPI
+FD000782,2025-11-16,CU00065,Pune,Coastal Curry,Seafood,2,1069.76,0.0,30,1099.76,30,Delivered,1.0,Cash
+FD000783,2025-07-20,CU00148,Aurangabad,Spice Route,North Indian,4,2119.87,0.0,40,2159.87,19,Delivered,4.0,Debit Card
+FD000784,2025-08-05,CU00069,Pune,Green Bowl,Healthy,1,381.21,0.05,50,412.15,31,Delivered,5.0,Debit Card
+FD000785,2025-04-27,CU00546,Nagpur,Pizza Point,Pizza,2,1203.4,0.0,20,1223.4,38,Cancelled,,UPI
+FD000786,2025-04-30,CU00232,Mumbai,Burger Hub,Burgers,4,1620.29,0.05,60,1599.28,47,Delivered,5.0,Debit Card
+FD000787,2025-04-14,CU00302,Nashik,Sweet Treats,Desserts,1,217.56,0.0,30,247.56,47,Delivered,4.0,Debit Card
+FD000788,2025-01-25,CU00416,Nashik,Green Bowl,Healthy,2,815.22,0.1,30,763.69,43,Delivered,5.0,UPI
+FD000789,2025-08-18,CU00396,Nagpur,Spice Route,North Indian,1,327.99,0.0,30,357.99,39,Delivered,5.0,UPI
+FD000790,2025-07-16,CU00080,Nagpur,Biryani House,Biryani,3,1549.6,0.0,50,1599.6,33,Delivered,2.0,UPI
+FD000791,2025-05-24,CU00634,Pune,Green Bowl,Healthy,1,285.1,0.0,50,335.1,26,Delivered,4.0,UPI
+FD000792,2025-07-08,CU00441,Pune,Biryani House,Biryani,1,505.57,0.1,30,485.01,51,Cancelled,,UPI
+FD000793,2025-08-05,CU00407,Nagpur,Urban Tandoor,South Indian,2,526.53,0.1,60,533.88,32,Delivered,2.0,Debit Card
+FD000794,2025-05-24,CU00024,Nagpur,Pizza Point,Pizza,4,2603.71,0.1,20,2363.34,42,Delivered,4.0,Credit Card
+FD000795,2025-07-01,CU00540,Nashik,Green Bowl,Healthy,1,425.09,0.0,40,465.09,44,Delivered,5.0,UPI
+FD000796,2025-05-05,CU00384,Pune,Cafe Central,Cafe,3,817.75,0.0,20,837.75,21,Delivered,3.0,Debit Card
+FD000797,2025-12-13,CU00413,Aurangabad,Burger Hub,Burgers,2,761.89,0.0,40,801.89,39,Delivered,5.0,UPI
+FD000798,2025-01-30,CU00232,Mumbai,Biryani House,Biryani,3,1048.23,0.0,40,1088.23,27,Delivered,4.0,Credit Card
+FD000799,2025-04-07,CU00412,Nagpur,Coastal Curry,Seafood,2,1403.94,0.0,50,1453.94,20,Delivered,5.0,Credit Card
+FD000800,2025-05-08,CU00026,Nashik,Biryani House,Biryani,5,1750.85,0.1,60,1635.77,25,Delivered,3.0,UPI
+FD000801,2025-11-05,CU00144,Nagpur,Cafe Central,Cafe,2,372.07,0.05,50,403.47,36,Delivered,3.0,UPI
+FD000802,2025-07-24,CU00555,Pune,Pizza Point,Pizza,5,2524.75,0.0,30,2554.75,49,Delivered,3.0,Cash
+FD000803,2025-01-24,CU00363,Pune,Biryani House,Biryani,5,1857.84,0.0,40,1897.84,38,Delivered,2.0,Cash
+FD000804,2025-12-15,CU00214,Nagpur,Pizza Point,Pizza,1,708.0,0.05,50,722.6,41,Cancelled,,Debit Card
+FD000805,2025-05-07,CU00495,Aurangabad,Burger Hub,Burgers,5,1433.08,0.2,40,1186.46,32,Delivered,1.0,UPI
+FD000806,2025-11-03,CU00620,Pune,Green Bowl,Healthy,2,583.12,0.15,50,545.65,31,Delivered,3.0,Cash
+FD000807,2025-04-06,CU00402,Mumbai,Sweet Treats,Desserts,3,816.5,0.0,20,836.5,23,Delivered,5.0,UPI
+FD000808,2025-05-03,CU00015,Pune,Spice Route,North Indian,5,2146.32,0.1,50,1981.68,23,Delivered,2.0,Credit Card
+FD000809,2025-11-16,CU00461,Mumbai,Burger Hub,Burgers,2,527.98,0.15,20,468.78,29,Delivered,4.0,UPI
+FD000810,2025-11-07,CU00504,Nashik,Spice Route,North Indian,3,1097.65,0.1,50,1037.89,32,Cancelled,,UPI
+FD000811,2025-01-08,CU00386,Nagpur,Green Bowl,Healthy,3,1465.94,0.0,60,1525.94,12,Delivered,4.0,Debit Card
+FD000812,2025-06-06,CU00641,Pune,Biryani House,Biryani,4,1362.32,0.2,30,1119.86,25,Delivered,4.0,UPI
+FD000813,2025-06-06,CU00400,Mumbai,Pizza Point,Pizza,4,2114.86,0.0,60,2174.86,22,Delivered,4.0,Credit Card
+FD000814,2025-04-23,CU00301,Nagpur,Green Bowl,Healthy,3,1418.66,0.2,60,1194.93,48,Cancelled,,UPI
+FD000815,2025-07-18,CU00243,Mumbai,Biryani House,Biryani,4,2053.84,0.05,20,1971.15,31,Delivered,5.0,UPI
+FD000816,2025-06-23,CU00376,Aurangabad,Coastal Curry,Seafood,2,1675.28,0.05,50,1641.52,45,Delivered,2.0,Cash
+FD000817,2025-07-01,CU00057,Nashik,Biryani House,Biryani,3,949.71,0.1,50,904.74,36,Delivered,2.0,UPI
+FD000818,2025-05-05,CU00400,Mumbai,Spice Route,North Indian,4,1291.16,0.1,60,1222.05,23,Delivered,4.0,Credit Card
+FD000819,2025-05-01,CU00357,Nagpur,Green Bowl,Healthy,1,466.18,0.15,50,446.25,42,Delivered,4.0,UPI
+FD000820,2025-04-22,CU00139,Nagpur,Coastal Curry,Seafood,4,3113.32,0.15,50,2696.32,12,Delivered,5.0,UPI
+FD000821,2025-11-05,CU00233,Aurangabad,Cafe Central,Cafe,1,215.41,0.0,50,265.41,39,Delivered,5.0,Debit Card
+FD000822,2025-10-24,CU00486,Nashik,Pizza Point,Pizza,4,1918.21,0.0,20,1938.21,36,Delivered,5.0,Credit Card
+FD000823,2025-05-27,CU00389,Nashik,Green Bowl,Healthy,2,582.11,0.15,20,514.79,46,Delivered,3.0,UPI
+FD000824,2025-07-29,CU00531,Mumbai,Cafe Central,Cafe,3,788.63,0.0,50,838.63,48,Delivered,5.0,UPI
+FD000825,2025-07-20,CU00562,Nagpur,Urban Tandoor,South Indian,5,1306.44,0.0,20,1326.44,19,Delivered,4.0,Credit Card
+FD000826,2025-12-22,CU00582,Mumbai,Sweet Treats,Desserts,2,546.87,0.1,20,512.18,21,Delivered,4.0,Credit Card
+FD000827,2025-01-03,CU00277,Mumbai,Green Bowl,Healthy,5,1848.83,0.15,30,1601.51,18,Delivered,3.0,UPI
+FD000828,2025-08-28,CU00448,Nagpur,Biryani House,Biryani,4,1678.6,0.0,40,1718.6,29,Delivered,4.0,Credit Card
+FD000829,2025-07-07,CU00246,Pune,Wok Express,Chinese,1,368.89,0.1,60,392.0,28,Delivered,4.0,Credit Card
+FD000830,2025-12-21,CU00093,Mumbai,Green Bowl,Healthy,4,1462.68,0.05,40,1429.54,34,Delivered,3.0,Debit Card
+FD000831,2025-09-04,CU00479,Nagpur,Green Bowl,Healthy,4,1474.96,0.15,60,1313.72,44,Delivered,3.0,UPI
+FD000832,2025-07-12,CU00070,Pune,Spice Route,North Indian,5,2160.8,0.0,20,2180.8,30,Delivered,3.0,UPI
+FD000833,2025-04-16,CU00314,Nagpur,Sweet Treats,Desserts,4,1122.64,0.0,20,1142.64,33,Delivered,5.0,Debit Card
+FD000834,2025-07-28,CU00248,Nashik,Coastal Curry,Seafood,1,839.55,0.15,60,773.62,18,Delivered,1.0,Cash
+FD000835,2025-11-18,CU00491,Pune,Sweet Treats,Desserts,5,1060.37,0.05,40,1047.35,44,Delivered,5.0,Cash
+FD000836,2025-12-28,CU00427,Mumbai,Burger Hub,Burgers,4,1468.47,0.0,20,1488.47,35,Delivered,2.0,UPI
+FD000837,2025-03-04,CU00635,Pune,Sweet Treats,Desserts,2,530.14,0.1,50,527.13,34,Cancelled,,Debit Card
+FD000838,2025-11-14,CU00151,Pune,Spice Route,North Indian,2,662.28,0.15,50,612.93,43,Delivered,5.0,UPI
+FD000839,2025-01-19,CU00102,Nagpur,Green Bowl,Healthy,2,806.94,0.1,50,776.25,33,Delivered,4.0,Credit Card
+FD000840,2025-04-20,CU00441,Pune,Burger Hub,Burgers,3,1229.65,0.0,40,1269.65,43,Delivered,2.0,Debit Card
+FD000841,2025-12-04,CU00148,Aurangabad,Wok Express,Chinese,1,390.46,0.1,50,401.41,35,Delivered,4.0,UPI
+FD000842,2025-05-19,CU00352,Nashik,Spice Route,North Indian,2,915.86,0.1,50,874.28,49,Delivered,4.0,UPI
+FD000843,2025-12-09,CU00455,Mumbai,Urban Tandoor,South Indian,2,552.31,0.0,40,592.31,24,Delivered,4.0,Debit Card
+FD000844,2025-10-08,CU00377,Nashik,Wok Express,Chinese,5,1713.56,0.2,40,1410.85,41,Delivered,4.0,Debit Card
+FD000845,2025-06-11,CU00213,Nagpur,Cafe Central,Cafe,3,636.89,0.0,50,686.89,24,Delivered,4.0,Credit Card
+FD000846,2025-07-14,CU00396,Nashik,Biryani House,Biryani,2,885.41,0.1,20,816.87,35,Delivered,4.0,UPI
+FD000847,2025-09-16,CU00103,Nashik,Pizza Point,Pizza,2,1153.51,0.0,30,1183.51,28,Delivered,3.0,UPI
+FD000848,2025-01-15,CU00554,Mumbai,Cafe Central,Cafe,2,562.11,0.2,50,499.69,33,Delivered,3.0,Debit Card
+FD000849,2025-03-03,CU00281,Aurangabad,Cafe Central,Cafe,3,600.56,0.05,60,630.54,29,Delivered,3.0,UPI
+FD000850,2025-12-25,CU00649,Nagpur,Pizza Point,Pizza,2,1327.31,0.15,40,1168.21,41,Delivered,4.0,Debit Card
+FD000851,2025-05-19,CU00342,Nagpur,Sweet Treats,Desserts,1,187.23,0.0,30,217.23,47,Delivered,4.0,UPI
+FD000852,2025-07-07,CU00053,Aurangabad,Pizza Point,Pizza,2,878.93,0.1,30,821.04,47,Delivered,5.0,Credit Card
+FD000853,2025-07-26,CU00275,Pune,Burger Hub,Burgers,5,1770.38,0.0,20,1790.38,47,Delivered,4.0,Debit Card
+FD000854,2025-03-22,CU00570,Aurangabad,Green Bowl,Healthy,4,1667.97,0.1,30,1531.18,28,Delivered,2.0,UPI
+FD000855,2025-05-23,CU00429,Mumbai,Coastal Curry,Seafood,2,1315.35,0.05,30,1279.59,34,Delivered,3.0,Debit Card
+FD000856,2025-09-10,CU00636,Pune,Spice Route,North Indian,5,1728.8,0.0,30,1758.8,18,Delivered,4.0,UPI
+FD000857,2025-01-19,CU00021,Nashik,Spice Route,North Indian,2,832.14,0.05,20,810.53,30,Delivered,1.0,UPI
+FD000858,2025-10-23,CU00168,Mumbai,Sweet Treats,Desserts,4,1071.66,0.05,20,1038.08,19,Delivered,3.0,Debit Card
+FD000859,2025-09-11,CU00278,Nagpur,Urban Tandoor,South Indian,4,803.07,0.1,50,772.77,35,Delivered,3.0,UPI
+FD000860,2025-05-07,CU00049,Pune,Cafe Central,Cafe,5,1056.47,0.1,40,990.82,36,Delivered,4.0,UPI
+FD000861,2025-01-24,CU00007,Nagpur,Biryani House,Biryani,3,1099.15,0.0,50,1149.15,30,Delivered,4.0,Credit Card
+FD000862,2025-09-17,CU00132,Aurangabad,Biryani House,Biryani,1,315.85,0.15,60,328.47,39,Delivered,3.0,UPI
+FD000863,2025-10-22,CU00475,Nashik,Coastal Curry,Seafood,3,2201.34,0.15,50,1921.14,35,Delivered,4.0,UPI
+FD000864,2025-04-07,CU00242,Nagpur,Spice Route,North Indian,3,1295.46,0.1,50,1215.91,29,Delivered,2.0,UPI
+FD000865,2025-09-17,CU00029,Pune,Spice Route,North Indian,5,2205.89,0.2,40,1804.71,15,Delivered,5.0,Credit Card
+FD000866,2025-10-19,CU00407,Nashik,Spice Route,North Indian,2,853.64,0.0,20,873.64,34,Delivered,4.0,Cash
+FD000867,2025-09-05,CU00254,Nagpur,Spice Route,North Indian,5,2217.44,0.2,20,1793.95,39,Delivered,2.0,Credit Card
+FD000868,2025-06-21,CU00345,Nagpur,Sweet Treats,Desserts,4,959.41,0.05,40,951.44,27,Delivered,3.0,UPI
+FD000869,2025-04-27,CU00302,Nagpur,Wok Express,Chinese,4,1120.86,0.0,30,1150.86,44,Delivered,5.0,Cash
+FD000870,2025-04-21,CU00134,Aurangabad,Urban Tandoor,South Indian,2,579.16,0.05,60,610.2,20,Delivered,4.0,Cash
+FD000871,2025-12-18,CU00470,Mumbai,Green Bowl,Healthy,2,932.72,0.1,60,899.44,39,Delivered,3.0,UPI
+FD000872,2025-01-05,CU00052,Nagpur,Urban Tandoor,South Indian,2,444.63,0.1,50,450.17,37,Delivered,5.0,UPI
+FD000873,2025-12-30,CU00252,Nagpur,Sweet Treats,Desserts,1,190.71,0.2,60,212.57,22,Delivered,3.0,UPI
+FD000874,2025-05-05,CU00016,Nagpur,Coastal Curry,Seafood,3,1544.93,0.1,30,1420.43,42,Delivered,5.0,UPI
+FD000875,2025-08-10,CU00371,Mumbai,Spice Route,North Indian,3,1033.58,0.1,50,980.22,46,Delivered,5.0,Debit Card
+FD000876,2025-01-29,CU00459,Nagpur,Green Bowl,Healthy,5,1657.27,0.15,20,1428.68,56,Delivered,4.0,UPI
+FD000877,2025-01-24,CU00063,Mumbai,Biryani House,Biryani,4,1508.36,0.1,30,1387.53,33,Delivered,5.0,UPI
+FD000878,2025-05-20,CU00327,Aurangabad,Wok Express,Chinese,1,341.12,0.0,50,391.12,35,Delivered,4.0,Credit Card
+FD000879,2025-05-18,CU00425,Mumbai,Pizza Point,Pizza,5,2196.76,0.1,30,2007.08,20,Delivered,5.0,UPI
+FD000880,2025-07-29,CU00184,Nagpur,Wok Express,Chinese,2,853.41,0.15,20,745.4,30,Delivered,5.0,UPI
+FD000881,2025-08-16,CU00070,Nagpur,Wok Express,Chinese,2,705.91,0.0,60,765.91,38,Delivered,3.0,Credit Card
+FD000882,2025-09-13,CU00330,Pune,Coastal Curry,Seafood,2,1406.43,0.0,20,1426.43,38,Delivered,5.0,UPI
+FD000883,2025-07-13,CU00532,Mumbai,Burger Hub,Burgers,1,321.29,0.0,30,351.29,12,Cancelled,,Cash
+FD000884,2025-05-23,CU00126,Nagpur,Wok Express,Chinese,1,352.37,0.0,30,382.37,14,Delivered,4.0,Credit Card
+FD000885,2025-08-17,CU00593,Nagpur,Biryani House,Biryani,1,330.48,0.0,50,380.48,59,Delivered,3.0,Cash
+FD000886,2025-08-07,CU00439,Nashik,Cafe Central,Cafe,2,478.42,0.0,30,508.42,44,Delivered,5.0,UPI
+FD000887,2025-08-17,CU00126,Mumbai,Spice Route,North Indian,4,1681.49,0.05,40,1637.42,36,Delivered,4.0,Cash
+FD000888,2025-06-29,CU00237,Nashik,Wok Express,Chinese,2,661.56,0.1,60,655.41,38,Delivered,4.0,UPI
+FD000889,2025-05-17,CU00200,Pune,Coastal Curry,Seafood,4,2755.41,0.05,40,2657.64,25,Delivered,5.0,UPI
+FD000890,2025-10-07,CU00352,Nagpur,Pizza Point,Pizza,5,2161.33,0.1,50,1995.2,39,Cancelled,,Cash
+FD000891,2025-04-08,CU00588,Mumbai,Cafe Central,Cafe,5,1374.3,0.1,30,1266.87,19,Delivered,3.0,Credit Card
+FD000892,2025-08-03,CU00210,Pune,Urban Tandoor,South Indian,5,1064.25,0.0,30,1094.25,23,Delivered,5.0,Debit Card
+FD000893,2025-07-27,CU00191,Pune,Spice Route,North Indian,4,1702.88,0.1,30,1562.6,42,Delivered,4.0,Debit Card
+FD000894,2025-06-09,CU00489,Nashik,Coastal Curry,Seafood,3,1774.78,0.0,60,1834.78,29,Delivered,4.0,UPI
+FD000895,2025-06-24,CU00085,Aurangabad,Coastal Curry,Seafood,1,655.01,0.05,50,672.26,50,Delivered,5.0,UPI
+FD000896,2025-08-22,CU00592,Nashik,Pizza Point,Pizza,5,2237.44,0.1,60,2073.7,20,Delivered,5.0,Credit Card
+FD000897,2025-06-22,CU00497,Aurangabad,Sweet Treats,Desserts,2,505.04,0.0,50,555.04,29,Delivered,5.0,UPI
+FD000898,2025-04-17,CU00269,Mumbai,Biryani House,Biryani,3,977.44,0.0,60,1037.44,21,Delivered,3.0,UPI
+FD000899,2025-03-15,CU00058,Pune,Spice Route,North Indian,3,1432.49,0.0,30,1462.49,47,Delivered,3.0,UPI
+FD000900,2025-11-28,CU00474,Nashik,Biryani House,Biryani,3,1151.88,0.15,50,1029.1,39,Delivered,5.0,UPI
+FD000901,2025-11-16,CU00022,Nashik,Green Bowl,Healthy,5,1592.95,0.1,60,1493.65,48,Delivered,5.0,UPI
+FD000902,2025-11-26,CU00217,Nagpur,Sweet Treats,Desserts,5,831.28,0.1,20,768.15,17,Delivered,4.0,UPI
+FD000903,2025-02-11,CU00376,Aurangabad,Pizza Point,Pizza,1,526.24,0.1,50,523.61,35,Cancelled,,UPI
+FD000904,2025-03-27,CU00138,Aurangabad,Spice Route,North Indian,5,2404.95,0.1,40,2204.46,30,Delivered,3.0,UPI
+FD000905,2025-03-31,CU00005,Pune,Cafe Central,Cafe,4,965.46,0.1,60,928.92,29,Delivered,5.0,UPI
+FD000906,2025-09-15,CU00076,Pune,Pizza Point,Pizza,3,1531.09,0.1,30,1407.98,44,Delivered,5.0,Credit Card
+FD000907,2025-11-12,CU00109,Pune,Green Bowl,Healthy,1,444.69,0.0,30,474.69,28,Delivered,3.0,UPI
+FD000908,2025-02-17,CU00435,Mumbai,Biryani House,Biryani,1,337.78,0.15,50,337.11,38,Delivered,3.0,Credit Card
+FD000909,2025-09-07,CU00367,Pune,Green Bowl,Healthy,5,2368.96,0.0,50,2418.96,42,Delivered,3.0,Cash
+FD000910,2025-08-21,CU00581,Nagpur,Green Bowl,Healthy,3,910.54,0.1,20,839.48,47,Delivered,4.0,UPI
+FD000911,2025-07-17,CU00062,Aurangabad,Wok Express,Chinese,2,821.11,0.0,30,851.11,14,Delivered,4.0,Debit Card
+FD000912,2025-12-30,CU00203,Mumbai,Urban Tandoor,South Indian,1,283.1,0.05,50,318.95,28,Returned,,UPI
+FD000913,2025-03-10,CU00507,Aurangabad,Burger Hub,Burgers,1,302.09,0.0,60,362.09,28,Delivered,4.0,Debit Card
+FD000914,2025-09-01,CU00291,Mumbai,Cafe Central,Cafe,5,1376.0,0.1,60,1298.4,32,Delivered,4.0,Debit Card
+FD000915,2025-03-01,CU00500,Pune,Sweet Treats,Desserts,5,1156.3,0.1,20,1060.67,37,Delivered,5.0,Credit Card
+FD000916,2025-07-11,CU00316,Nashik,Coastal Curry,Seafood,3,2333.61,0.15,60,2043.57,31,Delivered,4.0,Credit Card
+FD000917,2025-06-04,CU00568,Pune,Burger Hub,Burgers,4,1321.48,0.0,40,1361.48,44,Delivered,4.0,Cash
+FD000918,2025-05-06,CU00156,Aurangabad,Pizza Point,Pizza,4,2305.31,0.1,30,2104.78,46,Delivered,5.0,UPI
+FD000919,2025-08-18,CU00382,Pune,Cafe Central,Cafe,1,262.95,0.0,50,312.95,23,Cancelled,,UPI
+FD000920,2025-12-28,CU00567,Pune,Spice Route,North Indian,2,661.38,0.05,30,658.31,35,Delivered,4.0,Credit Card
+FD000921,2025-09-01,CU00626,Mumbai,Coastal Curry,Seafood,3,1592.19,0.1,60,1492.97,48,Delivered,4.0,UPI
+FD000922,2025-05-18,CU00402,Pune,Cafe Central,Cafe,3,593.37,0.2,60,534.69,16,Delivered,4.0,UPI
+FD000923,2025-11-25,CU00111,Pune,Wok Express,Chinese,2,804.58,0.0,30,834.58,17,Delivered,2.0,UPI
+FD000924,2025-05-20,CU00496,Pune,Burger Hub,Burgers,5,2000.67,0.0,50,2050.67,22,Delivered,3.0,Cash
+FD000925,2025-08-22,CU00133,Nagpur,Cafe Central,Cafe,5,1091.4,0.0,30,1121.4,34,Delivered,4.0,UPI
+FD000926,2025-07-02,CU00372,Mumbai,Sweet Treats,Desserts,5,1259.84,0.0,40,1299.84,18,Delivered,2.0,UPI
+FD000927,2025-03-07,CU00116,Mumbai,Spice Route,North Indian,4,1489.08,0.0,60,1549.08,25,Delivered,2.0,Debit Card
+FD000928,2025-10-05,CU00384,Pune,Burger Hub,Burgers,4,1395.8,0.0,50,1445.8,40,Delivered,5.0,UPI
+FD000929,2025-12-19,CU00464,Pune,Wok Express,Chinese,1,424.69,0.2,60,399.75,30,Delivered,5.0,UPI
+FD000930,2025-02-09,CU00458,Nagpur,Pizza Point,Pizza,5,3030.7,0.0,50,3080.7,28,Delivered,5.0,Credit Card
+FD000931,2025-12-27,CU00413,Pune,Cafe Central,Cafe,2,577.05,0.0,30,607.05,44,Delivered,4.0,UPI
+FD000932,2025-04-09,CU00626,Nashik,Urban Tandoor,South Indian,3,610.58,0.05,20,600.05,18,Delivered,3.0,UPI
+FD000933,2025-07-14,CU00611,Mumbai,Green Bowl,Healthy,3,1124.25,0.15,60,1015.61,31,Delivered,5.0,UPI
+FD000934,2025-07-31,CU00521,Nagpur,Wok Express,Chinese,4,1774.66,0.05,60,1745.93,43,Delivered,4.0,UPI
+FD000935,2025-04-29,CU00381,Nagpur,Pizza Point,Pizza,5,2527.09,0.15,40,2188.02,26,Delivered,4.0,Debit Card
+FD000936,2025-03-10,CU00434,Mumbai,Biryani House,Biryani,3,1465.09,0.05,30,1421.83,47,Delivered,4.0,Cash
+FD000937,2025-10-27,CU00093,Mumbai,Biryani House,Biryani,1,354.78,0.0,20,374.78,13,Delivered,4.0,UPI
+FD000938,2025-07-12,CU00514,Mumbai,Spice Route,North Indian,3,1313.92,0.1,20,1202.53,43,Delivered,1.0,Debit Card
+FD000939,2025-01-15,CU00165,Mumbai,Urban Tandoor,South Indian,4,1107.45,0.0,60,1167.45,26,Delivered,4.0,Credit Card
+FD000940,2025-08-25,CU00296,Pune,Green Bowl,Healthy,2,749.73,0.0,50,799.73,37,Delivered,5.0,UPI
+FD000941,2025-06-27,CU00427,Pune,Cafe Central,Cafe,3,792.13,0.05,60,812.52,47,Delivered,4.0,Debit Card
+FD000942,2025-03-29,CU00600,Pune,Wok Express,Chinese,1,276.32,0.0,60,336.32,44,Delivered,4.0,Credit Card
+FD000943,2025-12-05,CU00085,Mumbai,Wok Express,Chinese,5,1542.84,0.0,30,1572.84,31,Delivered,5.0,Debit Card
+FD000944,2025-04-10,CU00134,Nagpur,Biryani House,Biryani,2,917.7,0.0,50,967.7,36,Delivered,5.0,Cash
+FD000945,2025-07-12,CU00635,Mumbai,Coastal Curry,Seafood,5,2763.25,0.0,40,2803.25,34,Delivered,4.0,UPI
+FD000946,2025-08-26,CU00368,Nashik,Urban Tandoor,South Indian,3,785.5,0.0,60,845.5,22,Delivered,5.0,UPI
+FD000947,2025-05-31,CU00625,Pune,Biryani House,Biryani,2,869.4,0.05,20,845.93,50,Delivered,4.0,UPI
+FD000948,2025-06-07,CU00593,Nagpur,Cafe Central,Cafe,1,298.25,0.1,50,318.42,12,Delivered,3.0,Cash
+FD000949,2025-01-04,CU00449,Mumbai,Cafe Central,Cafe,5,1324.4,0.15,40,1165.74,33,Delivered,4.0,UPI
+FD000950,2025-05-17,CU00071,Mumbai,Green Bowl,Healthy,4,1503.53,0.0,30,1533.53,42,Delivered,4.0,UPI
+FD000951,2025-11-21,CU00092,Nashik,Coastal Curry,Seafood,4,3278.21,0.0,60,3338.21,26,Cancelled,,UPI
+FD000952,2025-12-06,CU00138,Nagpur,Cafe Central,Cafe,5,1117.17,0.05,40,1101.31,36,Delivered,3.0,Cash
+FD000953,2025-08-28,CU00643,Mumbai,Urban Tandoor,South Indian,5,1638.25,0.15,40,1432.51,29,Delivered,5.0,Debit Card
+FD000954,2025-08-16,CU00291,Pune,Cafe Central,Cafe,3,643.04,0.0,20,663.04,33,Delivered,4.0,UPI
+FD000955,2025-12-23,CU00450,Nagpur,Sweet Treats,Desserts,2,440.54,0.05,30,448.51,35,Delivered,3.0,Credit Card
+FD000956,2025-03-22,CU00590,Mumbai,Cafe Central,Cafe,4,1018.17,0.0,60,1078.17,44,Returned,,Credit Card
+FD000957,2025-08-21,CU00052,Mumbai,Cafe Central,Cafe,1,282.51,0.2,30,256.01,53,Delivered,5.0,Credit Card
+FD000958,2025-03-21,CU00249,Nashik,Pizza Point,Pizza,5,3121.87,0.1,40,2849.68,21,Delivered,4.0,UPI
+FD000959,2025-07-06,CU00036,Pune,Wok Express,Chinese,4,1180.25,0.05,30,1151.24,37,Cancelled,,UPI
+FD000960,2025-08-05,CU00289,Pune,Cafe Central,Cafe,3,579.08,0.05,40,590.12,45,Delivered,4.0,UPI
+FD000961,2025-01-05,CU00168,Pune,Spice Route,North Indian,3,1402.83,0.15,30,1222.4,28,Delivered,2.0,Debit Card
+FD000962,2025-07-28,CU00066,Mumbai,Pizza Point,Pizza,5,2084.15,0.2,50,1717.32,47,Delivered,4.0,Cash
+FD000963,2025-09-30,CU00144,Mumbai,Pizza Point,Pizza,1,450.06,0.1,20,425.06,12,Delivered,4.0,Debit Card
+FD000964,2025-03-05,CU00634,Nagpur,Green Bowl,Healthy,5,1775.94,0.1,30,1628.35,46,Delivered,5.0,Debit Card
+FD000965,2025-11-17,CU00124,Aurangabad,Urban Tandoor,South Indian,3,933.4,0.15,50,843.39,32,Delivered,4.0,Credit Card
+FD000966,2025-02-07,CU00501,Nashik,Urban Tandoor,South Indian,1,234.7,0.2,40,227.76,30,Delivered,5.0,UPI
+FD000967,2025-12-02,CU00191,Nashik,Sweet Treats,Desserts,5,1061.89,0.0,20,1081.89,33,Delivered,4.0,UPI
+FD000968,2025-04-17,CU00402,Mumbai,Wok Express,Chinese,3,1182.03,0.15,60,1064.73,46,Delivered,4.0,UPI
+FD000969,2025-04-25,CU00167,Pune,Cafe Central,Cafe,2,591.1,0.1,30,561.99,30,Delivered,4.0,UPI
+FD000970,2025-11-28,CU00430,Nashik,Spice Route,North Indian,5,2542.99,0.1,30,2318.69,20,Delivered,1.0,UPI
+FD000971,2025-04-26,CU00108,Aurangabad,Spice Route,North Indian,5,2310.29,0.05,60,2254.78,17,Delivered,4.0,UPI
+FD000972,2025-10-16,CU00414,Nashik,Sweet Treats,Desserts,4,1061.25,0.2,50,899.0,26,Delivered,3.0,UPI
+FD000973,2025-07-20,CU00604,Nagpur,Sweet Treats,Desserts,2,373.0,0.1,60,395.7,29,Delivered,5.0,Cash
+FD000974,2025-11-25,CU00535,Nashik,Spice Route,North Indian,2,762.05,0.05,30,753.94,23,Delivered,5.0,Credit Card
+FD000975,2025-03-29,CU00456,Pune,Pizza Point,Pizza,5,2892.74,0.15,40,2498.83,39,Delivered,3.0,UPI
+FD000976,2025-08-30,CU00291,Nagpur,Wok Express,Chinese,4,1197.63,0.0,50,1247.63,27,Delivered,5.0,UPI
+FD000977,2025-04-14,CU00031,Pune,Biryani House,Biryani,3,1228.89,0.05,40,1207.45,35,Delivered,5.0,Cash
+FD000978,2025-10-23,CU00598,Aurangabad,Cafe Central,Cafe,2,614.23,0.1,60,612.81,26,Delivered,5.0,UPI
+FD000979,2025-06-19,CU00077,Mumbai,Spice Route,North Indian,2,850.8,0.0,50,900.8,32,Delivered,2.0,Cash
+FD000980,2025-12-23,CU00161,Nashik,Urban Tandoor,South Indian,2,410.44,0.0,30,440.44,30,Delivered,5.0,UPI
+FD000981,2025-10-24,CU00145,Pune,Spice Route,North Indian,4,1932.2,0.05,30,1865.59,35,Delivered,4.0,UPI
+FD000982,2025-10-16,CU00133,Nagpur,Burger Hub,Burgers,4,1341.2,0.1,20,1227.08,34,Delivered,2.0,Cash
+FD000983,2025-03-25,CU00031,Mumbai,Burger Hub,Burgers,4,1385.28,0.1,50,1296.75,43,Cancelled,,Cash
+FD000984,2025-04-05,CU00552,Pune,Burger Hub,Burgers,1,378.7,0.1,30,370.83,31,Cancelled,,UPI
+FD000985,2025-01-14,CU00415,Nagpur,Pizza Point,Pizza,5,2324.57,0.2,30,1889.65,38,Delivered,4.0,UPI
+FD000986,2025-01-22,CU00241,Mumbai,Coastal Curry,Seafood,4,2186.22,0.1,40,2007.6,33,Cancelled,,UPI
+FD000987,2025-01-15,CU00620,Mumbai,Sweet Treats,Desserts,3,742.08,0.1,20,687.88,40,Delivered,4.0,UPI
+FD000988,2025-10-16,CU00194,Pune,Biryani House,Biryani,3,1131.45,0.0,30,1161.45,42,Delivered,5.0,UPI
+FD000989,2025-10-10,CU00450,Nagpur,Sweet Treats,Desserts,5,1179.61,0.15,50,1052.67,51,Cancelled,,UPI
+FD000990,2025-12-13,CU00091,Nashik,Cafe Central,Cafe,3,902.21,0.0,40,942.21,34,Delivered,5.0,
+FD000991,2025-01-12,CU00198,Mumbai,Spice Route,North Indian,2,687.79,0.1,30,649.01,40,Delivered,4.0,UPI
+FD000992,2025-04-27,CU00537,Nagpur,Coastal Curry,Seafood,2,1532.35,0.0,50,1582.35,30,Delivered,2.0,UPI
+FD000993,2025-12-11,CU00360,Nashik,Biryani House,Biryani,1,453.32,0.1,30,437.99,20,Delivered,5.0,UPI
+FD000994,2025-08-22,CU00548,Pune,Burger Hub,Burgers,3,1171.2,0.15,20,1015.52,33,Delivered,5.0,UPI
+FD000995,2025-01-14,CU00613,Nashik,Pizza Point,Pizza,1,470.49,0.2,60,436.39,39,Delivered,4.0,UPI
+FD000996,2025-03-22,CU00443,Nashik,Green Bowl,Healthy,5,1651.4,0.0,30,1681.4,47,Delivered,4.0,UPI
+FD000997,2025-08-23,CU00350,Nagpur,Green Bowl,Healthy,4,1467.89,0.1,20,1341.1,35,Cancelled,,Credit Card
+FD000998,2025-08-21,CU00529,Mumbai,Urban Tandoor,South Indian,4,1322.99,0.0,40,1362.99,36,Delivered,4.0,UPI
+FD000999,2025-10-16,CU00138,Nashik,Green Bowl,Healthy,4,1195.38,0.15,50,1066.07,25,Delivered,3.0,Cash
+FD001000,2025-01-27,CU00556,Aurangabad,Urban Tandoor,South Indian,5,1099.7,0.15,20,954.74,52,Delivered,4.0,UPI
+FD001001,2025-02-23,CU00543,Mumbai,Wok Express,Chinese,5,1350.18,0.15,50,1197.66,25,Delivered,4.0,Credit Card
+FD001002,2025-02-17,CU00026,Mumbai,Cafe Central,Cafe,5,1110.29,0.1,50,1049.26,34,Delivered,2.0,Cash
+FD001003,2025-04-21,CU00266,Aurangabad,Coastal Curry,Seafood,2,1132.56,0.05,50,1125.93,42,Delivered,3.0,Cash
+FD001004,2025-10-30,CU00359,Nagpur,Pizza Point,Pizza,4,2434.29,0.0,40,2474.29,30,Delivered,3.0,Credit Card
+FD001005,2025-11-24,CU00130,Mumbai,Burger Hub,Burgers,3,1011.71,0.0,40,1051.71,40,Delivered,2.0,Debit Card
+FD001006,2025-08-13,CU00516,Mumbai,Cafe Central,Cafe,1,232.46,0.0,50,282.46,14,Delivered,3.0,Cash
+FD001007,2025-10-20,CU00100,Pune,Sweet Treats,Desserts,2,379.65,0.0,20,399.65,31,Delivered,5.0,UPI
+FD001008,2025-09-20,CU00555,Mumbai,Green Bowl,Healthy,4,1317.34,0.05,20,1271.48,41,Delivered,4.0,Credit Card
+FD001009,2025-08-10,CU00434,Pune,Green Bowl,Healthy,3,1146.05,0.1,50,1081.45,12,Delivered,5.0,Cash
+FD001010,2025-05-16,CU00427,Nagpur,Spice Route,North Indian,3,1088.06,0.1,60,1039.26,14,Cancelled,,Debit Card
+FD001011,2025-02-07,CU00427,Pune,Coastal Curry,Seafood,1,579.78,0.1,30,551.8,37,Delivered,2.0,UPI
+FD001012,2025-11-13,CU00253,Nagpur,Pizza Point,Pizza,4,2322.67,0.1,60,2150.4,13,Cancelled,,Credit Card
+FD001013,2025-11-29,CU00183,Nashik,Green Bowl,Healthy,3,1227.58,0.1,30,1134.82,26,Delivered,2.0,UPI
+FD001014,2025-04-19,CU00468,Aurangabad,Green Bowl,Healthy,3,1319.94,0.1,50,1237.95,45,Delivered,3.0,Cash
+FD001015,2025-01-10,CU00343,Nagpur,Spice Route,North Indian,5,2236.17,0.0,40,2276.17,14,Delivered,4.0,UPI
+FD001016,2025-02-20,CU00462,Aurangabad,Urban Tandoor,South Indian,1,289.54,0.1,30,290.58,44,Delivered,3.0,UPI
+FD001017,2025-05-24,CU00626,Pune,Burger Hub,Burgers,3,1146.31,0.2,60,977.05,35,Delivered,3.0,Debit Card
+FD001018,2025-03-02,CU00112,Nagpur,Wok Express,Chinese,3,870.09,0.15,50,789.58,33,Delivered,5.0,Credit Card
+FD001019,2025-01-16,CU00561,Pune,Green Bowl,Healthy,4,1202.63,0.0,30,1232.63,12,Delivered,5.0,UPI
+FD001020,2025-02-21,CU00164,Pune,Coastal Curry,Seafood,1,699.12,0.1,30,659.21,40,Delivered,4.0,Debit Card
+FD001021,2025-01-06,CU00132,Nashik,Pizza Point,Pizza,1,426.58,0.0,50,476.58,18,Delivered,4.0,UPI
+FD001022,2025-09-12,CU00293,Mumbai,Wok Express,Chinese,4,1120.24,0.0,50,1170.24,29,Delivered,5.0,Debit Card
+FD001023,2025-04-24,CU00446,Nagpur,Green Bowl,Healthy,4,1280.1,0.1,50,1202.09,49,Delivered,3.0,UPI
+FD001024,2025-12-29,CU00583,Nagpur,Wok Express,Chinese,3,1239.33,0.2,40,1031.46,21,Delivered,3.0,Credit Card
+FD001025,2025-10-04,CU00128,Nashik,Urban Tandoor,South Indian,2,480.44,0.15,40,448.38,26,Delivered,3.0,Debit Card
+FD001026,2025-07-12,CU00227,Mumbai,Sweet Treats,Desserts,5,825.46,0.0,50,875.46,18,Delivered,4.0,Credit Card
+FD001027,2025-03-14,CU00002,Mumbai,Pizza Point,Pizza,5,2900.75,0.15,30,2495.64,17,Delivered,4.0,UPI
+FD001028,2025-04-08,CU00296,Nagpur,Pizza Point,Pizza,1,488.86,0.2,60,451.09,32,Delivered,5.0,Debit Card
+FD001029,2025-11-29,CU00308,Mumbai,Biryani House,Biryani,2,720.36,0.1,40,688.32,39,Delivered,2.0,Credit Card
+FD001030,2025-01-09,CU00413,Pune,Burger Hub,Burgers,2,737.26,0.0,30,767.26,31,Delivered,4.0,Credit Card
+FD001031,2025-01-18,CU00272,Nagpur,Coastal Curry,Seafood,4,2622.62,0.1,40,2400.35,29,Delivered,3.0,Credit Card
+FD001032,2025-10-14,CU00447,Pune,Sweet Treats,Desserts,1,169.91,0.1,40,192.92,34,Delivered,4.0,Debit Card
+FD001033,2025-10-01,CU00500,Mumbai,Biryani House,Biryani,2,770.89,0.1,30,723.8,43,Delivered,4.0,UPI
+FD001034,2025-03-07,CU00188,Mumbai,Wok Express,Chinese,1,343.93,0.0,30,373.93,23,Delivered,4.0,Debit Card
+FD001035,2025-10-29,CU00130,Pune,Green Bowl,Healthy,1,451.08,0.0,40,491.08,46,Delivered,4.0,Credit Card
+FD001036,2025-09-13,CU00048,Pune,Burger Hub,Burgers,2,535.63,0.15,60,515.29,21,Cancelled,,UPI
+FD001037,2025-07-16,CU00253,Pune,Sweet Treats,Desserts,1,233.97,0.0,20,253.97,27,Delivered,3.0,UPI
+FD001038,2025-04-10,CU00565,Mumbai,Burger Hub,Burgers,1,252.03,0.0,60,312.03,44,Delivered,3.0,UPI
+FD001039,2025-06-22,CU00263,Nashik,Burger Hub,Burgers,2,821.3,0.0,60,881.3,34,Delivered,5.0,UPI
+FD001040,2025-10-11,CU00040,Mumbai,Urban Tandoor,South Indian,2,449.89,0.1,30,434.9,35,Delivered,3.0,Debit Card
+FD001041,2025-06-23,CU00018,Pune,Wok Express,Chinese,3,1274.04,0.2,40,1059.23,19,Delivered,5.0,UPI
+FD001042,2025-08-17,CU00616,Nagpur,Coastal Curry,Seafood,3,2229.16,0.0,50,2279.16,39,Delivered,4.0,Credit Card
+FD001043,2025-07-23,CU00484,Nagpur,Cafe Central,Cafe,5,1480.17,0.05,40,1446.16,46,Delivered,2.0,UPI
+FD001044,2025-06-10,CU00201,Nashik,Sweet Treats,Desserts,3,631.48,0.0,30,661.48,32,Delivered,4.0,Credit Card
+FD001045,2025-09-21,CU00631,Pune,Biryani House,Biryani,5,1973.51,0.0,60,2033.51,44,Returned,,Cash
+FD001046,2025-04-07,CU00192,Mumbai,Sweet Treats,Desserts,1,266.04,0.0,40,306.04,32,Delivered,3.0,Credit Card
+FD001047,2025-05-03,CU00042,Nagpur,Spice Route,North Indian,1,391.81,0.15,30,363.03,18,Delivered,4.0,Credit Card
+FD001048,2025-08-03,CU00231,Nagpur,Burger Hub,Burgers,1,274.27,0.0,50,324.27,32,Delivered,4.0,UPI
+FD001049,2025-12-07,CU00100,Nashik,Pizza Point,Pizza,4,2397.33,0.1,20,2177.6,38,Delivered,4.0,UPI
+FD001050,2025-09-11,CU00041,Mumbai,Green Bowl,Healthy,1,344.38,0.15,50,342.72,39,Delivered,4.0,Cash
+FD001051,2025-02-02,CU00132,Nagpur,Sweet Treats,Desserts,2,411.77,0.05,30,421.18,34,Delivered,3.0,UPI
+FD001052,2025-01-14,CU00471,Aurangabad,Biryani House,Biryani,4,1655.47,0.0,60,1715.47,32,Delivered,3.0,UPI
+FD001053,2025-08-27,CU00476,Nashik,Wok Express,Chinese,2,720.21,0.2,30,606.17,45,Delivered,3.0,UPI
+FD001054,2025-04-22,CU00426,Mumbai,Sweet Treats,Desserts,2,507.27,0.15,40,471.18,42,Delivered,4.0,UPI
+FD001055,2025-01-16,CU00261,Pune,Green Bowl,Healthy,3,1443.06,0.0,50,1493.06,24,Delivered,3.0,UPI
+FD001056,2025-10-04,CU00106,Nagpur,Sweet Treats,Desserts,5,1330.76,0.0,40,1370.76,25,Delivered,5.0,Debit Card
+FD001057,2025-05-05,CU00504,Pune,Pizza Point,Pizza,2,1045.59,0.15,30,918.75,39,Delivered,4.0,Credit Card
+FD001058,2025-04-08,CU00100,Mumbai,Pizza Point,Pizza,2,1252.52,0.0,50,1302.52,19,Delivered,4.0,Credit Card
+FD001059,2025-07-13,CU00178,Nagpur,Biryani House,Biryani,5,1778.1,0.05,50,1739.2,29,Cancelled,,Credit Card
+FD001060,2025-09-23,CU00448,Nashik,Sweet Treats,Desserts,4,906.11,0.1,40,855.5,29,Delivered,3.0,UPI
+FD001061,2025-02-14,CU00574,Aurangabad,Spice Route,North Indian,2,711.74,0.0,50,761.74,24,Delivered,4.0,UPI
+FD001062,2025-05-29,CU00605,Nashik,Coastal Curry,Seafood,4,3237.99,0.15,60,2812.29,50,Delivered,4.0,UPI
+FD001063,2025-10-03,CU00192,Nagpur,Wok Express,Chinese,2,655.38,0.1,40,629.84,36,Delivered,4.0,UPI
+FD001064,2025-09-07,CU00220,Pune,Cafe Central,Cafe,4,898.93,0.15,60,824.09,26,Delivered,3.0,UPI
+FD001065,2025-02-11,CU00549,Nagpur,Coastal Curry,Seafood,1,808.98,0.1,30,758.09,17,Delivered,5.0,UPI
+FD001066,2025-12-03,CU00518,Mumbai,Urban Tandoor,South Indian,3,827.94,0.05,40,826.54,24,Delivered,4.0,UPI
+FD001067,2025-03-09,CU00550,Pune,Biryani House,Biryani,4,1865.95,0.0,50,1915.95,38,Delivered,5.0,Debit Card
+FD001068,2025-03-02,CU00345,Pune,Sweet Treats,Desserts,2,538.86,0.1,40,524.97,29,Delivered,5.0,UPI
+FD001069,2025-01-17,CU00244,Nagpur,Urban Tandoor,South Indian,3,612.08,0.0,20,632.08,31,Delivered,5.0,UPI
+FD001070,2025-12-04,CU00057,Mumbai,Coastal Curry,Seafood,1,693.3,0.05,20,678.64,32,Delivered,5.0,UPI
+FD001071,2025-03-17,CU00256,Mumbai,Urban Tandoor,South Indian,1,328.18,0.0,20,348.18,19,Delivered,3.0,Credit Card
+FD001072,2025-11-21,CU00013,Mumbai,Urban Tandoor,South Indian,1,195.98,0.1,50,226.38,38,Delivered,5.0,Debit Card
+FD001073,2025-08-06,CU00502,Nagpur,Pizza Point,Pizza,5,2827.57,0.15,20,2423.43,39,Delivered,4.0,UPI
+FD001074,2025-07-06,CU00505,Mumbai,Burger Hub,Burgers,3,853.12,0.2,60,742.49,41,Delivered,5.0,Credit Card
+FD001075,2025-11-29,CU00565,Aurangabad,Coastal Curry,Seafood,1,656.64,0.1,60,650.98,25,Delivered,5.0,UPI
+FD001076,2025-01-17,CU00546,Aurangabad,Urban Tandoor,South Indian,5,1219.79,0.0,50,1269.79,29,Delivered,5.0,Credit Card
+FD001077,2025-11-08,CU00336,Aurangabad,Spice Route,North Indian,2,732.52,0.15,20,642.64,39,Delivered,4.0,UPI
+FD001078,2025-10-23,CU00342,Aurangabad,Coastal Curry,Seafood,2,1203.53,0.0,40,1243.53,39,Delivered,5.0,UPI
+FD001079,2025-12-08,CU00076,Mumbai,Green Bowl,Healthy,5,1961.97,0.05,60,1923.87,33,Delivered,4.0,UPI
+FD001080,2025-08-04,CU00373,Nagpur,Burger Hub,Burgers,5,1508.91,0.05,60,1493.47,40,Delivered,4.0,UPI
+FD001081,2025-12-27,CU00523,Aurangabad,Wok Express,Chinese,5,1581.59,0.05,30,1532.51,26,Delivered,1.0,Cash
+FD001082,2025-04-25,CU00308,Nagpur,Burger Hub,Burgers,2,540.58,0.0,50,590.58,26,Delivered,4.0,Credit Card
+FD001083,2025-01-01,CU00484,Pune,Green Bowl,Healthy,4,1283.48,0.05,30,1249.31,28,Delivered,5.0,Credit Card
+FD001084,2025-01-16,CU00140,Aurangabad,Cafe Central,Cafe,5,1361.67,0.1,60,1285.5,37,Delivered,5.0,UPI
+FD001085,2025-10-23,CU00405,Aurangabad,Urban Tandoor,South Indian,3,979.1,0.05,40,970.14,17,Cancelled,,Cash
+FD001086,2025-05-22,CU00413,Pune,Coastal Curry,Seafood,5,3665.24,0.0,60,3725.24,19,Delivered,3.0,UPI
+FD001087,2025-01-22,CU00428,Aurangabad,Wok Express,Chinese,5,2171.46,0.0,40,2211.46,34,Cancelled,,UPI
+FD001088,2025-01-27,CU00247,Nagpur,Spice Route,North Indian,1,353.18,0.0,30,383.18,29,Delivered,5.0,Credit Card
+FD001089,2025-10-16,CU00394,Nagpur,Sweet Treats,Desserts,5,1240.14,0.2,40,1032.11,12,Delivered,4.0,UPI
+FD001090,2025-06-13,CU00115,Nagpur,Coastal Curry,Seafood,4,3342.42,0.0,50,3392.42,28,Delivered,4.0,Cash
+FD001091,2025-04-05,CU00327,Mumbai,Urban Tandoor,South Indian,4,1324.41,0.15,20,1145.75,31,Delivered,4.0,UPI
+FD001092,2025-01-24,CU00245,Nagpur,Burger Hub,Burgers,5,1247.67,0.05,50,1235.28,41,Delivered,2.0,Debit Card
+FD001093,2025-12-14,CU00330,Mumbai,Urban Tandoor,South Indian,5,1085.37,0.1,50,1026.84,31,Delivered,3.0,Credit Card
+FD001094,2025-08-31,CU00391,Pune,Urban Tandoor,South Indian,2,492.17,0.0,60,552.17,36,Returned,,Credit Card
+FD001095,2025-10-14,CU00327,Pune,Pizza Point,Pizza,2,868.91,0.0,40,908.91,31,Delivered,4.0,Credit Card
+FD001096,2025-08-16,CU00021,Nashik,Green Bowl,Healthy,3,1466.89,0.05,60,1453.54,37,Delivered,5.0,Debit Card
+FD001097,2025-09-19,CU00140,Mumbai,Sweet Treats,Desserts,1,172.49,0.0,50,222.49,33,Delivered,4.0,UPI
+FD001098,2025-03-26,CU00625,Pune,Burger Hub,Burgers,5,1670.42,0.2,60,1396.34,22,Delivered,4.0,UPI
+FD001099,2025-05-18,CU00618,Nagpur,Wok Express,Chinese,1,462.15,0.1,30,445.93,26,Delivered,3.0,UPI
+FD001100,2025-08-18,CU00277,Nashik,Cafe Central,Cafe,3,917.73,0.0,20,937.73,28,Delivered,5.0,Credit Card
+FD001101,2025-08-06,CU00035,Mumbai,Spice Route,North Indian,5,2200.98,0.0,20,2220.98,17,Delivered,5.0,Credit Card
+FD001102,2025-03-05,CU00317,Aurangabad,Cafe Central,Cafe,4,889.31,0.1,20,820.38,37,Delivered,3.0,Cash
+FD001103,2025-02-26,CU00423,Nagpur,Spice Route,North Indian,3,1332.33,0.1,50,1249.1,34,Returned,,
+FD001104,2025-02-16,CU00317,Aurangabad,Urban Tandoor,South Indian,1,227.3,0.1,50,254.57,22,Delivered,5.0,Credit Card
+FD001105,2025-11-07,CU00440,Aurangabad,Spice Route,North Indian,2,669.85,0.15,60,629.37,41,Delivered,5.0,UPI
+FD001106,2025-05-12,CU00141,Aurangabad,Wok Express,Chinese,5,2034.86,0.0,20,2054.86,31,Delivered,5.0,Credit Card
+FD001107,2025-10-22,CU00025,Pune,Sweet Treats,Desserts,2,364.07,0.15,60,369.46,42,Delivered,4.0,UPI
+FD001108,2025-03-08,CU00313,Nashik,Cafe Central,Cafe,1,208.1,0.1,60,247.29,30,Delivered,4.0,UPI
+FD001109,2025-03-25,CU00495,Mumbai,Spice Route,North Indian,4,2130.24,0.15,60,1870.7,48,Delivered,3.0,UPI
+FD001110,2025-06-20,CU00251,Nashik,Biryani House,Biryani,2,613.27,0.0,20,633.27,26,Delivered,4.0,Cash
+FD001111,2025-12-01,CU00244,Pune,Sweet Treats,Desserts,1,255.95,0.0,60,315.95,41,Delivered,3.0,UPI
+FD001112,2025-07-26,CU00212,Nashik,Cafe Central,Cafe,4,842.69,0.15,40,756.29,47,Delivered,3.0,Credit Card
+FD001113,2025-06-05,CU00508,Nagpur,Pizza Point,Pizza,4,2367.21,0.1,60,2190.49,34,Delivered,4.0,UPI
+FD001114,2025-06-19,CU00405,Pune,Burger Hub,Burgers,2,583.12,0.0,60,643.12,26,Delivered,4.0,Cash
+FD001115,2025-02-19,CU00183,Pune,Green Bowl,Healthy,3,1162.09,0.05,60,1163.98,34,Delivered,5.0,Cash
+FD001116,2025-07-16,CU00409,Nagpur,Pizza Point,Pizza,5,2879.4,0.1,60,2651.46,33,Delivered,4.0,Credit Card
+FD001117,2025-10-01,CU00648,Pune,Cafe Central,Cafe,2,587.11,0.1,30,558.4,23,Delivered,3.0,UPI
+FD001118,2025-11-06,CU00304,Nashik,Burger Hub,Burgers,2,534.12,0.1,30,510.71,45,Delivered,5.0,UPI
+FD001119,2025-11-13,CU00046,Nashik,Wok Express,Chinese,5,2057.97,0.2,60,1706.37,22,Delivered,5.0,Cash
+FD001120,2025-12-27,CU00559,Nashik,Burger Hub,Burgers,2,722.51,0.15,60,674.13,35,Delivered,5.0,Cash
+FD001121,2025-01-22,CU00648,Aurangabad,Pizza Point,Pizza,3,1856.57,0.1,40,1710.91,42,Delivered,4.0,Credit Card
+FD001122,2025-01-27,CU00343,Pune,Cafe Central,Cafe,5,1519.67,0.15,40,1331.72,42,Delivered,4.0,UPI
+FD001123,2025-01-18,CU00140,Nashik,Burger Hub,Burgers,3,1145.03,0.1,40,1070.53,38,Delivered,2.0,UPI
+FD001124,2025-08-12,CU00519,Nagpur,Green Bowl,Healthy,4,1579.56,0.1,60,1481.6,45,Delivered,5.0,Credit Card
+FD001125,2025-01-14,CU00117,Mumbai,Burger Hub,Burgers,4,1028.11,0.0,40,1068.11,21,Delivered,4.0,UPI
+FD001126,2025-01-08,CU00346,Nagpur,Pizza Point,Pizza,2,1114.23,0.1,30,1032.81,22,Delivered,5.0,UPI
+FD001127,2025-10-06,CU00051,Nagpur,Wok Express,Chinese,2,917.13,0.1,30,855.42,38,Delivered,4.0,Credit Card
+FD001128,2025-07-10,CU00294,Nashik,Coastal Curry,Seafood,1,775.58,0.0,30,805.58,35,Delivered,3.0,UPI
+FD001129,2025-09-24,CU00040,Nashik,Cafe Central,Cafe,2,472.99,0.1,60,485.69,33,Delivered,3.0,Debit Card
+FD001130,2025-05-27,CU00511,Pune,Wok Express,Chinese,3,1175.06,0.1,30,1087.55,27,Delivered,2.0,UPI
+FD001131,2025-11-01,CU00142,,Coastal Curry,Seafood,1,776.97,0.15,60,720.42,26,Delivered,5.0,Credit Card
+FD001132,2025-01-04,CU00355,Pune,Wok Express,Chinese,2,862.01,0.1,50,825.81,44,Delivered,5.0,UPI
+FD001133,2025-07-08,CU00586,Mumbai,Spice Route,North Indian,5,1801.69,0.2,40,1481.35,38,Delivered,5.0,Debit Card
+FD001134,2025-12-07,CU00607,Nashik,Sweet Treats,Desserts,5,923.08,0.0,20,943.08,51,Delivered,4.0,Credit Card
+FD001135,2025-03-30,CU00575,Nagpur,Cafe Central,Cafe,3,789.25,0.15,50,720.87,27,Delivered,3.0,UPI
+FD001136,2025-05-23,CU00474,Pune,Biryani House,Biryani,5,2533.07,0.0,40,2573.07,37,Delivered,5.0,UPI
+FD001137,2025-01-10,CU00361,Pune,Spice Route,North Indian,2,660.81,0.0,30,690.81,42,Cancelled,,Credit Card
+FD001138,2025-07-05,CU00567,Mumbai,Biryani House,Biryani,3,1257.47,0.0,60,1317.47,35,Delivered,4.0,Debit Card
+FD001139,2025-11-04,CU00137,Nagpur,Pizza Point,Pizza,4,2796.14,0.0,30,2826.14,25,Delivered,5.0,Credit Card
+FD001140,2025-10-06,CU00440,Mumbai,Sweet Treats,Desserts,5,1118.95,0.0,30,1148.95,20,Delivered,4.0,UPI
+FD001141,2025-06-04,CU00207,Nashik,Spice Route,North Indian,2,704.06,0.05,40,708.86,39,Delivered,4.0,Debit Card
+FD001142,2025-08-04,CU00439,Nagpur,Coastal Curry,Seafood,2,1276.72,0.05,40,1252.89,30,Delivered,1.0,UPI
+FD001143,2025-07-15,CU00504,Pune,Green Bowl,Healthy,3,906.03,0.1,40,855.43,27,Delivered,4.0,Credit Card
+FD001144,2025-11-11,CU00254,Nagpur,Sweet Treats,Desserts,4,1064.32,0.1,40,997.89,37,Delivered,5.0,Credit Card
+FD001145,2025-01-30,CU00494,Mumbai,Coastal Curry,Seafood,2,1302.81,0.0,20,1322.81,27,Cancelled,,Debit Card
+FD001146,2025-01-24,CU00526,Mumbai,Biryani House,Biryani,2,895.77,0.15,20,781.41,44,Delivered,3.0,Credit Card
+FD001147,2025-12-04,CU00245,Mumbai,Burger Hub,Burgers,1,290.96,0.0,50,340.96,26,Delivered,3.0,UPI
+FD001148,2025-01-11,CU00581,Mumbai,Burger Hub,Burgers,1,382.19,0.05,30,393.08,34,Delivered,5.0,Credit Card
+FD001149,2025-02-01,CU00568,Aurangabad,Biryani House,Biryani,1,377.72,0.2,20,322.17,38,Delivered,3.0,Debit Card
+FD001150,2025-03-09,CU00213,Nashik,Pizza Point,Pizza,1,622.57,0.0,60,682.57,42,Delivered,3.0,Credit Card
+FD001151,2025-04-19,CU00556,Nagpur,Burger Hub,Burgers,2,639.56,0.15,20,563.62,51,Delivered,4.0,Debit Card
+FD001152,2025-08-18,CU00074,Mumbai,Pizza Point,Pizza,1,677.57,0.2,30,572.06,23,Cancelled,,Credit Card
+FD001153,2025-05-14,CU00579,Mumbai,Pizza Point,Pizza,5,3133.44,0.1,40,2860.1,19,Delivered,4.0,UPI
+FD001154,2025-08-15,CU00015,Mumbai,Burger Hub,Burgers,1,263.81,0.15,20,244.24,38,Delivered,5.0,Debit Card
+FD001155,2025-02-27,CU00029,Pune,Biryani House,Biryani,5,2337.01,0.2,60,1929.61,32,Delivered,4.0,
+FD001156,2025-03-08,CU00107,Nagpur,Spice Route,North Indian,5,1913.23,0.0,20,1933.23,28,Delivered,5.0,UPI
+FD001157,2025-09-05,CU00217,Nashik,Sweet Treats,Desserts,5,946.09,0.15,50,854.18,25,Delivered,4.0,UPI
+FD001158,2025-01-21,CU00236,Nagpur,Urban Tandoor,South Indian,1,276.98,0.0,50,326.98,43,Delivered,4.0,UPI
+FD001159,2025-12-30,CU00098,Mumbai,Burger Hub,Burgers,1,327.23,0.0,30,357.23,44,Delivered,3.0,UPI
+FD001160,2025-07-16,CU00090,Aurangabad,Coastal Curry,Seafood,5,3125.74,0.0,40,3165.74,45,Delivered,4.0,Debit Card
+FD001161,2025-08-26,CU00132,Nashik,Pizza Point,Pizza,5,2079.3,0.1,30,1901.37,36,Delivered,4.0,Credit Card
+FD001162,2025-11-26,CU00187,Nagpur,Biryani House,Biryani,5,2397.4,0.0,20,2417.4,52,Delivered,2.0,Credit Card
+FD001163,2025-05-29,CU00623,Nashik,Burger Hub,Burgers,5,1370.31,0.05,20,1321.8,31,Delivered,3.0,Credit Card
+FD001164,2025-03-09,CU00407,Mumbai,Spice Route,North Indian,3,989.01,0.0,50,1039.01,48,Delivered,5.0,UPI
+FD001165,2025-08-22,CU00471,Nashik,Cafe Central,Cafe,2,484.99,0.1,50,486.49,21,Delivered,5.0,UPI
+FD001166,2025-06-06,CU00079,Pune,Urban Tandoor,South Indian,3,620.54,0.1,50,608.49,30,Delivered,5.0,Debit Card
+FD001167,2025-04-22,CU00448,Aurangabad,Urban Tandoor,South Indian,1,292.42,0.1,60,323.18,30,Delivered,4.0,Credit Card
+FD001168,2025-11-02,CU00343,Mumbai,Biryani House,Biryani,4,1552.71,0.1,60,1457.44,12,Delivered,4.0,Credit Card
+FD001169,2025-07-14,CU00488,Nagpur,Urban Tandoor,South Indian,5,1178.04,0.0,50,1228.04,52,Delivered,5.0,UPI
+FD001170,2025-10-25,CU00566,Pune,Wok Express,Chinese,2,597.45,0.05,30,597.57,38,Delivered,4.0,UPI
+FD001171,2025-03-13,CU00448,Nagpur,Spice Route,North Indian,3,1559.92,0.1,20,1423.92,36,Delivered,4.0,UPI
+FD001172,2025-08-14,CU00107,Nagpur,Burger Hub,Burgers,2,792.18,0.1,50,762.96,36,Delivered,2.0,Cash
+FD001173,2025-05-24,CU00215,Nagpur,Cafe Central,Cafe,2,394.11,0.1,40,394.7,38,Delivered,5.0,UPI
+FD001174,2025-09-30,CU00007,Nagpur,Urban Tandoor,South Indian,1,326.37,0.2,20,281.1,50,Delivered,5.0,UPI
+FD001175,2025-03-26,CU00531,Aurangabad,Burger Hub,Burgers,1,401.4,0.1,40,401.26,49,Cancelled,,Credit Card
+FD001176,2025-06-07,CU00440,Mumbai,Cafe Central,Cafe,1,200.6,0.1,40,220.54,31,Delivered,5.0,Credit Card
+FD001177,2025-03-14,CU00428,Pune,Pizza Point,Pizza,1,666.11,0.05,30,662.8,35,Delivered,5.0,Cash
+FD001178,2025-10-01,CU00023,Mumbai,Pizza Point,Pizza,3,1840.45,0.05,60,1808.43,34,Delivered,5.0,UPI
+FD001179,2025-01-25,CU00412,Aurangabad,Wok Express,Chinese,3,994.45,0.0,30,1024.45,39,Delivered,4.0,Debit Card
+FD001180,2025-02-17,CU00458,Pune,Green Bowl,Healthy,2,755.79,0.05,20,738.0,33,Delivered,5.0,Credit Card
+FD001181,2025-07-22,CU00605,Pune,Spice Route,North Indian,3,1439.67,0.0,40,1479.67,37,Delivered,5.0,UPI
+FD001182,2025-02-12,CU00410,Nagpur,Wok Express,Chinese,5,1394.57,0.05,60,1384.84,43,Delivered,3.0,Debit Card
+FD001183,2025-12-24,CU00207,Nagpur,Sweet Treats,Desserts,2,392.86,0.0,20,412.86,44,Delivered,4.0,UPI
+FD001184,2025-07-22,CU00040,Nagpur,Burger Hub,Burgers,5,1700.52,0.0,40,1740.52,38,Delivered,4.0,Credit Card
+FD001185,2025-02-09,CU00545,Mumbai,Green Bowl,Healthy,2,629.31,0.05,30,627.84,32,Delivered,2.0,UPI
+FD001186,2025-10-23,CU00458,Mumbai,Sweet Treats,Desserts,2,527.61,0.1,20,494.85,33,Delivered,5.0,UPI
+FD001187,2025-03-07,CU00152,Mumbai,Spice Route,North Indian,4,1417.07,0.2,40,1173.66,35,Delivered,5.0,UPI
+FD001188,2025-11-28,CU00473,Nashik,Pizza Point,Pizza,4,1752.17,0.2,40,1441.74,40,Cancelled,,Debit Card
+FD001189,2025-09-27,CU00237,Nagpur,Sweet Treats,Desserts,5,1348.98,0.1,40,1254.08,35,Delivered,5.0,Cash
+FD001190,2025-06-17,CU00336,Mumbai,Urban Tandoor,South Indian,5,1081.85,0.1,30,1003.66,46,Delivered,4.0,UPI
+FD001191,2025-11-18,CU00165,Aurangabad,Cafe Central,Cafe,5,1423.28,0.15,30,1239.79,33,Delivered,2.0,Debit Card
+FD001192,2025-07-18,CU00648,Mumbai,Urban Tandoor,South Indian,4,1105.21,0.1,50,1044.69,26,Delivered,5.0,Credit Card
+FD001193,2025-02-21,CU00399,Nashik,Pizza Point,Pizza,3,1678.4,0.0,50,1728.4,42,Delivered,4.0,Debit Card
+FD001194,2025-12-28,CU00125,Mumbai,Coastal Curry,Seafood,5,3313.49,0.05,30,3177.81,18,Delivered,3.0,Debit Card
+FD001195,2025-06-18,CU00420,Nagpur,Biryani House,Biryani,3,1446.78,0.1,40,1342.11,42,Delivered,2.0,UPI
+FD001196,2025-11-26,CU00530,Aurangabad,Green Bowl,Healthy,2,944.32,0.05,60,957.1,33,Delivered,4.0,UPI
+FD001197,2025-10-05,CU00291,Pune,Pizza Point,Pizza,1,589.24,0.1,20,550.32,29,Delivered,4.0,Credit Card
+FD001198,2025-07-01,CU00423,Nagpur,Sweet Treats,Desserts,3,797.01,0.2,50,687.61,28,Delivered,5.0,Debit Card
+FD001199,2025-01-23,CU00042,Mumbai,Wok Express,Chinese,2,910.36,0.0,50,960.36,19,Delivered,4.0,Credit Card
+FD001200,2025-04-24,CU00038,Nagpur,Spice Route,North Indian,3,1521.88,0.0,60,1581.88,16,Delivered,2.0,UPI
+FD001201,2025-03-22,CU00124,Pune,Coastal Curry,Seafood,2,1388.14,0.0,30,1418.14,30,Delivered,5.0,UPI
+FD001202,2025-04-07,CU00524,Mumbai,Burger Hub,Burgers,1,263.58,0.0,40,303.58,39,Delivered,3.0,Debit Card
+FD001203,2025-10-16,CU00549,Nagpur,Urban Tandoor,South Indian,5,1152.7,0.0,30,1182.7,26,Delivered,5.0,Credit Card
+FD001204,2025-05-07,CU00364,Aurangabad,Coastal Curry,Seafood,4,2469.19,0.1,60,2282.27,43,Delivered,3.0,UPI
+FD001205,2025-09-07,CU00534,Pune,Burger Hub,Burgers,1,256.77,0.1,20,251.09,24,Cancelled,,UPI
+FD001206,2025-01-20,CU00164,Mumbai,Burger Hub,Burgers,1,340.2,0.0,20,360.2,38,Cancelled,,Cash
+FD001207,2025-12-26,CU00081,Mumbai,Cafe Central,Cafe,1,212.13,0.1,20,210.92,32,Delivered,5.0,UPI
+FD001208,2025-02-21,CU00609,Pune,Wok Express,Chinese,1,352.71,0.2,30,312.17,27,Delivered,5.0,UPI
+FD001209,2025-06-01,CU00038,Aurangabad,Spice Route,North Indian,4,1437.05,0.2,20,1169.64,22,Delivered,4.0,UPI
+FD001210,2025-07-04,CU00415,Nashik,Cafe Central,Cafe,4,965.71,0.05,30,947.42,44,Delivered,4.0,UPI
+FD001211,2025-01-12,CU00047,Mumbai,Pizza Point,Pizza,2,1008.79,0.05,40,998.35,32,Delivered,3.0,Credit Card
+FD001212,2025-06-08,CU00262,Mumbai,Burger Hub,Burgers,5,1721.43,0.1,50,1599.29,16,Delivered,4.0,Debit Card
+FD001213,2025-05-25,CU00615,Nashik,Wok Express,Chinese,3,914.0,0.05,40,908.3,29,Delivered,2.0,UPI
+FD001214,2025-04-18,CU00515,Nagpur,Sweet Treats,Desserts,4,1120.47,0.0,30,1150.47,22,Cancelled,,UPI
+FD001215,2025-04-28,CU00214,Aurangabad,Spice Route,North Indian,5,2081.96,0.1,40,1913.76,30,Delivered,4.0,Credit Card
+FD001216,2025-06-26,CU00358,Pune,Pizza Point,Pizza,5,2191.16,0.1,30,2002.05,46,Delivered,5.0,Debit Card
+FD001217,2025-01-07,CU00223,Nagpur,Green Bowl,Healthy,4,1489.02,0.1,60,1400.12,42,Delivered,4.0,UPI
+FD001218,2025-04-25,CU00454,Pune,Burger Hub,Burgers,3,816.71,0.1,50,785.03,38,Delivered,4.0,UPI
+FD001219,2025-03-02,CU00288,Pune,Pizza Point,Pizza,1,592.77,0.15,30,533.86,31,Delivered,4.0,Credit Card
+FD001220,2025-12-21,CU00585,Aurangabad,Biryani House,Biryani,3,1024.89,0.0,20,1044.89,42,Delivered,4.0,UPI
+FD001221,2025-01-21,CU00018,Pune,Urban Tandoor,South Indian,3,967.44,0.0,40,1007.44,41,Delivered,4.0,Debit Card
+FD001222,2025-02-09,CU00605,Pune,Sweet Treats,Desserts,2,337.46,0.05,30,350.59,43,Cancelled,,UPI
+FD001223,2025-12-20,CU00297,Nashik,Sweet Treats,Desserts,2,462.3,0.1,60,476.07,22,Delivered,5.0,Credit Card
+FD001224,2025-04-12,CU00091,Nashik,Spice Route,North Indian,1,393.29,0.15,40,374.3,37,Delivered,3.0,UPI
+FD001225,2025-05-23,CU00282,Mumbai,Biryani House,Biryani,4,1443.48,0.1,50,1349.13,45,Delivered,3.0,Credit Card
+FD001226,2025-11-05,CU00381,Aurangabad,Cafe Central,Cafe,1,300.55,0.05,50,335.52,22,Delivered,4.0,Credit Card
+FD001227,2025-10-18,CU00327,Nagpur,Green Bowl,Healthy,5,1585.11,0.0,50,1635.11,35,Delivered,4.0,Credit Card
+FD001228,2025-05-31,CU00251,Nashik,Biryani House,Biryani,2,991.33,0.0,20,1011.33,29,Delivered,2.0,UPI
+FD001229,2025-03-07,CU00399,Nagpur,Cafe Central,Cafe,3,725.22,0.0,30,755.22,28,Delivered,4.0,Credit Card
+FD001230,2025-03-31,CU00300,Nagpur,Cafe Central,Cafe,5,1374.92,0.2,50,1149.93,30,Cancelled,,UPI
+FD001231,2025-02-13,CU00215,Aurangabad,Burger Hub,Burgers,5,1423.48,0.15,30,1239.95,27,Delivered,4.0,UPI
+FD001232,2025-10-29,CU00029,Aurangabad,Biryani House,Biryani,1,457.02,0.1,40,451.32,27,Delivered,5.0,Credit Card
+FD001233,2025-11-21,CU00401,Mumbai,Urban Tandoor,South Indian,4,1129.16,0.15,30,989.78,34,Delivered,3.0,UPI
+FD001234,2025-11-22,CU00086,Pune,Wok Express,Chinese,3,965.42,0.2,50,822.33,39,Delivered,4.0,UPI
+FD001235,2025-07-27,CU00036,Aurangabad,Coastal Curry,Seafood,4,3319.59,0.1,20,3007.63,29,Delivered,5.0,UPI
+FD001236,2025-02-13,CU00538,Pune,Coastal Curry,Seafood,5,3761.66,0.05,50,3623.57,34,Returned,,Debit Card
+FD001237,2025-05-06,CU00099,Mumbai,Green Bowl,Healthy,5,2290.28,0.15,40,1986.74,15,Delivered,4.0,Cash
+FD001238,2025-12-06,CU00506,Nagpur,Pizza Point,Pizza,5,2136.37,0.05,50,2079.55,44,Delivered,5.0,UPI
+FD001239,2025-12-08,CU00631,Mumbai,Coastal Curry,Seafood,3,2164.65,0.0,60,2224.65,33,Delivered,3.0,Debit Card
+FD001240,2025-05-19,CU00107,Nagpur,Spice Route,North Indian,1,448.38,0.05,20,445.96,28,Delivered,3.0,UPI
+FD001241,2025-01-19,CU00550,Pune,Pizza Point,Pizza,1,523.67,0.1,60,531.3,12,Delivered,5.0,UPI
+FD001242,2025-10-27,CU00460,Pune,Coastal Curry,Seafood,4,2154.42,0.1,50,1988.98,39,Delivered,5.0,UPI
+FD001243,2025-05-31,CU00380,Nashik,Biryani House,Biryani,3,1060.12,0.1,60,1014.11,23,Delivered,5.0,Credit Card
+FD001244,2025-11-01,CU00325,Mumbai,Cafe Central,Cafe,5,1505.24,0.15,20,1299.46,44,Returned,,Debit Card
+FD001245,2025-06-06,CU00288,Nashik,Coastal Curry,Seafood,3,1671.21,0.0,60,1731.21,24,Delivered,4.0,Credit Card
+FD001246,2025-04-22,CU00583,Aurangabad,Cafe Central,Cafe,1,187.8,0.0,50,237.8,15,Delivered,5.0,Cash
+FD001247,2025-12-19,CU00254,Nagpur,Green Bowl,Healthy,3,921.93,0.1,60,889.73,42,Delivered,5.0,Debit Card
+FD001248,2025-06-30,CU00255,Aurangabad,Wok Express,Chinese,2,693.49,0.05,20,678.82,35,Delivered,5.0,Cash
+FD001249,2025-03-25,CU00284,Nashik,Biryani House,Biryani,3,946.65,0.05,60,959.32,12,Delivered,5.0,UPI
+FD001250,2025-05-08,CU00200,Pune,Coastal Curry,Seafood,4,2000.82,0.0,50,2050.82,50,Delivered,4.0,UPI
+FD001251,2025-05-31,CU00275,Mumbai,Green Bowl,Healthy,4,1215.21,0.15,20,1052.93,24,Delivered,4.0,Debit Card
+FD001252,2025-06-28,CU00018,Nagpur,Coastal Curry,Seafood,4,2733.77,0.2,60,2247.01,12,Delivered,4.0,UPI
+FD001253,2025-10-16,CU00176,Nagpur,Urban Tandoor,South Indian,4,1283.73,0.05,40,1259.54,54,Delivered,4.0,UPI
+FD001254,2025-04-06,CU00160,Pune,Pizza Point,Pizza,5,3500.13,0.05,20,3345.12,24,Delivered,4.0,UPI
+FD001255,2025-04-20,CU00134,Mumbai,Biryani House,Biryani,3,970.65,0.0,20,990.65,20,Delivered,5.0,UPI
+FD001256,2025-04-18,CU00006,Nagpur,Coastal Curry,Seafood,2,1359.62,0.0,20,1379.62,33,Delivered,3.0,UPI
+FD001257,2025-08-30,CU00205,Aurangabad,Spice Route,North Indian,5,2425.11,0.1,50,2232.6,35,Delivered,5.0,Debit Card
+FD001258,2025-01-23,CU00309,Aurangabad,Sweet Treats,Desserts,1,169.87,0.05,50,211.38,26,Cancelled,,UPI
+FD001259,2025-04-05,CU00158,Pune,Coastal Curry,Seafood,4,3199.96,0.15,60,2779.96,40,Delivered,5.0,Credit Card
+FD001260,2025-02-13,CU00194,Nashik,Green Bowl,Healthy,5,2406.69,0.0,20,2426.69,35,Delivered,5.0,UPI
+FD001261,2025-07-10,CU00551,Mumbai,Biryani House,Biryani,3,1093.11,0.1,20,1003.8,52,Delivered,5.0,Credit Card
+FD001262,2025-10-21,CU00270,Pune,Pizza Point,Pizza,2,1405.2,0.0,30,1435.2,35,Delivered,4.0,UPI
+FD001263,2025-05-09,CU00369,Mumbai,Urban Tandoor,South Indian,4,1088.08,0.1,30,1009.27,27,Delivered,3.0,Credit Card
+FD001264,2025-06-13,CU00112,Nagpur,Burger Hub,Burgers,4,1225.73,0.1,30,1133.15,41,Delivered,4.0,UPI
+FD001265,2025-06-27,CU00513,Mumbai,Cafe Central,Cafe,2,400.01,0.0,20,420.01,35,Delivered,4.0,Credit Card
+FD001266,2025-04-10,CU00344,Nashik,Cafe Central,Cafe,5,1386.33,0.0,20,1406.33,34,Delivered,2.0,Credit Card
+FD001267,2025-04-17,CU00296,Nagpur,Spice Route,North Indian,3,1250.12,0.0,30,1280.12,31,Delivered,4.0,Credit Card
+FD001268,2025-01-30,CU00420,Nagpur,Biryani House,Biryani,3,1076.32,0.0,60,1136.32,47,Delivered,5.0,Cash
+FD001269,2025-10-12,CU00440,Pune,Spice Route,North Indian,3,1450.76,0.15,20,1253.15,42,Delivered,5.0,Cash
+FD001270,2025-07-20,CU00230,Nagpur,Sweet Treats,Desserts,3,720.83,0.0,60,780.83,34,Delivered,2.0,UPI
+FD001271,2025-03-19,CU00091,Nagpur,Wok Express,Chinese,4,1723.02,0.05,50,1686.87,34,Delivered,4.0,Credit Card
+FD001272,2025-09-09,CU00167,Nashik,Sweet Treats,Desserts,2,417.19,0.2,50,383.75,24,Delivered,5.0,Credit Card
+FD001273,2025-06-21,CU00238,Pune,Burger Hub,Burgers,3,907.56,0.1,30,846.81,21,Delivered,2.0,Credit Card
+FD001274,2025-04-13,CU00453,Nashik,Coastal Curry,Seafood,1,533.87,0.1,30,510.49,25,Delivered,4.0,UPI
+FD001275,2025-12-24,CU00446,Pune,Spice Route,North Indian,5,2545.11,0.0,30,2575.11,32,Delivered,2.0,UPI
+FD001276,2025-05-14,CU00526,Pune,Coastal Curry,Seafood,1,748.55,0.05,60,771.13,28,Delivered,4.0,Credit Card
+FD001277,2025-05-30,CU00488,Nashik,Burger Hub,Burgers,3,795.16,0.0,50,845.16,33,Delivered,5.0,Cash
+FD001278,2025-08-06,CU00250,Aurangabad,Urban Tandoor,South Indian,4,808.52,0.1,40,767.67,49,Delivered,3.0,UPI
+FD001279,2025-03-29,CU00355,Pune,Wok Express,Chinese,3,1015.26,0.2,50,862.2,12,Delivered,3.0,UPI
+FD001280,2025-08-23,CU00460,Pune,Green Bowl,Healthy,1,327.33,0.0,40,367.33,24,Delivered,3.0,UPI
+FD001281,2025-11-16,CU00139,Mumbai,Spice Route,North Indian,1,399.97,0.1,30,389.98,29,Delivered,3.0,UPI
+FD001282,2025-02-22,CU00618,Pune,Cafe Central,Cafe,3,761.38,0.1,60,745.24,28,Cancelled,,Debit Card
+FD001283,2025-10-22,CU00476,Nagpur,Biryani House,Biryani,1,384.99,0.0,60,444.99,35,Delivered,3.0,UPI
+FD001284,2025-06-17,CU00424,Nagpur,Wok Express,Chinese,3,999.28,0.15,30,879.39,36,Delivered,2.0,UPI
+FD001285,2025-12-08,CU00220,Pune,Green Bowl,Healthy,2,791.18,0.15,30,702.5,35,Delivered,1.0,UPI
+FD001286,2025-07-11,CU00537,Mumbai,Pizza Point,Pizza,5,3220.35,0.0,40,3260.35,32,Delivered,2.0,UPI
+FD001287,2025-07-22,CU00114,Mumbai,Coastal Curry,Seafood,2,1445.18,0.05,60,1432.92,52,Delivered,5.0,Debit Card
+FD001288,2025-05-29,CU00641,Aurangabad,Spice Route,North Indian,3,1461.7,0.1,60,1375.53,22,Delivered,5.0,Credit Card
+FD001289,2025-10-01,CU00324,Pune,Burger Hub,Burgers,4,1693.81,0.15,40,1479.74,21,Returned,,UPI
+FD001290,2025-09-22,CU00324,Nashik,Pizza Point,Pizza,4,2560.99,0.1,20,2324.89,41,Delivered,3.0,Credit Card
+FD001291,2025-03-14,CU00555,Mumbai,Spice Route,North Indian,2,747.63,0.0,30,777.63,33,Delivered,5.0,UPI
+FD001292,2025-08-15,CU00634,Aurangabad,Burger Hub,Burgers,5,2105.09,0.0,20,2125.09,25,Delivered,4.0,Cash
+FD001293,2025-08-15,CU00395,Aurangabad,Pizza Point,Pizza,1,612.25,0.15,40,560.41,35,Delivered,4.0,Credit Card
+FD001294,2025-07-15,CU00105,Mumbai,Sweet Treats,Desserts,2,505.24,0.2,60,464.19,33,Returned,,Debit Card
+FD001295,2025-06-26,CU00545,Pune,Coastal Curry,Seafood,2,1609.37,0.1,40,1488.43,23,Delivered,5.0,Credit Card
+FD001296,2025-07-24,CU00363,Nashik,Green Bowl,Healthy,4,1909.46,0.1,20,1738.51,31,Delivered,4.0,UPI
+FD001297,2025-01-12,CU00421,Nagpur,Sweet Treats,Desserts,3,645.14,0.0,20,665.14,39,Delivered,5.0,UPI
+FD001298,2025-11-27,CU00311,Nashik,Coastal Curry,Seafood,1,537.74,0.0,20,557.74,29,Delivered,3.0,Cash
+FD001299,2025-04-23,CU00303,Nashik,Wok Express,Chinese,4,1595.96,0.05,20,1536.16,52,Delivered,3.0,UPI
+FD001300,2025-04-01,CU00321,Aurangabad,Urban Tandoor,South Indian,1,309.06,0.1,30,308.15,21,Delivered,3.0,UPI
+FD001301,2025-03-18,CU00238,Nagpur,Spice Route,North Indian,2,733.03,0.0,60,793.03,24,Delivered,4.0,UPI
+FD001302,2025-10-30,CU00017,Mumbai,Cafe Central,Cafe,5,1096.74,0.1,20,1007.06,44,Delivered,4.0,UPI
+FD001303,2025-07-04,CU00133,Pune,Wok Express,Chinese,5,1423.4,0.0,60,1483.4,39,Delivered,5.0,UPI
+FD001304,2025-06-16,CU00638,Nagpur,Sweet Treats,Desserts,2,443.93,0.0,40,483.93,28,Delivered,4.0,Credit Card
+FD001305,2025-07-04,CU00466,Nashik,Wok Express,Chinese,2,934.56,0.0,60,994.56,43,Delivered,4.0,UPI
+FD001306,2025-05-01,CU00084,Pune,Burger Hub,Burgers,3,817.19,0.1,60,795.47,25,Delivered,4.0,Credit Card
+FD001307,2025-05-21,CU00101,Mumbai,Cafe Central,Cafe,4,1167.76,0.05,30,1139.37,41,Delivered,5.0,Debit Card
+FD001308,2025-09-29,CU00072,Pune,Wok Express,Chinese,1,390.56,0.0,30,420.56,29,Delivered,5.0,Cash
+FD001309,2025-12-04,CU00191,Pune,Burger Hub,Burgers,5,1603.74,0.15,50,1413.18,24,Delivered,3.0,UPI
+FD001310,2025-11-07,CU00517,Nashik,Sweet Treats,Desserts,2,525.61,0.1,40,513.05,16,Delivered,5.0,Debit Card
+FD001311,2025-01-26,CU00179,Nashik,Pizza Point,Pizza,5,3559.64,0.0,20,3579.64,37,Delivered,5.0,Cash
+FD001312,2025-08-06,CU00545,Nagpur,Pizza Point,Pizza,5,3494.02,0.0,60,3554.02,24,Delivered,2.0,Cash
+FD001313,2025-05-06,CU00154,Mumbai,Sweet Treats,Desserts,1,247.41,0.15,20,230.3,57,Delivered,4.0,Credit Card
+FD001314,2025-12-05,CU00256,Nagpur,Sweet Treats,Desserts,5,1008.07,0.0,60,1068.07,41,Delivered,5.0,Debit Card
+FD001315,2025-06-29,CU00254,Nagpur,Sweet Treats,Desserts,1,285.34,0.0,30,315.34,30,Delivered,5.0,UPI
+FD001316,2025-04-01,CU00383,Nagpur,Sweet Treats,Desserts,4,1002.51,0.0,20,1022.51,27,Delivered,3.0,Credit Card
+FD001317,2025-09-10,CU00535,Nashik,Spice Route,North Indian,5,2672.97,0.0,40,2712.97,51,Delivered,4.0,UPI
+FD001318,2025-01-24,CU00519,Nashik,Sweet Treats,Desserts,2,367.69,0.1,50,380.92,46,Delivered,4.0,Cash
+FD001319,2025-09-16,CU00238,Pune,Urban Tandoor,South Indian,1,295.44,0.0,30,325.44,39,Delivered,2.0,Debit Card
+FD001320,2025-07-31,CU00604,Nagpur,Cafe Central,Cafe,5,1541.57,0.1,60,1447.41,24,Delivered,5.0,UPI
+FD001321,2025-12-08,CU00256,Nagpur,Biryani House,Biryani,2,621.15,0.1,30,589.03,39,Delivered,4.0,UPI
+FD001322,2025-06-17,CU00098,Nagpur,Burger Hub,Burgers,4,1346.17,0.0,50,1396.17,17,Delivered,4.0,UPI
+FD001323,2025-11-29,CU00409,Aurangabad,Wok Express,Chinese,3,821.97,0.15,40,738.67,29,Delivered,4.0,Debit Card
+FD001324,2025-01-26,CU00465,Pune,Biryani House,Biryani,1,353.07,0.2,60,342.45,47,Delivered,5.0,Cash
+FD001325,2025-06-20,CU00388,Nagpur,Biryani House,Biryani,3,1084.14,0.1,40,1015.73,25,Delivered,5.0,Credit Card
+FD001326,2025-11-03,CU00320,Aurangabad,Burger Hub,Burgers,4,1445.39,0.05,60,1433.12,21,Delivered,5.0,Credit Card
+FD001327,2025-10-30,CU00073,Aurangabad,Spice Route,North Indian,2,876.36,0.0,60,936.36,24,Delivered,4.0,Credit Card
+FD001328,2025-11-16,CU00601,Pune,Green Bowl,Healthy,3,1243.74,0.1,60,1179.37,17,Cancelled,,Cash
+FD001329,2025-03-23,CU00463,Pune,Urban Tandoor,South Indian,3,760.37,0.2,20,628.3,31,Delivered,5.0,UPI
+FD001330,2025-06-28,CU00344,Nagpur,Sweet Treats,Desserts,1,234.72,0.05,60,282.98,27,Delivered,2.0,Credit Card
+FD001331,2025-01-23,CU00600,Mumbai,Cafe Central,Cafe,3,646.63,0.0,30,676.63,40,Delivered,4.0,Debit Card
+FD001332,2025-04-27,CU00045,Nagpur,Spice Route,North Indian,2,840.72,0.0,50,890.72,44,Delivered,5.0,UPI
+FD001333,2025-09-09,CU00434,Pune,Biryani House,Biryani,5,2494.08,0.1,40,2284.67,20,Delivered,2.0,UPI
+FD001334,2025-01-26,CU00630,Aurangabad,Pizza Point,Pizza,3,1625.78,0.0,30,1655.78,39,Delivered,5.0,Debit Card
+FD001335,2025-09-10,CU00285,Nagpur,Burger Hub,Burgers,3,1285.46,0.0,20,1305.46,58,Delivered,3.0,UPI
+FD001336,2025-11-12,CU00613,Nagpur,Sweet Treats,Desserts,3,774.33,0.0,20,794.33,30,Delivered,4.0,Debit Card
+FD001337,2025-10-22,CU00006,Nagpur,Burger Hub,Burgers,4,1649.76,0.15,20,1422.3,39,Delivered,1.0,UPI
+FD001338,2025-12-13,CU00065,Nagpur,Sweet Treats,Desserts,5,1214.27,0.1,40,1132.85,40,Returned,,UPI
+FD001339,2025-09-02,CU00267,Nagpur,Green Bowl,Healthy,3,1394.76,0.1,20,1275.29,29,Delivered,2.0,UPI
+FD001340,2025-09-06,CU00122,,Pizza Point,Pizza,3,1696.71,0.05,40,1651.87,19,Delivered,5.0,Cash
+FD001341,2025-01-26,CU00245,Aurangabad,Cafe Central,Cafe,4,957.04,0.1,40,901.34,31,Delivered,3.0,Credit Card
+FD001342,2025-05-26,CU00060,Aurangabad,Sweet Treats,Desserts,2,406.02,0.05,30,415.72,15,Delivered,4.0,UPI
+FD001343,2025-11-07,CU00492,Pune,Biryani House,Biryani,2,977.0,0.05,50,978.15,37,Delivered,4.0,Credit Card
+FD001344,2025-03-09,CU00317,Aurangabad,Cafe Central,Cafe,5,1068.48,0.0,50,1118.48,27,Delivered,5.0,Cash
+FD001345,2025-03-31,CU00374,Aurangabad,Wok Express,Chinese,5,2233.15,0.1,40,2049.83,38,Delivered,4.0,UPI
+FD001346,2025-05-26,CU00080,Pune,Coastal Curry,Seafood,3,2358.99,0.05,60,2301.04,29,Delivered,5.0,Cash
+FD001347,2025-10-12,CU00508,Mumbai,Urban Tandoor,South Indian,5,1532.79,0.05,40,1496.15,32,Delivered,4.0,UPI
+FD001348,2025-02-23,CU00554,Mumbai,Burger Hub,Burgers,3,863.82,0.15,40,774.25,33,Delivered,3.0,UPI
+FD001349,2025-10-18,CU00592,Nagpur,Coastal Curry,Seafood,4,3282.13,0.15,30,2819.81,24,Delivered,4.0,UPI
+FD001350,2025-12-08,CU00236,Nashik,Green Bowl,Healthy,1,407.71,0.05,60,447.33,29,Cancelled,,UPI
+FD001351,2025-03-15,CU00236,Mumbai,Pizza Point,Pizza,1,575.28,0.0,60,635.28,18,Delivered,3.0,Debit Card
+FD001352,2025-01-25,CU00428,Pune,Spice Route,North Indian,4,1992.14,0.05,50,1942.54,36,Delivered,4.0,UPI
+FD001353,2025-02-27,CU00610,Nashik,Wok Express,Chinese,3,831.85,0.0,40,871.85,43,Delivered,5.0,UPI
+FD001354,2025-01-12,CU00372,Pune,Green Bowl,Healthy,4,1547.87,0.05,60,1530.47,46,Delivered,5.0,UPI
+FD001355,2025-09-11,CU00410,Nagpur,Biryani House,Biryani,3,1225.74,0.0,40,1265.74,22,Cancelled,,Debit Card
+FD001356,2025-01-09,CU00614,Pune,Green Bowl,Healthy,3,945.74,0.0,50,995.74,32,Delivered,2.0,Credit Card
+FD001357,2025-06-12,CU00534,Nagpur,Coastal Curry,Seafood,1,782.17,0.1,60,763.95,41,Delivered,3.0,Credit Card
+FD001358,2025-07-26,CU00551,Pune,Spice Route,North Indian,2,820.24,0.05,60,839.23,32,Delivered,3.0,Credit Card
+FD001359,2025-12-29,CU00192,Pune,Sweet Treats,Desserts,5,845.32,0.05,60,863.05,42,Delivered,3.0,Credit Card
+FD001360,2025-06-26,CU00507,Nagpur,Spice Route,North Indian,3,1134.84,0.1,30,1051.36,40,Delivered,2.0,UPI
+FD001361,2025-03-18,CU00312,Nagpur,Green Bowl,Healthy,4,1938.08,0.0,30,1968.08,35,Cancelled,,Cash
+FD001362,2025-05-12,CU00010,Nagpur,Pizza Point,Pizza,5,2421.94,0.15,20,2078.65,31,Delivered,4.0,Credit Card
+FD001363,2025-10-02,CU00106,Nashik,Coastal Curry,Seafood,3,2006.96,0.0,50,2056.96,42,Delivered,4.0,UPI
+FD001364,2025-04-25,CU00269,Aurangabad,Wok Express,Chinese,4,1174.03,0.1,30,1086.63,29,Delivered,4.0,Credit Card
+FD001365,2025-12-08,CU00216,Pune,Coastal Curry,Seafood,5,2601.92,0.0,20,2621.92,27,Delivered,3.0,UPI
+FD001366,2025-03-20,CU00431,Pune,Coastal Curry,Seafood,5,3899.02,0.15,50,3364.16,34,Delivered,4.0,Debit Card
+FD001367,2025-05-15,CU00570,Aurangabad,Biryani House,Biryani,1,450.09,0.2,20,380.08,34,Delivered,5.0,Cash
+FD001368,2025-07-02,CU00285,Pune,Burger Hub,Burgers,3,1092.56,0.0,40,1132.56,26,Delivered,3.0,Credit Card
+FD001369,2025-02-17,CU00273,Mumbai,Burger Hub,Burgers,5,2132.98,0.0,30,2162.98,44,Delivered,4.0,UPI
+FD001370,2025-01-19,CU00069,Nashik,Burger Hub,Burgers,4,1513.69,0.15,50,1336.64,14,Delivered,5.0,Cash
+FD001371,2025-03-15,CU00533,Mumbai,Coastal Curry,Seafood,1,553.88,0.2,30,473.11,42,Delivered,5.0,UPI
+FD001372,2025-12-05,CU00129,Aurangabad,Coastal Curry,Seafood,3,2070.94,0.1,40,1903.85,42,Delivered,5.0,UPI
+FD001373,2025-03-31,CU00296,Nagpur,Wok Express,Chinese,1,408.75,0.0,60,468.75,41,Delivered,5.0,Debit Card
+FD001374,2025-11-22,CU00425,Nagpur,Cafe Central,Cafe,4,950.48,0.0,60,1010.48,43,Delivered,3.0,Debit Card
+FD001375,2025-01-28,CU00640,Aurangabad,Spice Route,North Indian,1,540.96,0.1,60,546.86,34,Delivered,5.0,Debit Card
+FD001376,2025-05-14,CU00014,Mumbai,Wok Express,Chinese,3,1372.67,0.1,20,1255.4,27,Returned,,Credit Card
+FD001377,2025-03-27,CU00224,Pune,Biryani House,Biryani,4,1697.69,0.0,40,1737.69,60,Delivered,4.0,Credit Card
+FD001378,2025-10-01,CU00336,Aurangabad,Biryani House,Biryani,3,1116.86,0.05,20,1081.01,51,Delivered,3.0,Credit Card
+FD001379,2025-03-28,CU00187,Aurangabad,Wok Express,Chinese,4,1608.09,0.05,20,1547.69,34,Delivered,3.0,UPI
+FD001380,2025-04-22,CU00257,Aurangabad,Sweet Treats,Desserts,3,668.35,0.05,20,654.93,33,Delivered,3.0,Debit Card
+FD001381,2025-05-02,CU00151,Nagpur,Spice Route,North Indian,1,371.34,0.1,60,394.2,33,Delivered,4.0,UPI
+FD001382,2025-03-05,CU00069,Pune,Spice Route,North Indian,3,1284.31,0.05,30,1250.09,35,Delivered,4.0,Debit Card
+FD001383,2025-05-30,CU00203,Nashik,Wok Express,Chinese,1,429.11,0.05,20,427.65,56,Delivered,4.0,Credit Card
+FD001384,2025-02-03,CU00511,Pune,Biryani House,Biryani,2,890.69,0.1,50,851.62,41,Cancelled,,UPI
+FD001385,2025-07-23,CU00382,Mumbai,Wok Express,Chinese,4,1560.28,0.0,60,1620.28,26,Delivered,5.0,UPI
+FD001386,2025-07-11,CU00423,Nashik,Coastal Curry,Seafood,5,2819.36,0.05,50,2728.39,30,Delivered,4.0,Debit Card
+FD001387,2025-06-18,CU00056,Mumbai,Biryani House,Biryani,2,976.69,0.1,60,939.02,33,Delivered,5.0,UPI
+FD001388,2025-01-27,CU00592,Pune,Wok Express,Chinese,2,642.27,0.1,40,618.05,23,Delivered,3.0,UPI
+FD001389,2025-09-15,CU00502,Nashik,Pizza Point,Pizza,3,1438.91,0.15,50,1273.07,29,Delivered,4.0,Credit Card
+FD001390,2025-10-31,CU00464,Aurangabad,Coastal Curry,Seafood,5,3757.67,0.05,20,3589.79,36,Delivered,5.0,Credit Card
+FD001391,2025-05-30,CU00550,Pune,Wok Express,Chinese,5,2087.82,0.05,40,2023.43,28,Delivered,4.0,Debit Card
+FD001392,2025-10-13,CU00552,Pune,Cafe Central,Cafe,5,1015.21,0.0,20,1035.21,16,Delivered,5.0,Cash
+FD001393,2025-05-11,CU00563,Mumbai,Pizza Point,Pizza,3,1980.29,0.0,50,2030.29,48,Delivered,5.0,Debit Card
+FD001394,2025-12-14,CU00490,Pune,Coastal Curry,Seafood,4,2977.82,0.1,30,2710.03,29,Delivered,4.0,UPI
+FD001395,2025-09-14,CU00324,Pune,Coastal Curry,Seafood,1,613.57,0.15,20,541.54,42,Delivered,5.0,UPI
+FD001396,2025-12-11,CU00196,Pune,Burger Hub,Burgers,4,1106.93,0.05,40,1091.59,25,Delivered,5.0,Debit Card
+FD001397,2025-07-31,CU00630,Nashik,Sweet Treats,Desserts,1,188.29,0.05,50,228.87,41,Delivered,3.0,UPI
+FD001398,2025-05-31,CU00403,Nashik,Coastal Curry,Seafood,4,2593.91,0.0,20,2613.91,33,Delivered,4.0,UPI
+FD001399,2025-12-29,CU00019,Nashik,Sweet Treats,Desserts,5,1047.34,0.0,40,1087.34,30,Delivered,4.0,UPI
+FD001400,2025-10-22,CU00496,Nagpur,Coastal Curry,Seafood,4,2175.58,0.0,40,2215.58,38,Delivered,3.0,UPI
+FD001401,2025-04-03,CU00381,Nagpur,Pizza Point,Pizza,2,1135.67,0.0,50,1185.67,25,Delivered,3.0,Cash
+FD001402,2025-08-22,CU00436,Aurangabad,Green Bowl,Healthy,3,1048.04,0.0,40,1088.04,44,Delivered,4.0,UPI
+FD001403,2025-10-12,CU00229,Mumbai,Cafe Central,Cafe,4,1138.45,0.05,60,1141.53,49,Delivered,4.0,Credit Card
+FD001404,2025-03-15,CU00084,Aurangabad,Spice Route,North Indian,1,507.87,0.0,50,557.87,29,Delivered,4.0,UPI
+FD001405,2025-01-24,CU00104,Pune,Sweet Treats,Desserts,3,780.93,0.0,20,800.93,26,Delivered,3.0,Cash
+FD001406,2025-07-10,CU00469,Nagpur,Sweet Treats,Desserts,3,506.34,0.0,50,556.34,42,Delivered,4.0,Cash
+FD001407,2025-09-29,CU00043,Mumbai,Cafe Central,Cafe,2,386.96,0.05,20,387.62,48,Delivered,4.0,Credit Card
+FD001408,2025-04-06,CU00639,Nagpur,Wok Express,Chinese,2,732.37,0.05,40,735.75,28,Returned,,Credit Card
+FD001409,2025-08-19,CU00182,Pune,Biryani House,Biryani,3,1136.49,0.15,60,1026.02,41,Delivered,3.0,UPI
+FD001410,2025-02-21,CU00311,Pune,Pizza Point,Pizza,5,2987.41,0.0,30,3017.41,44,Delivered,4.0,UPI
+FD001411,2025-05-31,CU00157,Nashik,Urban Tandoor,South Indian,2,552.92,0.0,40,592.92,25,Delivered,5.0,UPI
+FD001412,2025-10-05,CU00453,Mumbai,Pizza Point,Pizza,2,1168.65,0.1,40,1091.78,21,Delivered,4.0,UPI
+FD001413,2025-01-26,CU00611,Mumbai,Cafe Central,Cafe,1,217.6,0.15,60,244.96,40,Returned,,Cash
+FD001414,2025-08-19,CU00124,Mumbai,Green Bowl,Healthy,4,1296.6,0.0,40,1336.6,48,Delivered,2.0,Cash
+FD001415,2025-05-31,CU00399,Aurangabad,Coastal Curry,Seafood,3,1909.43,0.0,60,1969.43,23,Delivered,4.0,Credit Card
+FD001416,2025-05-07,CU00180,Aurangabad,Burger Hub,Burgers,2,537.83,0.1,30,514.04,44,Delivered,4.0,Credit Card
+FD001417,2025-03-31,CU00090,Mumbai,Sweet Treats,Desserts,5,1291.28,0.0,20,1311.28,33,Delivered,4.0,
+FD001418,2025-08-11,CU00536,Mumbai,Burger Hub,Burgers,5,1341.39,0.1,50,1257.25,40,Delivered,4.0,UPI
+FD001419,2025-09-22,CU00533,Nagpur,Wok Express,Chinese,5,1763.73,0.15,20,1519.17,47,Delivered,4.0,Debit Card
+FD001420,2025-03-21,CU00187,Nashik,Green Bowl,Healthy,5,1804.69,0.1,40,1664.22,30,Delivered,3.0,UPI
+FD001421,2025-09-17,CU00245,Mumbai,Biryani House,Biryani,2,691.72,0.0,30,721.72,15,Delivered,5.0,Debit Card
+FD001422,2025-07-14,CU00298,Nagpur,Spice Route,North Indian,3,1171.92,0.0,30,1201.92,27,Delivered,1.0,Cash
+FD001423,2025-10-13,CU00592,Nagpur,Sweet Treats,Desserts,5,1253.59,0.05,20,1210.91,28,Delivered,5.0,Credit Card
+FD001424,2025-05-07,CU00085,Nagpur,Sweet Treats,Desserts,5,1102.4,0.1,50,1042.16,41,Delivered,4.0,Cash
+FD001425,2025-11-16,CU00048,Pune,Urban Tandoor,South Indian,2,489.98,0.0,50,539.98,27,Delivered,1.0,Cash
+FD001426,2025-02-03,CU00379,Mumbai,Spice Route,North Indian,2,1009.34,0.1,40,948.41,24,Delivered,4.0,Debit Card
+FD001427,2025-03-23,CU00006,Nagpur,Cafe Central,Cafe,4,959.72,0.0,60,1019.72,29,Delivered,3.0,Debit Card
+FD001428,2025-11-06,CU00343,Aurangabad,Sweet Treats,Desserts,1,166.7,0.0,60,226.7,45,Delivered,4.0,Cash
+FD001429,2025-12-18,CU00090,Nagpur,Wok Express,Chinese,2,739.75,0.15,60,688.79,24,Delivered,5.0,UPI
+FD001430,2025-12-10,CU00404,Nagpur,Spice Route,North Indian,5,2650.37,0.0,20,2670.37,39,Delivered,4.0,Debit Card
+FD001431,2025-11-11,CU00568,Nashik,Urban Tandoor,South Indian,1,266.97,0.05,60,313.62,20,Delivered,4.0,Cash
+FD001432,2025-05-17,CU00207,Mumbai,Burger Hub,Burgers,2,512.89,0.05,20,507.25,60,Delivered,4.0,Debit Card
+FD001433,2025-09-11,CU00566,Nashik,Sweet Treats,Desserts,5,1276.56,0.2,40,1061.25,13,Delivered,4.0,Credit Card
+FD001434,2025-04-13,CU00318,Aurangabad,Coastal Curry,Seafood,3,2097.42,0.1,40,1927.68,38,Delivered,5.0,Debit Card
+FD001435,2025-11-23,CU00619,Aurangabad,Spice Route,North Indian,3,1038.39,0.0,30,1068.39,38,Delivered,3.0,Credit Card
+FD001436,2025-02-02,CU00074,Mumbai,Biryani House,Biryani,5,2185.53,0.0,40,2225.53,25,Delivered,5.0,UPI
+FD001437,2025-03-02,CU00378,Mumbai,Cafe Central,Cafe,4,1078.27,0.1,50,1020.44,28,Delivered,4.0,Credit Card
+FD001438,2025-06-29,CU00567,Nagpur,Coastal Curry,Seafood,2,1566.99,0.1,30,1440.29,34,Delivered,5.0,UPI
+FD001439,2025-11-13,CU00432,Mumbai,Wok Express,Chinese,4,1415.82,0.1,60,1334.24,33,Delivered,1.0,UPI
+FD001440,2025-10-01,CU00289,Pune,Spice Route,North Indian,3,1569.61,0.1,30,1442.65,28,Delivered,4.0,Debit Card
+FD001441,2025-02-01,CU00350,Nagpur,Coastal Curry,Seafood,4,2649.52,0.1,40,2424.57,32,Delivered,4.0,Credit Card
+FD001442,2025-04-07,CU00090,Mumbai,Cafe Central,Cafe,3,826.62,0.1,20,763.96,12,Delivered,5.0,UPI
+FD001443,2025-06-29,CU00325,Nagpur,Burger Hub,Burgers,2,803.85,0.0,50,853.85,43,Delivered,4.0,UPI
+FD001444,2025-12-21,CU00400,Mumbai,Biryani House,Biryani,3,1529.52,0.0,40,1569.52,36,Delivered,3.0,Debit Card
+FD001445,2025-01-07,CU00481,Aurangabad,Urban Tandoor,South Indian,5,1525.4,0.15,60,1356.59,47,Delivered,4.0,UPI
+FD001446,2025-08-17,CU00502,Pune,Sweet Treats,Desserts,4,1103.88,0.1,40,1033.49,26,Delivered,4.0,UPI
+FD001447,2025-06-02,CU00550,Mumbai,Green Bowl,Healthy,4,1292.65,0.0,30,1322.65,28,Delivered,4.0,UPI
+FD001448,2025-12-06,CU00341,Nagpur,Sweet Treats,Desserts,3,601.5,0.1,50,591.35,32,Delivered,4.0,Cash
+FD001449,2025-02-24,CU00567,Pune,Urban Tandoor,South Indian,1,268.22,0.0,20,288.22,32,Delivered,5.0,Debit Card
+FD001450,2025-12-03,CU00520,Nagpur,Coastal Curry,Seafood,3,2256.25,0.0,60,2316.25,43,Delivered,4.0,UPI
+FD001451,2025-09-28,CU00416,Pune,Coastal Curry,Seafood,1,620.4,0.05,50,639.38,40,Delivered,5.0,UPI
+FD001452,2025-08-30,CU00077,Nagpur,Cafe Central,Cafe,4,1129.35,0.0,20,1149.35,30,Cancelled,,Credit Card
+FD001453,2025-06-02,CU00538,Mumbai,Pizza Point,Pizza,5,2230.33,0.15,60,1955.78,33,Delivered,3.0,UPI
+FD001454,2025-03-25,CU00613,Nashik,Sweet Treats,Desserts,5,1212.41,0.0,30,1242.41,36,Cancelled,,UPI
+FD001455,2025-06-17,CU00232,Nashik,Wok Express,Chinese,4,1227.78,0.05,60,1226.39,47,Delivered,5.0,Debit Card
+FD001456,2025-08-23,CU00086,Aurangabad,Coastal Curry,Seafood,5,3307.9,0.0,20,3327.9,33,Delivered,4.0,UPI
+FD001457,2025-09-11,CU00334,Aurangabad,Spice Route,North Indian,2,1081.38,0.0,40,1121.38,32,Returned,,UPI
+FD001458,2025-05-04,CU00313,Mumbai,Biryani House,Biryani,2,712.7,0.0,40,752.7,32,Delivered,5.0,UPI
+FD001459,2025-03-20,CU00602,Nashik,Pizza Point,Pizza,4,2342.92,0.0,30,2372.92,33,Delivered,4.0,UPI
+FD001460,2025-07-04,CU00463,Mumbai,Burger Hub,Burgers,2,855.25,0.15,60,786.96,51,Delivered,2.0,UPI
+FD001461,2025-10-08,CU00055,Nagpur,Coastal Curry,Seafood,4,2969.69,0.0,60,3029.69,41,Delivered,4.0,UPI
+FD001462,2025-05-23,CU00365,Nashik,Burger Hub,Burgers,3,743.05,0.15,20,651.6,28,Delivered,5.0,UPI
+FD001463,2025-01-02,CU00465,Mumbai,Spice Route,North Indian,4,1587.46,0.0,60,1647.46,13,Delivered,4.0,UPI
+FD001464,2025-01-06,CU00261,Aurangabad,Biryani House,Biryani,5,2487.18,0.05,60,2422.82,58,Delivered,5.0,Debit Card
+FD001465,2025-02-27,CU00226,Nagpur,Green Bowl,Healthy,1,292.9,0.0,60,352.9,26,Delivered,5.0,UPI
+FD001466,2025-05-24,CU00578,Aurangabad,Biryani House,Biryani,4,1345.28,0.15,40,1183.49,34,Delivered,2.0,Debit Card
+FD001467,2025-07-27,CU00378,Nagpur,Biryani House,Biryani,5,2445.7,0.2,50,2006.56,33,Delivered,5.0,Debit Card
+FD001468,2025-01-26,CU00084,Nagpur,Spice Route,North Indian,1,529.99,0.0,20,549.99,41,Delivered,4.0,Cash
+FD001469,2025-04-24,CU00140,Mumbai,Pizza Point,Pizza,5,2488.4,0.15,40,2155.14,38,Cancelled,,Credit Card
+FD001470,2025-12-05,CU00487,Pune,Urban Tandoor,South Indian,5,981.68,0.05,30,962.6,30,Delivered,4.0,UPI
+FD001471,2025-06-02,CU00427,Mumbai,Biryani House,Biryani,3,913.13,0.0,20,933.13,48,Delivered,4.0,UPI
+FD001472,2025-04-10,CU00114,Pune,Wok Express,Chinese,3,1244.54,0.05,20,1202.31,25,Delivered,5.0,UPI
+FD001473,2025-04-24,CU00633,Nagpur,Spice Route,North Indian,5,2026.29,0.0,60,2086.29,49,Delivered,4.0,Credit Card
+FD001474,2025-01-11,CU00069,Nashik,Pizza Point,Pizza,2,885.76,0.0,40,925.76,42,Delivered,5.0,Debit Card
+FD001475,2025-05-03,CU00637,Nashik,Sweet Treats,Desserts,5,975.66,0.0,60,1035.66,49,Delivered,5.0,UPI
+FD001476,2025-06-03,CU00108,Pune,Biryani House,Biryani,4,1458.98,0.0,30,1488.98,49,Cancelled,,UPI
+FD001477,2025-01-16,CU00198,Pune,Green Bowl,Healthy,5,2418.06,0.0,40,2458.06,37,Delivered,5.0,Credit Card
+FD001478,2025-09-21,CU00447,Nashik,Sweet Treats,Desserts,2,530.38,0.1,60,537.34,49,Delivered,4.0,UPI
+FD001479,2025-01-07,CU00322,Pune,Biryani House,Biryani,2,843.11,0.0,30,873.11,29,Delivered,5.0,Debit Card
+FD001480,2025-12-14,CU00032,Mumbai,Pizza Point,Pizza,4,2503.9,0.1,40,2293.51,48,Returned,,Cash
+FD001481,2025-05-24,CU00340,Aurangabad,Urban Tandoor,South Indian,4,1311.1,0.0,60,1371.1,31,Delivered,4.0,UPI
+FD001482,2025-05-29,CU00380,Nashik,Cafe Central,Cafe,4,1007.03,0.0,30,1037.03,42,Delivered,5.0,Debit Card
+FD001483,2025-03-26,CU00422,Mumbai,Green Bowl,Healthy,3,1139.37,0.05,50,1132.4,43,Delivered,5.0,UPI
+FD001484,2025-05-14,CU00428,Nashik,Green Bowl,Healthy,5,1663.33,0.15,20,1433.83,40,Delivered,1.0,UPI
+FD001485,2025-03-21,CU00603,Nagpur,Pizza Point,Pizza,4,1782.71,0.0,40,1822.71,55,Cancelled,,Debit Card
+FD001486,2025-01-31,CU00377,Nashik,Coastal Curry,Seafood,5,2547.11,0.15,20,2185.04,41,Delivered,5.0,UPI
+FD001487,2025-01-30,CU00395,Pune,Urban Tandoor,South Indian,3,820.88,0.15,20,717.75,13,Delivered,5.0,UPI
+FD001488,2025-12-29,CU00192,Pune,Spice Route,North Indian,5,2441.45,0.05,40,2359.38,17,Delivered,4.0,Debit Card
+FD001489,2025-02-05,CU00382,Mumbai,Burger Hub,Burgers,1,340.91,0.05,20,343.86,27,Delivered,4.0,UPI
+FD001490,2025-01-15,CU00112,Pune,Biryani House,Biryani,2,882.47,0.0,30,912.47,21,Returned,,UPI
+FD001491,2025-09-15,CU00048,Nashik,Biryani House,Biryani,3,1444.08,0.0,50,1494.08,17,Delivered,3.0,UPI
+FD001492,2025-01-14,CU00254,Mumbai,Burger Hub,Burgers,3,1114.81,0.0,50,1164.81,33,Delivered,4.0,Credit Card
+FD001493,2025-10-10,CU00088,Aurangabad,Pizza Point,Pizza,1,694.33,0.0,60,754.33,36,Delivered,5.0,Cash
+FD001494,2025-01-06,CU00637,Pune,Cafe Central,Cafe,3,760.13,0.0,60,820.13,35,Delivered,3.0,UPI
+FD001495,2025-10-07,CU00537,Mumbai,Sweet Treats,Desserts,5,1140.88,0.15,20,989.75,46,Delivered,3.0,Credit Card
+FD001496,2025-09-07,CU00168,Nagpur,Urban Tandoor,South Indian,5,1053.2,0.0,30,1083.2,34,Cancelled,,Debit Card
+FD001497,2025-11-19,CU00047,Nagpur,Green Bowl,Healthy,1,434.69,0.1,60,451.22,30,Delivered,3.0,UPI
+FD001498,2025-04-08,CU00395,Mumbai,Burger Hub,Burgers,4,1710.42,0.0,60,1770.42,24,Delivered,5.0,Cash
+FD001499,2025-10-24,CU00476,Aurangabad,Wok Express,Chinese,1,308.14,0.05,20,312.74,33,Delivered,3.0,UPI
+FD001500,2025-11-06,CU00103,Mumbai,Cafe Central,Cafe,3,619.73,0.1,20,577.76,32,Delivered,4.0,UPI
+FD001501,2025-10-14,CU00582,Mumbai,Sweet Treats,Desserts,2,445.12,0.1,50,450.6,33,Delivered,5.0,UPI
+FD001502,2025-10-02,CU00067,Aurangabad,Biryani House,Biryani,4,1969.72,0.0,20,1989.72,29,Delivered,4.0,Debit Card
+FD001503,2025-10-15,CU00606,Nagpur,Green Bowl,Healthy,3,1431.73,0.1,50,1338.56,24,Delivered,1.0,UPI
+FD001504,2025-10-18,CU00301,Nashik,Urban Tandoor,South Indian,3,946.23,0.0,30,976.23,40,Delivered,5.0,Debit Card
+FD001505,2025-05-07,CU00131,Nashik,Coastal Curry,Seafood,3,1517.41,0.1,50,1415.67,31,Delivered,5.0,Credit Card
+FD001506,2025-03-02,CU00400,Mumbai,Cafe Central,Cafe,5,1208.45,0.1,20,1107.61,28,Cancelled,,Credit Card
+FD001507,2025-05-02,CU00135,Pune,Sweet Treats,Desserts,4,765.48,0.05,50,777.2,28,Delivered,4.0,UPI
+FD001508,2025-09-07,CU00185,Aurangabad,Pizza Point,Pizza,3,2075.48,0.05,50,2021.71,14,Delivered,5.0,UPI
+FD001509,2025-05-14,CU00443,Aurangabad,Biryani House,Biryani,4,1658.94,0.15,40,1450.1,25,Delivered,3.0,Debit Card
+FD001510,2025-12-20,CU00597,Pune,Spice Route,North Indian,2,703.67,0.0,60,763.67,40,Cancelled,,Debit Card
+FD001511,2025-10-12,CU00421,Pune,Sweet Treats,Desserts,1,265.79,0.0,30,295.79,35,Delivered,4.0,UPI
+FD001512,2025-11-02,CU00597,Nashik,Spice Route,North Indian,3,1319.99,0.0,60,1379.99,42,Delivered,4.0,Cash
+FD001513,2025-05-30,CU00088,Mumbai,Coastal Curry,Seafood,3,2338.51,0.0,30,2368.51,49,Delivered,5.0,Debit Card
+FD001514,2025-03-16,CU00058,Nagpur,Coastal Curry,Seafood,3,2274.27,0.0,50,2324.27,14,Delivered,4.0,UPI
+FD001515,2025-12-23,CU00096,Aurangabad,Wok Express,Chinese,3,814.72,0.0,20,834.72,28,Delivered,5.0,Cash
+FD001516,2025-01-22,CU00529,Mumbai,Cafe Central,Cafe,3,761.17,0.1,20,705.06,32,Delivered,3.0,Credit Card
+FD001517,2025-10-27,CU00579,Pune,Spice Route,North Indian,2,777.66,0.0,50,827.66,38,Delivered,4.0,Debit Card
+FD001518,2025-07-02,CU00099,Pune,Cafe Central,Cafe,4,814.67,0.05,60,833.93,35,Delivered,5.0,UPI
+FD001519,2025-08-29,CU00518,Mumbai,Green Bowl,Healthy,5,1671.77,0.15,50,1471.0,39,Delivered,2.0,UPI
+FD001520,2025-03-20,CU00242,Pune,Coastal Curry,Seafood,3,2286.13,0.05,50,2221.82,29,Delivered,5.0,UPI
+FD001521,2025-01-03,CU00630,Mumbai,Urban Tandoor,South Indian,1,327.77,0.1,20,314.99,27,Delivered,4.0,UPI
+FD001522,2025-01-07,CU00472,,Cafe Central,Cafe,3,909.57,0.05,50,914.09,47,Delivered,4.0,Cash
+FD001523,2025-06-19,CU00582,Pune,Urban Tandoor,South Indian,5,1526.81,0.05,30,1480.47,48,Delivered,5.0,Debit Card
+FD001524,2025-03-04,CU00258,Nashik,Sweet Treats,Desserts,1,243.41,0.0,30,273.41,47,Delivered,4.0,Credit Card
+FD001525,2025-08-25,CU00465,Nagpur,Pizza Point,Pizza,2,845.5,0.15,30,748.67,54,Cancelled,,Credit Card
+FD001526,2025-05-18,CU00482,Mumbai,Burger Hub,Burgers,4,1363.52,0.0,30,1393.52,29,Delivered,5.0,UPI
+FD001527,2025-01-27,CU00299,Nashik,Biryani House,Biryani,2,787.93,0.1,30,739.14,45,Delivered,5.0,UPI
+FD001528,2025-09-01,CU00390,Nashik,Biryani House,Biryani,5,2286.93,0.0,40,2326.93,33,Delivered,5.0,Debit Card
+FD001529,2025-12-20,CU00167,Nagpur,Burger Hub,Burgers,3,1006.06,0.0,60,1066.06,32,Delivered,3.0,UPI
+FD001530,2025-03-02,CU00575,Nashik,Sweet Treats,Desserts,4,729.94,0.15,60,680.45,63,Delivered,4.0,Debit Card
+FD001531,2025-09-23,CU00627,Pune,Biryani House,Biryani,5,2150.15,0.2,20,1740.12,17,Delivered,4.0,Credit Card
+FD001532,2025-03-21,CU00074,Nagpur,Burger Hub,Burgers,5,1304.05,0.05,40,1278.84,36,Delivered,4.0,Credit Card
+FD001533,2025-12-14,CU00543,Nagpur,Spice Route,North Indian,5,1784.88,0.15,50,1567.14,38,Delivered,4.0,Credit Card
+FD001534,2025-03-10,CU00598,Mumbai,Pizza Point,Pizza,2,994.48,0.1,30,925.04,44,Delivered,4.0,Debit Card
+FD001535,2025-02-04,CU00018,Nashik,Wok Express,Chinese,2,910.68,0.15,30,804.08,44,Delivered,1.0,Credit Card
+FD001536,2025-10-18,CU00534,Mumbai,Sweet Treats,Desserts,5,849.96,0.15,30,752.46,24,Delivered,5.0,Credit Card
+FD001537,2025-01-11,CU00200,Aurangabad,Burger Hub,Burgers,3,1278.38,0.2,40,1062.71,39,Delivered,4.0,Debit Card
+FD001538,2025-03-17,CU00440,Pune,Spice Route,North Indian,1,510.02,0.05,30,514.52,36,Delivered,5.0,Credit Card
+FD001539,2025-04-02,CU00584,Nagpur,Pizza Point,Pizza,2,1389.29,0.15,20,1200.9,54,Delivered,5.0,UPI
+FD001540,2025-02-12,CU00492,Pune,Burger Hub,Burgers,5,1903.31,0.0,60,1963.31,43,Delivered,4.0,UPI
+FD001541,2025-04-22,CU00444,Nagpur,Urban Tandoor,South Indian,1,263.85,0.15,50,274.27,41,Delivered,5.0,UPI
+FD001542,2025-11-05,CU00419,Nashik,Sweet Treats,Desserts,5,1306.94,0.1,60,1236.24,32,Delivered,4.0,Debit Card
+FD001543,2025-11-12,CU00334,Nashik,Pizza Point,Pizza,3,2143.45,0.15,40,1861.93,41,Delivered,4.0,Debit Card
+FD001544,2025-09-15,CU00005,Mumbai,Coastal Curry,Seafood,5,3811.56,0.1,40,3470.4,27,Delivered,4.0,UPI
+FD001545,2025-07-03,CU00079,Pune,Coastal Curry,Seafood,1,498.75,0.0,50,548.75,36,Delivered,4.0,UPI
+FD001546,2025-02-20,CU00126,Pune,Biryani House,Biryani,2,792.9,0.1,40,753.61,50,Delivered,5.0,Debit Card
+FD001547,2025-01-28,CU00451,Mumbai,Burger Hub,Burgers,1,414.51,0.05,30,423.78,23,Delivered,2.0,Debit Card
+FD001548,2025-04-18,CU00315,Nagpur,Wok Express,Chinese,1,336.4,0.0,30,366.4,23,Delivered,5.0,Debit Card
+FD001549,2025-07-23,CU00320,Mumbai,Urban Tandoor,South Indian,4,810.41,0.2,30,678.33,27,Delivered,4.0,Debit Card
+FD001550,2025-12-11,CU00140,Nagpur,Pizza Point,Pizza,4,2344.69,0.2,40,1915.75,35,Delivered,5.0,Credit Card
+FD001551,2025-01-10,CU00021,Nashik,Wok Express,Chinese,3,810.8,0.0,30,840.8,28,Delivered,5.0,Cash
+FD001552,2025-03-15,CU00220,Mumbai,Burger Hub,Burgers,1,331.25,0.0,40,371.25,40,Delivered,4.0,Credit Card
+FD001553,2025-09-01,CU00457,Mumbai,Cafe Central,Cafe,2,425.84,0.0,50,475.84,39,Delivered,5.0,Credit Card
+FD001554,2025-10-22,CU00073,Mumbai,Coastal Curry,Seafood,4,2786.69,0.1,20,2528.02,34,Delivered,2.0,UPI
+FD001555,2025-01-06,CU00530,Pune,Sweet Treats,Desserts,1,202.08,0.0,40,242.08,33,Delivered,5.0,UPI
+FD001556,2025-06-30,CU00355,Nashik,Burger Hub,Burgers,2,694.12,0.05,60,719.41,26,Delivered,3.0,Credit Card
+FD001557,2025-12-01,CU00230,Nagpur,Wok Express,Chinese,5,2081.45,0.0,20,2101.45,37,Delivered,4.0,Credit Card
+FD001558,2025-10-12,CU00276,Pune,Coastal Curry,Seafood,1,516.49,0.0,20,536.49,27,Delivered,5.0,UPI
+FD001559,2025-12-27,CU00531,Pune,Wok Express,Chinese,1,319.71,0.2,60,315.77,35,Delivered,1.0,UPI
+FD001560,2025-04-25,CU00467,Nagpur,Sweet Treats,Desserts,2,351.5,0.05,30,363.92,34,Delivered,5.0,Debit Card
+FD001561,2025-11-13,CU00022,Mumbai,Burger Hub,Burgers,4,1695.49,0.1,40,1565.94,24,Delivered,5.0,UPI
+FD001562,2025-05-26,CU00113,Nagpur,Biryani House,Biryani,1,328.23,0.1,20,315.4,25,Delivered,3.0,UPI
+FD001563,2025-02-12,CU00356,Mumbai,Sweet Treats,Desserts,2,557.67,0.15,30,504.02,71,Cancelled,,UPI
+FD001564,2025-02-15,CU00102,Nashik,Coastal Curry,Seafood,3,1478.31,0.0,20,1498.31,48,Delivered,4.0,Credit Card
+FD001565,2025-09-12,CU00431,Pune,Green Bowl,Healthy,3,1161.48,0.0,60,1221.48,41,Delivered,4.0,UPI
+FD001566,2025-09-09,CU00076,Pune,Cafe Central,Cafe,2,543.93,0.1,40,529.54,30,Cancelled,,UPI
+FD001567,2025-08-26,CU00401,Pune,Sweet Treats,Desserts,5,877.38,0.0,60,937.38,39,Delivered,4.0,UPI
+FD001568,2025-12-17,CU00584,Pune,Burger Hub,Burgers,2,557.36,0.0,20,577.36,43,Delivered,4.0,UPI
+FD001569,2025-01-25,CU00109,Pune,Cafe Central,Cafe,5,1374.21,0.05,60,1365.5,37,Delivered,3.0,UPI
+FD001570,2025-05-12,CU00457,Mumbai,Pizza Point,Pizza,1,482.98,0.05,60,518.83,26,Delivered,5.0,UPI
+FD001571,2025-03-09,CU00437,Pune,Wok Express,Chinese,4,1175.66,0.0,50,1225.66,32,Delivered,5.0,UPI
+FD001572,2025-05-20,CU00569,Mumbai,Coastal Curry,Seafood,4,2937.44,0.1,50,2693.7,39,Delivered,4.0,Credit Card
+FD001573,2025-11-23,CU00613,Pune,Urban Tandoor,South Indian,1,198.2,0.1,60,238.38,27,Delivered,1.0,Credit Card
+FD001574,2025-09-28,CU00114,Nashik,Cafe Central,Cafe,4,931.3,0.0,20,951.3,45,Delivered,4.0,UPI
+FD001575,2025-05-03,CU00056,Aurangabad,Sweet Treats,Desserts,3,555.49,0.15,60,532.17,16,Delivered,4.0,Debit Card
+FD001576,2025-09-02,CU00192,Nashik,Sweet Treats,Desserts,3,662.72,0.15,50,613.31,20,Returned,,UPI
+FD001577,2025-09-30,CU00387,Pune,Urban Tandoor,South Indian,4,1285.8,0.1,60,1217.22,41,Delivered,5.0,Credit Card
+FD001578,2025-10-09,CU00485,Mumbai,Spice Route,North Indian,3,1150.88,0.1,60,1095.79,27,Delivered,4.0,Debit Card
+FD001579,2025-12-03,CU00038,Nashik,Green Bowl,Healthy,4,1473.85,0.0,50,1523.85,30,Delivered,5.0,UPI
+FD001580,2025-02-27,CU00182,Pune,Burger Hub,Burgers,4,1230.86,0.2,20,1004.69,15,Delivered,2.0,Credit Card
+FD001581,2025-07-13,CU00288,Mumbai,Burger Hub,Burgers,2,646.06,0.2,20,536.85,38,Delivered,5.0,Credit Card
+FD001582,2025-10-31,CU00220,Nagpur,Spice Route,North Indian,5,2072.6,0.05,50,2018.97,40,Delivered,5.0,Cash
+FD001583,2025-07-21,CU00419,Mumbai,Biryani House,Biryani,1,510.68,0.05,60,545.14,56,Cancelled,,UPI
+FD001584,2025-11-30,CU00269,Pune,Wok Express,Chinese,5,2113.67,0.1,40,1942.31,17,Delivered,4.0,UPI
+FD001585,2025-11-06,CU00279,Pune,Green Bowl,Healthy,4,1874.37,0.1,50,1736.94,28,Delivered,2.0,Credit Card
+FD001586,2025-09-05,CU00309,Nagpur,Wok Express,Chinese,3,1224.12,0.1,50,1151.71,54,Delivered,1.0,UPI
+FD001587,2025-12-25,CU00420,Nagpur,Burger Hub,Burgers,2,580.05,0.0,60,640.05,35,Delivered,4.0,UPI
+FD001588,2025-01-14,CU00091,Nagpur,Pizza Point,Pizza,5,3371.97,0.0,30,3401.97,35,Delivered,5.0,Credit Card
+FD001589,2025-11-19,CU00200,Nagpur,Coastal Curry,Seafood,2,1215.77,0.15,40,1073.4,41,Cancelled,,UPI
+FD001590,2025-07-28,CU00611,Nagpur,Sweet Treats,Desserts,4,1105.57,0.0,50,1155.57,30,Delivered,4.0,UPI
+FD001591,2025-11-05,CU00599,Aurangabad,Green Bowl,Healthy,4,1308.34,0.0,40,1348.34,34,Delivered,5.0,Debit Card
+FD001592,2025-06-20,CU00394,Nagpur,Coastal Curry,Seafood,2,1633.15,0.05,30,1581.49,33,Delivered,4.0,Debit Card
+FD001593,2025-01-04,CU00272,Pune,Spice Route,North Indian,4,1447.24,0.05,60,1434.88,48,Delivered,5.0,UPI
+FD001594,2025-12-09,CU00584,Aurangabad,Green Bowl,Healthy,4,1815.2,0.1,50,1683.68,33,Delivered,4.0,Credit Card
+FD001595,2025-08-31,CU00591,Pune,Burger Hub,Burgers,3,1241.2,0.0,60,1301.2,38,Delivered,3.0,UPI
+FD001596,2025-07-20,CU00392,Aurangabad,Coastal Curry,Seafood,4,2773.04,0.15,50,2407.09,35,Delivered,4.0,UPI
+FD001597,2025-06-11,CU00344,Pune,Green Bowl,Healthy,4,1709.21,0.1,40,1578.29,30,Delivered,3.0,UPI
+FD001598,2025-06-20,CU00093,Aurangabad,Pizza Point,Pizza,5,2119.51,0.0,40,2159.51,27,Delivered,2.0,UPI
+FD001599,2025-03-22,CU00084,Pune,Cafe Central,Cafe,1,232.48,0.05,50,270.85,36,Delivered,4.0,Cash
+FD001600,2025-06-22,CU00637,Mumbai,Pizza Point,Pizza,3,1631.75,0.15,30,1416.98,36,Delivered,3.0,UPI
+FD001601,2025-11-13,CU00472,Pune,Pizza Point,Pizza,4,2837.79,0.05,50,2745.9,38,Delivered,5.0,Credit Card
+FD001602,2025-04-10,CU00486,Nagpur,Coastal Curry,Seafood,3,2151.25,0.0,40,2191.25,46,Delivered,5.0,Debit Card
+FD001603,2025-03-19,CU00086,Nagpur,Spice Route,North Indian,1,346.62,0.05,60,389.29,31,Delivered,4.0,UPI
+FD001604,2025-12-18,CU00555,Nagpur,Biryani House,Biryani,1,421.72,0.15,60,418.46,38,Cancelled,,Credit Card
+FD001605,2025-11-13,CU00134,Mumbai,Wok Express,Chinese,3,848.64,0.0,50,898.64,37,Delivered,4.0,UPI
+FD001606,2025-08-29,CU00442,Mumbai,Coastal Curry,Seafood,3,2424.89,0.1,20,2202.4,26,Delivered,5.0,UPI
+FD001607,2025-08-08,CU00491,Mumbai,Cafe Central,Cafe,3,697.97,0.1,60,688.17,51,Delivered,3.0,UPI
+FD001608,2025-09-16,CU00015,Pune,Green Bowl,Healthy,2,905.37,0.1,30,844.83,45,Delivered,4.0,UPI
+FD001609,2025-04-04,CU00258,Nagpur,Pizza Point,Pizza,5,2911.09,0.0,40,2951.09,27,Delivered,4.0,Cash
+FD001610,2025-08-17,CU00621,Mumbai,Urban Tandoor,South Indian,4,1137.6,0.0,20,1157.6,34,Delivered,5.0,Credit Card
+FD001611,2025-06-06,CU00418,Nagpur,Coastal Curry,Seafood,2,1635.26,0.05,40,1593.5,21,Delivered,4.0,UPI
+FD001612,2025-03-03,CU00037,Aurangabad,Wok Express,Chinese,5,1650.18,0.05,40,1607.67,34,Delivered,4.0,UPI
+FD001613,2025-02-15,CU00052,Nashik,Cafe Central,Cafe,1,202.9,0.0,50,252.9,32,Delivered,3.0,Credit Card
+FD001614,2025-09-08,CU00038,Mumbai,Coastal Curry,Seafood,5,2780.53,0.05,30,2671.5,42,Delivered,4.0,UPI
+FD001615,2025-07-12,CU00634,Nagpur,Sweet Treats,Desserts,2,531.66,0.0,50,581.66,21,Cancelled,,UPI
+FD001616,2025-03-16,CU00234,Mumbai,Cafe Central,Cafe,1,205.98,0.0,30,235.98,24,Delivered,4.0,UPI
+FD001617,2025-02-04,CU00446,Nagpur,Sweet Treats,Desserts,1,170.26,0.0,40,210.26,24,Delivered,4.0,Debit Card
+FD001618,2025-02-20,CU00222,Aurangabad,Sweet Treats,Desserts,4,703.25,0.1,60,692.93,22,Delivered,4.0,Credit Card
+FD001619,2025-07-21,CU00157,Pune,Sweet Treats,Desserts,1,274.54,0.0,30,304.54,29,Delivered,4.0,UPI
+FD001620,2025-06-11,CU00344,Mumbai,Sweet Treats,Desserts,4,838.41,0.1,20,774.57,39,Delivered,4.0,UPI
+FD001621,2025-12-10,CU00193,Nagpur,Green Bowl,Healthy,3,933.97,0.0,50,983.97,42,Cancelled,,Cash
+FD001622,2025-07-06,CU00397,Pune,Green Bowl,Healthy,2,621.15,0.0,50,671.15,27,Delivered,5.0,Credit Card
+FD001623,2025-12-14,CU00554,Nagpur,Burger Hub,Burgers,2,786.79,0.15,50,718.78,36,Delivered,3.0,Debit Card
+FD001624,2025-07-17,CU00535,Mumbai,Cafe Central,Cafe,3,791.2,0.1,40,752.08,35,Delivered,5.0,UPI
+FD001625,2025-07-25,CU00437,Aurangabad,Urban Tandoor,South Indian,4,1032.95,0.05,30,1011.3,23,Delivered,4.0,UPI
+FD001626,2025-12-09,CU00639,Pune,Sweet Treats,Desserts,3,567.96,0.05,60,599.57,46,Delivered,4.0,UPI
+FD001627,2025-01-19,CU00497,Mumbai,Green Bowl,Healthy,3,972.65,0.0,40,1012.65,21,Delivered,5.0,UPI
+FD001628,2025-05-08,CU00511,Nagpur,Pizza Point,Pizza,2,1035.3,0.05,50,1033.53,48,Delivered,5.0,UPI
+FD001629,2025-03-03,CU00435,Pune,Green Bowl,Healthy,4,1947.01,0.1,50,1802.31,21,Delivered,3.0,Debit Card
+FD001630,2025-09-22,CU00597,Nagpur,Spice Route,North Indian,3,1072.09,0.0,30,1102.09,41,Delivered,5.0,UPI
+FD001631,2025-07-29,CU00001,Nagpur,Green Bowl,Healthy,3,1043.71,0.1,20,959.34,25,Delivered,3.0,UPI
+FD001632,2025-04-25,CU00619,Nagpur,Urban Tandoor,South Indian,5,1360.51,0.1,60,1284.46,33,Delivered,4.0,Credit Card
+FD001633,2025-06-04,CU00498,Mumbai,Cafe Central,Cafe,2,507.15,0.0,30,537.15,32,Delivered,5.0,Cash
+FD001634,2025-10-14,CU00409,Mumbai,Coastal Curry,Seafood,1,602.23,0.1,30,572.0,30,Delivered,2.0,UPI
+FD001635,2025-05-03,CU00016,Mumbai,Biryani House,Biryani,1,412.68,0.0,50,462.68,41,Delivered,4.0,Cash
+FD001636,2025-08-22,CU00190,Mumbai,Cafe Central,Cafe,5,1421.66,0.0,20,1441.66,39,Delivered,3.0,Credit Card
+FD001637,2025-09-09,CU00043,Pune,Urban Tandoor,South Indian,4,1215.84,0.0,60,1275.84,48,Cancelled,,UPI
+FD001638,2025-06-10,CU00105,Nashik,Pizza Point,Pizza,4,2480.36,0.15,50,2158.3,27,Delivered,4.0,UPI
+FD001639,2025-09-27,CU00432,Mumbai,Cafe Central,Cafe,1,301.98,0.0,40,341.98,15,Delivered,5.0,UPI
+FD001640,2025-05-30,CU00050,Aurangabad,Sweet Treats,Desserts,5,844.79,0.05,60,862.55,45,Cancelled,,Cash
+FD001641,2025-09-13,CU00625,Nashik,Pizza Point,Pizza,4,1852.64,0.1,30,1697.38,34,Delivered,3.0,Debit Card
+FD001642,2025-06-15,CU00422,,Pizza Point,Pizza,3,1343.45,0.1,60,1269.11,34,Delivered,4.0,UPI
+FD001643,2025-06-05,CU00624,Mumbai,Urban Tandoor,South Indian,3,677.19,0.1,60,669.47,46,Delivered,5.0,UPI
+FD001644,2025-07-25,CU00599,Nashik,Coastal Curry,Seafood,4,3012.74,0.0,20,3032.74,37,Delivered,5.0,UPI
+FD001645,2025-03-16,CU00271,Mumbai,Biryani House,Biryani,3,1533.18,0.1,30,1409.87,25,Delivered,4.0,UPI
+FD001646,2025-10-30,CU00459,Nashik,Urban Tandoor,South Indian,5,1249.92,0.1,60,1184.92,42,Delivered,5.0,UPI
+FD001647,2025-11-23,CU00104,Nagpur,Biryani House,Biryani,3,1508.0,0.1,30,1387.2,45,Delivered,4.0,Cash
+FD001648,2025-03-23,CU00377,Pune,Coastal Curry,Seafood,2,1526.85,0.0,20,1546.85,22,Delivered,3.0,Debit Card
+FD001649,2025-04-17,CU00434,Mumbai,Pizza Point,Pizza,1,420.47,0.1,40,418.42,34,Delivered,3.0,UPI
+FD001650,2025-04-24,CU00581,Nagpur,Spice Route,North Indian,5,1714.53,0.0,50,1764.53,24,Delivered,3.0,UPI
+FD001651,2025-11-06,CU00274,Mumbai,Pizza Point,Pizza,5,2272.02,0.1,20,2064.82,49,Delivered,5.0,Cash
+FD001652,2025-09-25,CU00436,Mumbai,Burger Hub,Burgers,1,405.45,0.1,50,414.9,51,Delivered,5.0,Cash
+FD001653,2025-07-09,CU00461,Pune,Burger Hub,Burgers,1,296.47,0.05,30,311.65,43,Delivered,4.0,Debit Card
+FD001654,2025-05-24,CU00311,Pune,Green Bowl,Healthy,4,1491.76,0.1,40,1382.59,39,Delivered,5.0,UPI
+FD001655,2025-10-25,CU00564,Nashik,Burger Hub,Burgers,2,584.41,0.05,60,615.19,37,Delivered,1.0,Credit Card
+FD001656,2025-08-22,CU00536,Nagpur,Biryani House,Biryani,3,1162.97,0.1,20,1066.68,23,Delivered,3.0,UPI
+FD001657,2025-01-11,CU00368,Nagpur,Sweet Treats,Desserts,2,400.55,0.05,60,440.52,39,Delivered,3.0,UPI
+FD001658,2025-12-26,CU00503,Aurangabad,Cafe Central,Cafe,5,998.89,0.2,30,829.11,46,Delivered,3.0,Credit Card
+FD001659,2025-02-20,CU00155,Nashik,Biryani House,Biryani,5,2047.8,0.0,40,2087.8,41,Delivered,1.0,UPI
+FD001660,2025-07-08,CU00603,Mumbai,Green Bowl,Healthy,3,1311.05,0.05,20,1265.5,39,Delivered,4.0,UPI
+FD001661,2025-09-19,CU00171,Nashik,Green Bowl,Healthy,4,1967.6,0.1,60,1830.84,34,Delivered,4.0,UPI
+FD001662,2025-11-09,CU00525,Pune,Sweet Treats,Desserts,4,731.22,0.15,60,681.54,22,Delivered,4.0,UPI
+FD001663,2025-02-13,CU00458,Mumbai,Green Bowl,Healthy,3,1055.78,0.15,40,937.42,37,Delivered,5.0,Credit Card
+FD001664,2025-01-08,CU00211,Mumbai,Wok Express,Chinese,2,648.61,0.0,20,668.61,63,Delivered,5.0,Credit Card
+FD001665,2025-11-01,CU00098,Pune,Sweet Treats,Desserts,1,270.65,0.1,20,263.59,24,Delivered,5.0,Cash
+FD001666,2025-08-27,CU00613,Pune,Green Bowl,Healthy,2,665.66,0.0,40,705.66,26,Delivered,4.0,Cash
+FD001667,2025-02-03,CU00444,Mumbai,Coastal Curry,Seafood,1,601.1,0.1,20,560.99,23,Delivered,5.0,UPI
+FD001668,2025-08-26,CU00325,Nagpur,Pizza Point,Pizza,4,2279.55,0.05,20,2185.57,32,Delivered,5.0,UPI
+FD001669,2025-10-24,CU00028,Nashik,Green Bowl,Healthy,3,919.07,0.1,20,847.17,49,Delivered,4.0,Debit Card
+FD001670,2025-07-15,CU00020,Aurangabad,Spice Route,North Indian,2,1088.86,0.0,40,1128.86,36,Delivered,5.0,Cash
+FD001671,2025-06-20,CU00326,Aurangabad,Cafe Central,Cafe,5,1154.89,0.0,20,1174.89,49,Delivered,4.0,Debit Card
+FD001672,2025-01-30,CU00462,Mumbai,Spice Route,North Indian,2,903.2,0.1,60,872.88,33,Delivered,4.0,Cash
+FD001673,2025-05-06,CU00104,Nagpur,Cafe Central,Cafe,1,219.95,0.0,30,249.95,32,Delivered,4.0,Credit Card
+FD001674,2025-04-01,CU00292,Nagpur,Cafe Central,Cafe,3,567.92,0.1,50,561.13,53,Returned,,Cash
+FD001675,2025-04-12,CU00633,Mumbai,Urban Tandoor,South Indian,4,1143.52,0.0,30,1173.52,48,Delivered,1.0,UPI
+FD001676,2025-08-06,CU00324,Pune,Spice Route,North Indian,4,1861.02,0.2,20,1508.82,24,Delivered,4.0,Credit Card
+FD001677,2025-02-21,CU00111,Pune,Sweet Treats,Desserts,3,792.91,0.1,50,763.62,44,Delivered,5.0,UPI
+FD001678,2025-01-13,CU00512,Mumbai,Biryani House,Biryani,4,1513.48,0.1,30,1392.14,29,Delivered,4.0,UPI
+FD001679,2025-11-02,CU00354,Nagpur,Burger Hub,Burgers,1,359.27,0.0,50,409.27,24,Delivered,4.0,Debit Card
+FD001680,2025-07-07,CU00373,Mumbai,Biryani House,Biryani,1,465.62,0.0,60,525.62,39,Delivered,4.0,Debit Card
+FD001681,2025-09-24,CU00391,Nashik,Coastal Curry,Seafood,2,1489.7,0.1,50,1390.73,23,Delivered,4.0,Debit Card
+FD001682,2025-07-22,CU00242,Nagpur,Burger Hub,Burgers,5,2039.86,0.0,60,2099.86,39,Delivered,4.0,Credit Card
+FD001683,2025-04-22,CU00590,Mumbai,Coastal Curry,Seafood,1,527.7,0.15,20,468.54,46,Delivered,5.0,Debit Card
+FD001684,2025-12-27,CU00121,Nashik,Wok Express,Chinese,3,1204.61,0.2,40,1003.69,29,Delivered,5.0,UPI
+FD001685,2025-09-25,CU00221,Pune,Spice Route,North Indian,2,676.36,0.0,40,716.36,44,Delivered,5.0,UPI
+FD001686,2025-12-21,CU00413,Pune,Spice Route,North Indian,1,439.27,0.1,20,415.34,24,Returned,,UPI
+FD001687,2025-06-02,CU00638,Nagpur,Coastal Curry,Seafood,4,2083.38,0.15,20,1790.88,38,Delivered,4.0,Debit Card
+FD001688,2025-08-01,CU00390,Aurangabad,Urban Tandoor,South Indian,4,985.06,0.0,50,1035.06,37,Delivered,3.0,Debit Card
+FD001689,2025-01-08,CU00625,Pune,Urban Tandoor,South Indian,3,841.88,0.0,50,891.88,37,Delivered,5.0,Debit Card
+FD001690,2025-11-29,CU00014,Nagpur,Biryani House,Biryani,4,1586.83,0.1,20,1448.14,34,Delivered,2.0,Credit Card
+FD001691,2025-05-12,CU00564,Nagpur,Urban Tandoor,South Indian,3,609.6,0.1,20,568.64,42,Delivered,2.0,UPI
+FD001692,2025-08-13,CU00220,Nagpur,Cafe Central,Cafe,1,238.53,0.1,20,234.68,39,Delivered,4.0,Credit Card
+FD001693,2025-01-06,CU00332,Nashik,Green Bowl,Healthy,3,1343.99,0.05,50,1326.79,26,Delivered,2.0,Debit Card
+FD001694,2025-07-27,CU00509,Nagpur,Wok Express,Chinese,4,1141.95,0.0,50,1191.95,43,Delivered,3.0,UPI
+FD001695,2025-08-17,CU00561,Mumbai,Wok Express,Chinese,2,811.32,0.2,50,699.06,50,Delivered,5.0,UPI
+FD001696,2025-05-22,CU00591,Aurangabad,Green Bowl,Healthy,3,1076.02,0.0,40,1116.02,25,Delivered,5.0,UPI
+FD001697,2025-05-11,CU00248,Pune,Biryani House,Biryani,5,1579.16,0.05,40,1540.2,12,Delivered,5.0,Credit Card
+FD001698,2025-10-10,CU00442,Mumbai,Cafe Central,Cafe,2,493.77,0.1,30,474.4,42,Cancelled,,UPI
+FD001699,2025-11-27,CU00231,Nagpur,Pizza Point,Pizza,3,1311.93,0.1,50,1230.74,46,Delivered,5.0,UPI
+FD001700,2025-02-28,CU00510,Nagpur,Spice Route,North Indian,4,1987.27,0.2,30,1619.82,25,Delivered,5.0,UPI
+FD001701,2025-12-07,CU00488,Pune,Coastal Curry,Seafood,1,567.53,0.1,60,570.77,54,Delivered,5.0,UPI
+FD001702,2025-03-09,CU00295,Mumbai,Burger Hub,Burgers,3,1020.79,0.15,50,917.67,28,Delivered,5.0,Debit Card
+FD001703,2025-07-10,CU00440,Mumbai,Wok Express,Chinese,3,967.37,0.1,60,930.63,49,Delivered,3.0,Debit Card
+FD001704,2025-08-27,CU00148,Nashik,Sweet Treats,Desserts,4,993.02,0.0,60,1053.02,46,Delivered,5.0,Credit Card
+FD001705,2025-11-09,CU00612,Nashik,Green Bowl,Healthy,4,1252.54,0.0,50,1302.54,48,Delivered,4.0,Cash
+FD001706,2025-09-29,CU00257,Mumbai,Wok Express,Chinese,5,2287.25,0.2,40,1869.8,35,Delivered,5.0,Credit Card
+FD001707,2025-12-21,CU00388,Pune,Cafe Central,Cafe,5,1000.4,0.1,60,960.36,52,Delivered,4.0,Credit Card
+FD001708,2025-01-31,CU00228,Mumbai,Green Bowl,Healthy,1,417.67,0.0,30,447.67,29,Delivered,3.0,Debit Card
+FD001709,2025-11-05,CU00132,Pune,Sweet Treats,Desserts,4,827.32,0.05,20,805.95,44,Delivered,4.0,Credit Card
+FD001710,2025-12-29,CU00467,Mumbai,Green Bowl,Healthy,2,807.12,0.1,40,766.41,43,Delivered,4.0,Debit Card
+FD001711,2025-01-13,CU00055,Pune,Coastal Curry,Seafood,5,3931.84,0.1,30,3568.66,36,Delivered,5.0,Debit Card
+FD001712,2025-10-17,CU00326,Nagpur,Burger Hub,Burgers,4,1108.06,0.0,60,1168.06,38,Delivered,5.0,UPI
+FD001713,2025-01-01,CU00439,Aurangabad,Coastal Curry,Seafood,5,2489.74,0.1,40,2280.76,30,Delivered,3.0,Debit Card
+FD001714,2025-03-21,CU00446,Nagpur,Cafe Central,Cafe,4,1226.22,0.0,60,1286.22,47,Delivered,4.0,Credit Card
+FD001715,2025-05-13,CU00594,Nagpur,Urban Tandoor,South Indian,1,195.66,0.05,20,205.88,25,Delivered,4.0,Credit Card
+FD001716,2025-10-06,CU00497,Nagpur,Coastal Curry,Seafood,1,741.86,0.0,50,791.86,38,Delivered,4.0,UPI
+FD001717,2025-08-04,CU00254,Pune,Wok Express,Chinese,5,1917.24,0.0,60,1977.24,12,Delivered,4.0,UPI
+FD001718,2025-02-27,CU00276,Mumbai,Green Bowl,Healthy,2,881.15,0.1,60,853.04,46,Delivered,3.0,Debit Card
+FD001719,2025-07-02,CU00176,Pune,Coastal Curry,Seafood,4,2144.56,0.1,30,1960.1,32,Delivered,5.0,UPI
+FD001720,2025-10-13,CU00072,Nashik,Green Bowl,Healthy,3,1376.24,0.15,40,1209.81,36,Delivered,5.0,Credit Card
+FD001721,2025-03-29,CU00349,Pune,Urban Tandoor,South Indian,5,1548.53,0.0,40,1588.53,32,Delivered,5.0,Cash
+FD001722,2025-04-18,CU00543,Nagpur,Biryani House,Biryani,5,1965.51,0.05,40,1907.24,37,Delivered,3.0,Credit Card
+FD001723,2025-11-14,CU00549,Pune,Sweet Treats,Desserts,3,553.2,0.0,40,593.2,33,Delivered,3.0,UPI
+FD001724,2025-03-14,CU00561,Pune,Biryani House,Biryani,4,1310.42,0.0,60,1370.42,49,Delivered,5.0,UPI
+FD001725,2025-04-28,CU00009,Mumbai,Green Bowl,Healthy,1,291.6,0.05,40,317.02,45,Delivered,4.0,Debit Card
+FD001726,2025-05-17,CU00193,Pune,Urban Tandoor,South Indian,5,1111.37,0.0,30,1141.37,26,Delivered,5.0,UPI
+FD001727,2025-08-16,CU00084,Pune,Pizza Point,Pizza,2,1380.72,0.0,40,1420.72,14,Delivered,5.0,Debit Card
+FD001728,2025-08-01,CU00271,Pune,Burger Hub,Burgers,3,1115.5,0.05,30,1089.73,49,Delivered,5.0,UPI
+FD001729,2025-07-02,CU00462,Nagpur,Pizza Point,Pizza,5,2777.4,0.05,50,2688.53,36,Delivered,3.0,UPI
+FD001730,2025-08-03,CU00381,Pune,Coastal Curry,Seafood,5,3078.78,0.1,40,2810.9,30,Delivered,4.0,Debit Card
+FD001731,2025-09-18,CU00421,Mumbai,Green Bowl,Healthy,1,299.26,0.05,20,304.3,42,Delivered,4.0,UPI
+FD001732,2025-05-09,CU00038,Aurangabad,Urban Tandoor,South Indian,5,1481.03,0.05,30,1436.98,13,Delivered,3.0,UPI
+FD001733,2025-05-24,CU00277,Mumbai,Biryani House,Biryani,4,1582.85,0.1,50,1474.56,29,Delivered,4.0,Credit Card
+FD001734,2025-09-28,CU00209,Mumbai,Coastal Curry,Seafood,3,1910.7,0.15,60,1684.1,41,Delivered,1.0,UPI
+FD001735,2025-05-09,CU00156,Pune,Cafe Central,Cafe,1,221.3,0.1,60,259.17,26,Delivered,5.0,Credit Card
+FD001736,2025-06-24,CU00559,Pune,Urban Tandoor,South Indian,5,1507.7,0.2,60,1266.16,20,Delivered,3.0,Credit Card
+FD001737,2025-02-19,CU00610,Aurangabad,Cafe Central,Cafe,5,1093.03,0.1,50,1033.73,30,Delivered,5.0,Debit Card
+FD001738,2025-06-10,CU00286,Nagpur,Spice Route,North Indian,2,770.64,0.1,50,743.57,34,Delivered,4.0,UPI
+FD001739,2025-11-16,CU00284,Mumbai,Sweet Treats,Desserts,3,626.49,0.05,40,635.16,33,Delivered,4.0,UPI
+FD001740,2025-09-06,CU00469,Aurangabad,Burger Hub,Burgers,3,798.2,0.0,60,858.2,46,Delivered,5.0,Cash
+FD001741,2025-11-27,CU00402,Mumbai,Urban Tandoor,South Indian,3,978.32,0.0,50,1028.32,40,Delivered,3.0,UPI
+FD001742,2025-09-18,CU00145,Mumbai,Coastal Curry,Seafood,2,1500.86,0.0,40,1540.86,31,Delivered,4.0,Credit Card
+FD001743,2025-07-27,CU00057,Mumbai,Cafe Central,Cafe,1,289.04,0.1,20,280.14,39,Delivered,5.0,UPI
+FD001744,2025-12-22,CU00645,Nagpur,Biryani House,Biryani,1,322.7,0.0,50,372.7,38,Delivered,3.0,Cash
+FD001745,2025-12-04,CU00213,Mumbai,Wok Express,Chinese,5,1930.11,0.05,60,1893.61,48,Delivered,4.0,UPI
+FD001746,2025-01-24,CU00553,Pune,Biryani House,Biryani,3,909.07,0.0,60,969.07,42,Cancelled,,UPI
+FD001747,2025-02-24,CU00069,Nagpur,Coastal Curry,Seafood,4,2048.09,0.0,40,2088.09,57,Delivered,5.0,Credit Card
+FD001748,2025-12-18,CU00390,Pune,Spice Route,North Indian,5,1677.23,0.0,60,1737.23,40,Delivered,3.0,Cash
+FD001749,2025-07-29,CU00468,Mumbai,Spice Route,North Indian,4,1692.35,0.15,20,1458.5,32,Delivered,4.0,Credit Card
+FD001750,2025-03-21,CU00602,Nashik,Burger Hub,Burgers,5,1991.29,0.0,60,2051.29,33,Delivered,5.0,Cash
+FD001751,2025-11-06,CU00163,Mumbai,Cafe Central,Cafe,4,1074.18,0.15,50,963.05,22,Delivered,3.0,Credit Card
+FD001752,2025-02-14,CU00599,Pune,Burger Hub,Burgers,5,1567.85,0.15,50,1382.67,26,Delivered,4.0,Credit Card
+FD001753,2025-07-29,CU00307,Mumbai,Spice Route,North Indian,1,444.83,0.0,30,474.83,36,Delivered,4.0,Credit Card
+FD001754,2025-09-01,CU00414,Mumbai,Spice Route,North Indian,1,524.94,0.05,60,558.7,44,Delivered,5.0,UPI
+FD001755,2025-01-09,CU00622,Pune,Biryani House,Biryani,4,1372.72,0.05,30,1334.08,28,Cancelled,,UPI
+FD001756,2025-03-30,CU00505,Mumbai,Coastal Curry,Seafood,5,3022.37,0.0,60,3082.37,25,Delivered,3.0,Credit Card
+FD001757,2025-09-30,CU00361,Pune,Burger Hub,Burgers,1,408.15,0.05,60,447.74,41,Delivered,4.0,UPI
+FD001758,2025-08-26,CU00568,Mumbai,Pizza Point,Pizza,4,2051.99,0.15,40,1784.19,25,Delivered,4.0,Credit Card
+FD001759,2025-01-20,CU00023,Aurangabad,Pizza Point,Pizza,2,1012.55,0.05,30,991.92,56,Delivered,3.0,UPI
+FD001760,2025-06-14,CU00513,Mumbai,Wok Express,Chinese,5,1586.09,0.15,30,1378.18,49,Delivered,4.0,Credit Card
+FD001761,2025-06-01,CU00455,Mumbai,Urban Tandoor,South Indian,4,1081.51,0.0,60,1141.51,39,Delivered,4.0,Debit Card
+FD001762,2025-12-22,CU00489,Pune,Wok Express,Chinese,1,412.39,0.2,50,379.91,33,Delivered,5.0,Debit Card
+FD001763,2025-08-13,CU00576,Pune,Urban Tandoor,South Indian,4,837.23,0.1,40,793.51,35,Delivered,2.0,UPI
+FD001764,2025-10-08,CU00335,Nagpur,Biryani House,Biryani,3,928.24,0.15,30,819.0,39,Delivered,4.0,UPI
+FD001765,2025-03-29,CU00132,Mumbai,Coastal Curry,Seafood,5,3939.55,0.0,50,3989.55,30,Delivered,4.0,Credit Card
+FD001766,2025-06-14,CU00406,Pune,Cafe Central,Cafe,2,560.48,0.05,20,552.45,30,Delivered,4.0,Cash
+FD001767,2025-09-28,CU00119,Nagpur,Pizza Point,Pizza,4,1831.87,0.05,60,1800.28,24,Delivered,3.0,Credit Card
+FD001768,2025-09-03,CU00298,Aurangabad,Coastal Curry,Seafood,1,821.53,0.15,50,748.3,47,Delivered,5.0,Debit Card
+FD001769,2025-03-11,CU00351,Pune,Cafe Central,Cafe,4,866.77,0.1,30,810.09,27,Delivered,5.0,UPI
+FD001770,2025-01-17,CU00266,,Pizza Point,Pizza,4,2009.99,0.1,40,1848.99,34,Delivered,4.0,UPI
+FD001771,2025-01-05,CU00356,Pune,Cafe Central,Cafe,4,1085.98,0.15,50,973.08,54,Delivered,4.0,UPI
+FD001772,2025-07-10,CU00309,Mumbai,Pizza Point,Pizza,4,2755.24,0.1,60,2539.71,35,Delivered,3.0,Cash
+FD001773,2025-01-29,CU00063,Mumbai,Pizza Point,Pizza,4,2362.15,0.0,40,2402.15,26,Delivered,4.0,Credit Card
+FD001774,2025-10-26,CU00151,Mumbai,Wok Express,Chinese,5,2062.69,0.15,60,1813.29,40,Delivered,5.0,Credit Card
+FD001775,2025-06-03,CU00107,Pune,Cafe Central,Cafe,2,499.65,0.0,40,539.65,24,Delivered,5.0,Cash
+FD001776,2025-07-04,CU00023,Aurangabad,Green Bowl,Healthy,5,1916.58,0.0,30,1946.58,36,Delivered,3.0,UPI
+FD001777,2025-04-17,CU00625,Pune,Cafe Central,Cafe,2,601.59,0.1,40,581.43,36,Delivered,5.0,UPI
+FD001778,2025-06-03,CU00351,Nagpur,Coastal Curry,Seafood,2,1140.74,0.1,30,1056.67,27,Delivered,4.0,Credit Card
+FD001779,2025-05-25,CU00623,Mumbai,Burger Hub,Burgers,1,420.56,0.1,30,408.5,36,Delivered,1.0,UPI
+FD001780,2025-04-04,CU00393,Aurangabad,Burger Hub,Burgers,1,318.08,0.1,30,316.27,33,Delivered,5.0,Credit Card
+FD001781,2025-12-22,CU00471,Nagpur,Wok Express,Chinese,5,2180.99,0.15,20,1873.84,35,Delivered,5.0,UPI
+FD001782,2025-06-17,CU00524,Nagpur,Wok Express,Chinese,3,1309.29,0.05,30,1273.83,30,Cancelled,,Cash
+FD001783,2025-09-07,CU00182,Nagpur,Green Bowl,Healthy,3,1238.17,0.1,50,1164.36,32,Delivered,3.0,UPI
+FD001784,2025-10-12,CU00474,Aurangabad,Biryani House,Biryani,5,1566.77,0.2,40,1293.42,25,Delivered,5.0,UPI
+FD001785,2025-09-08,CU00223,Mumbai,Spice Route,North Indian,5,2589.99,0.0,50,2639.99,65,Delivered,4.0,UPI
+FD001786,2025-09-18,CU00221,Nashik,Green Bowl,Healthy,5,2040.64,0.0,60,2100.64,62,Delivered,4.0,Debit Card
+FD001787,2025-06-27,CU00443,Aurangabad,Wok Express,Chinese,1,273.32,0.0,50,323.32,34,Delivered,4.0,Cash
+FD001788,2025-02-18,CU00383,Nashik,Cafe Central,Cafe,2,392.31,0.1,40,393.08,41,Delivered,4.0,UPI
+FD001789,2025-03-02,CU00118,Mumbai,Cafe Central,Cafe,1,300.39,0.0,40,340.39,33,Delivered,4.0,UPI
+FD001790,2025-04-30,CU00136,Pune,Coastal Curry,Seafood,2,1678.16,0.1,30,1540.34,23,Delivered,3.0,Credit Card
+FD001791,2025-06-18,CU00169,Nagpur,Urban Tandoor,South Indian,2,430.38,0.05,50,458.86,31,Delivered,2.0,UPI
+FD001792,2025-05-25,CU00129,Pune,Coastal Curry,Seafood,3,2360.53,0.2,30,1918.43,66,Delivered,5.0,Debit Card
+FD001793,2025-12-31,CU00637,Nagpur,Coastal Curry,Seafood,1,563.96,0.05,20,555.76,36,Delivered,5.0,UPI
+FD001794,2025-05-29,CU00324,Nashik,Sweet Treats,Desserts,5,1382.55,0.0,50,1432.55,15,Delivered,4.0,UPI
+FD001795,2025-09-29,CU00562,Nashik,Biryani House,Biryani,4,1475.29,0.0,20,1495.29,36,Delivered,4.0,UPI
+FD001796,2025-12-18,CU00564,Mumbai,Biryani House,Biryani,4,1912.86,0.1,20,1741.57,34,Delivered,5.0,UPI
+FD001797,2025-08-22,CU00569,Mumbai,Green Bowl,Healthy,5,1618.45,0.0,40,1658.45,53,Delivered,5.0,Credit Card
+FD001798,2025-10-23,CU00352,Mumbai,Biryani House,Biryani,2,999.01,0.0,60,1059.01,36,Delivered,4.0,Credit Card
+FD001799,2025-10-18,CU00297,Mumbai,Burger Hub,Burgers,4,1436.47,0.0,40,1476.47,26,Delivered,4.0,UPI
+FD001800,2025-04-06,CU00020,Nagpur,Coastal Curry,Seafood,3,1775.73,0.15,50,1559.37,24,Delivered,2.0,UPI
+FD000016,2025-06-02,CU00085,Nagpur,Urban Tandoor,South Indian,4,952.68,0.1,60,917.42,41,Delivered,5.0,UPI
+FD000091,2025-02-27,CU00234,Pune,Burger Hub,Burgers,2,545.62,0.2,60,496.49,60,Delivered,4.0,UPI
+FD000311,2025-12-15,CU00389,Aurangabad,Urban Tandoor,South Indian,5,1643.3,0.05,30,1591.14,16,Delivered,4.0,Debit Card

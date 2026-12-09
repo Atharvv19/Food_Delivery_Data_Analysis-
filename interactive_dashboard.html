@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Food Delivery Analytics Dashboard</title><script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+body{font-family:Arial,sans-serif;background:#f3f6fa;margin:0;color:#182230}header{background:#17324d;color:white;padding:24px 4%}
+header h1{margin:0 0 8px}.wrap{max-width:1400px;margin:auto;padding:22px 4%}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card,.chart{background:white;border-radius:12px;padding:18px;box-shadow:0 2px 12px #172b4d12}
+.label{font-size:12px;color:#667085;font-weight:bold}.value{font-size:25px;font-weight:bold;margin-top:9px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px;margin-top:18px}
+.chart{min-height:350px}.note{font-size:12px;color:#667085;margin-top:20px}
+</style></head><body><header><h1>Food Delivery Business Performance</h1><p>Orders • Revenue • Restaurants • Customer Experience</p></header>
+<div class="wrap"><div class="kpis">
+<div class="card"><div class="label">TOTAL ORDERS</div><div class="value">1,800</div></div>
+<div class="card"><div class="label">DELIVERED ORDERS</div><div class="value">1,639</div></div>
+<div class="card"><div class="label">DELIVERED REVENUE</div><div class="value">₹1,914,850</div></div>
+<div class="card"><div class="label">AVERAGE ORDER VALUE</div><div class="value">₹1,168</div></div>
+<div class="card"><div class="label">AVG. DELIVERY TIME</div><div class="value">34.1 min</div></div>
+<div class="card"><div class="label">AVG. CUSTOMER RATING</div><div class="value">3.97 / 5</div></div>
+</div><div class="grid">
+<div class="chart" id="monthly"></div><div class="chart" id="restaurants"></div>
+<div class="chart" id="categories"></div><div class="chart" id="cities"></div><div class="chart" id="status"></div>
+</div><p class="note">Dataset transparency: synthetic sample order data generated for learning and portfolio demonstration. Not actual platform or restaurant business data.</p></div>
+<script>
+const base={paper_bgcolor:'white',plot_bgcolor:'white',font:{family:'Arial'},margin:{l:60,r:20,t:60,b:70}};
+Plotly.newPlot('monthly',[{x:['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12'],y:[188839.62, 112844.42, 184538.28, 159898.15, 183932.32, 146714.67, 175046.33, 152024.28, 152071.82, 155664.89, 141246.84, 162028.38],type:'scatter',mode:'lines+markers'}],{...base,title:'Monthly Delivered Revenue',yaxis:{title:'Revenue (INR)'}},{responsive:true});
+Plotly.newPlot('restaurants',[{x:[329203.21, 282886.68, 213867.9, 206893.34, 186757.47, 175107.1, 167686.71, 122290.24, 120828.08, 109329.27],y:['Coastal Curry', 'Pizza Point', 'Spice Route', 'Green Bowl', 'Biryani House', 'Wok Express', 'Burger Hub', 'Urban Tandoor', 'Cafe Central', 'Sweet Treats'],type:'bar',orientation:'h'}],{...base,title:'Restaurant Revenue Ranking',yaxis:{autorange:'reversed'}},{responsive:true});
+Plotly.newPlot('categories',[{x:['Seafood', 'Healthy', 'Burgers', 'North Indian', 'Chinese', 'Cafe', 'Pizza', 'Desserts', 'Biryani', 'South Indian'],y:[178, 173, 170, 166, 166, 162, 161, 159, 158, 146],type:'bar'}],{...base,title:'Orders by Food Category',yaxis:{title:'Orders'}},{responsive:true});
+Plotly.newPlot('cities',[{x:['Nagpur', 'Mumbai', 'Pune', 'Nashik', 'Aurangabad', 'Unknown'],y:[465024.33, 446301.66, 428373.65, 304824.84, 262091.02, 8234.5],type:'bar'}],{...base,title:'Delivered Revenue by City',yaxis:{title:'Revenue (INR)'}},{responsive:true});
+Plotly.newPlot('status',[{labels:['Cancelled', 'Delivered', 'Returned'],values:[113, 1639, 48],type:'pie',hole:.45}],{...base,title:'Order Status Distribution'},{responsive:true});
+</script></body></html>
